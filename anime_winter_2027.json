@@ -2,7 +2,7 @@
   "season": "WINTER",
   "season_cn": "冬季",
   "year": 2027,
-  "fetched_at": "2026-12-28T12:33:23+00:00",
+  "fetched_at": "2026-12-28T15:35:48+00:00",
   "filter_nsfw": true,
   "nsfw_dropped": 11,
   "count": 90,
@@ -31,7 +31,7 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205289-jGEo3EiniWyB.jpg",
+      "cover_url": "covers/205289.jpg",
       "genres": [
         "奇幻",
         "治愈",
@@ -61,7 +61,7 @@
       "tag_confidence": {
         "奇幻": 0.72,
         "治愈": 0.68,
-        "冒险": 0.62
+        "冒险": 0.6
       }
     },
     {
@@ -93,13 +93,12 @@
           "url": "https://www.bilibili.com/video/BV1oAaZ6ME6X"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207782-jmxrbTF1tLob.jpg",
+      "cover_url": "covers/207782.jpg",
       "genres": [
         "异世界",
-        "奇幻",
         "反派主角",
         "恋爱",
-        "乙女"
+        "奇幻"
       ],
       "tags": [],
       "summary": "病死した末に転生したのは、人気小説の\r\n\r\n悪役令嬢・我儘でおデブな嫌われ者\r\n\r\nのセリーヌだった。このままでは、物語の通りに王子に\r\n殺される惨めな死が待っている……！「今世は平穏な生活を送りたい」と、\r\n全力で更生を誓い奮闘するセリーヌ。\r\n努力は実を結ぶ…はずが、気づけば予想外の\r\n溺愛や執着に巻き込まれることに！？",
@@ -186,11 +185,10 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "异世界": 0.95,
-        "奇幻": 0.8,
-        "反派主角": 0.85,
+        "异世界": 0.92,
+        "反派主角": 0.88,
         "恋爱": 0.8,
-        "乙女": 0.6
+        "奇幻": 0.7
       }
     },
     {
@@ -217,7 +215,7 @@
           "url": "https://www.bilibili.com/video/BV1yhStzbEKs"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219924-QcWVi4SqWsXm.jpg",
+      "cover_url": "covers/219924.jpg",
       "genres": [
         "日常",
         "搞笑",
@@ -295,13 +293,12 @@
           "url": "https://www.bilibili.com/video/BV1bFpG63ERZ"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx174427-ozv3bFtwB08m.jpg",
+      "cover_url": "covers/174427.jpg",
       "genres": [
         "末世",
         "恐怖",
         "战斗",
-        "暗黑",
-        "龙傲天"
+        "暗黑"
       ],
       "tags": [],
       "summary": "街道上突然涌现大量僵尸，人类接连遭到攻击。世界在瞬间走向崩坏。在这场极度混乱的惊悚之中，唯独有个名叫武村雄介的男人，不知为何拥有不被僵尸袭击的特殊体质。\r\n在伦理与道德荡然无存的世界里，不受任何人妨碍，绝对安全的武村，没有像个英雄般挺身而出，而是随自己的欲望行事。\r\n\r\n以新颖的设定与高潮迭起的剧情，揭露”生”与”性”本质的僵尸惊悚动作作品！",
@@ -364,9 +361,8 @@
       "tag_confidence": {
         "末世": 0.95,
         "恐怖": 0.85,
-        "战斗": 0.75,
-        "暗黑": 0.7,
-        "龙傲天": 0.6
+        "战斗": 0.7,
+        "暗黑": 0.65
       }
     },
     {
@@ -398,9 +394,10 @@
           "url": "https://www.bilibili.com/video/BV1Q1sh6uETd"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217008-F5nigq5dj2hI.png",
+      "cover_url": "covers/217008.png",
       "genres": [
         "美食",
+        "剧情",
         "恋爱"
       ],
       "tags": [],
@@ -480,7 +477,8 @@
       "source_type": "",
       "tag_confidence": {
         "美食": 0.98,
-        "恋爱": 0.72
+        "剧情": 0.72,
+        "恋爱": 0.7
       }
     },
     {
@@ -529,7 +527,7 @@
           "url": "https://www.bilibili.com/video/BV1H21EzXEnf"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186741-jfAFI71jie1x.jpg",
+      "cover_url": "covers/186741.jpg",
       "genres": [
         "奇幻",
         "冒险",
@@ -605,9 +603,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.85,
-        "冒险": 0.7,
-        "剧情": 0.65
+        "奇幻": 0.9,
+        "冒险": 0.75,
+        "剧情": 0.7
       }
     },
     {
@@ -639,7 +637,7 @@
           "url": "https://www.bilibili.com/video/BV1yJk9z7ET2"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214969-ODQE9OC4V2G6.jpg",
+      "cover_url": "covers/214969.jpg",
       "genres": [
         "推理",
         "悬疑",
@@ -718,8 +716,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "推理": 0.95,
-        "悬疑": 0.85,
+        "推理": 0.92,
+        "悬疑": 0.8,
         "奇幻": 0.7,
         "冒险": 0.65
       }
@@ -753,12 +751,12 @@
           "url": "https://www.bilibili.com/video/BV1zQknzjEKF"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206798-l3AEHqEbKlUi.png",
+      "cover_url": "covers/206798.png",
       "genres": [
         "恋爱",
-        "奇幻",
-        "日常",
         "搞笑",
+        "日常",
+        "奇幻",
         "萌系"
       ],
       "tags": [],
@@ -837,11 +835,11 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.92,
-        "奇幻": 0.78,
-        "日常": 0.72,
-        "搞笑": 0.68,
-        "萌系": 0.6
+        "恋爱": 0.9,
+        "搞笑": 0.85,
+        "日常": 0.8,
+        "奇幻": 0.7,
+        "萌系": 0.65
       }
     },
     {
@@ -873,12 +871,12 @@
           "url": "https://www.bilibili.com/video/BV1txUYz5ENS"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207251-1opGPW7xVHQ8.jpg",
+      "cover_url": "covers/207251.jpg",
       "genres": [
-        "奇幻",
         "搞笑",
         "战斗",
-        "剧情"
+        "奇幻",
+        "神魔"
       ],
       "tags": [],
       "summary": "貧民街＜スラム＞で育った心優しい少年・イルマが、マフィアの若頭＜ボス＞に!? 繰り広げられるのは、本格アクションコメディー。\r\n\r\n2023年9月より、漫画・hiro者氏、原案・西修氏による同名人気連載作がスタート。2024年には「次にくるマンガ大賞」コミックス部門第2位を受賞し、作品累計発行部数166万部を突破（2026年10月現在）。大きな支持を集める話題作が、2027年1月よりNHK総合にてTVアニメ放送開始！\r\n\r\n暴力や犯罪は当たり前の貧民街(スラム)で暮らす、心優しい少年・イルマ。どんな空腹でも食料を分け与え、どんな人でもみな助ける。そんなイルマの前にある日、重傷を負った老人が現れる。実は、マフィア組織【バビル】のドン・サリバンで、彼を助けたことでイルマの人生は一変！ サリバンの孫として育てられることになってしまう…。\r\n\r\nファミリーを守るため、立派な若頭(ボス)になるため、イルマの波乱万丈なマフィア生活が始まる！",
@@ -945,10 +943,10 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.85,
-        "搞笑": 0.8,
-        "战斗": 0.7,
-        "剧情": 0.6
+        "搞笑": 0.85,
+        "战斗": 0.8,
+        "奇幻": 0.75,
+        "神魔": 0.7
       }
     },
     {
@@ -980,7 +978,7 @@
           "url": "https://www.bilibili.com/video/BV1WNph6SEH6"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209661-zEjpDrMrMWw7.png",
+      "cover_url": "covers/209661.png",
       "genres": [
         "奇幻",
         "战斗",
@@ -1065,8 +1063,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.88,
-        "战斗": 0.72,
+        "奇幻": 0.9,
+        "战斗": 0.75,
         "冒险": 0.6
       }
     },
@@ -1107,12 +1105,11 @@
           "url": "https://www.bilibili.com/video/BV1L8k4zdEsX"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211258-fVTbozNEWTJ1.jpg",
+      "cover_url": "covers/211258.jpg",
       "genres": [
         "异世界",
         "奇幻",
-        "龙傲天",
-        "日常"
+        "龙傲天"
       ],
       "tags": [],
       "summary": "オンラインゲーム「ソード・アンド・ソーサリス」の\r\nトッププレイヤーに上り詰めた40歳独身の大迫聡は、\r\nログイン中の事故によって命を落としてしまう。\r\n\r\n目を覚ました場所は、なんとゲームとそっくりの異世界！\r\nしかも女神の計らいによって、ゲーム内で育て上げた大賢者「ゼロス・マーリン」の\r\nステータスをすべて引き継いでいた。\r\n\r\n規格外の魔法を操りながらも、ゼロスの望みは静かな土地で穏やかに暮らすこと。\r\nしかし、野盗に襲われた公爵令嬢セレスティーナを助けたことから、\r\n彼女の家庭教師を務めることに。\r\n\r\n魔法が使えず悩んでいた少女を導き、\r\nさらには新たな弟子とも出会っていくゼロス。\r\nそして、この世界にはどうやら彼以外にも“元プレイヤー”がいるらしく――!?\r\n\r\n気ままな生活を目指すアラフォー賢者の、ままならない異世界生活が始まる！",
@@ -1154,10 +1151,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "异世界": 0.98,
+        "异世界": 0.97,
         "奇幻": 0.9,
-        "龙傲天": 0.85,
-        "日常": 0.6
+        "龙傲天": 0.82
       }
     },
     {
@@ -1193,13 +1189,12 @@
           "url": "https://www.bilibili.com/video/BV1pMCJzDEzu"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216858-NzPvwHTaYzID.png",
+      "cover_url": "covers/216858.png",
       "genres": [
-        "催泪",
         "治愈",
+        "催泪",
         "日常",
-        "剧情",
-        "泡面番"
+        "剧情"
       ],
       "tags": [],
       "summary": "个性固执的70岁老人阿源，收养了过世女儿留下的3岁孙女小春。过去只顾着工作而忽略家庭、导致妻女离去的他，从此独自生活，面对年幼的小春，日常中充满接连不断的困惑。即便如此，在笨拙却竭尽全力面对小春的过程中，阿源渐渐回想起几乎遗忘的家庭温暖。这是一个描绘笨拙祖父与天真孙女如何成为真正家人的，令人又笑又泪的温馨故事。",
@@ -1235,8 +1230,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "催泪": 0.85,
-        "治愈": 0.8,
+        "治愈": 0.85,
+        "催泪": 0.8,
         "日常": 0.75,
         "剧情": 0.7
       }
@@ -1275,9 +1270,8 @@
           "url": "https://www.bilibili.com/video/BV1qXknz1EhN"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219618-UXxjFAtf3MNt.jpg",
+      "cover_url": "covers/219618.jpg",
       "genres": [
-        "超能力",
         "搞笑"
       ],
       "tags": [],
@@ -1357,8 +1351,7 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "超能力": 0.72,
-        "搞笑": 0.68
+        "搞笑": 0.72
       }
     },
     {
@@ -1390,7 +1383,7 @@
           "url": "https://www.bilibili.com/video/BV1nFSEzfED2"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219621-1Knelst55abX.jpg",
+      "cover_url": "covers/219621.jpg",
       "genres": [
         "偶像",
         "战斗",
@@ -1523,7 +1516,7 @@
           "url": "https://www.bilibili.com/video/BV1iQS8zXEs8"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199590-bqlV0VQajBkN.jpg",
+      "cover_url": "covers/199590.jpg",
       "genres": [
         "历史",
         "剧情"
@@ -1665,7 +1658,7 @@
           "url": "https://www.bilibili.com/video/BV17MSTzRE7W"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205430-IHRAUif90fki.png",
+      "cover_url": "covers/205430.png",
       "genres": [
         "奇幻",
         "冒险",
@@ -1764,7 +1757,7 @@
       "tag_confidence": {
         "奇幻": 0.85,
         "冒险": 0.8,
-        "治愈": 0.75,
+        "治愈": 0.7,
         "日常": 0.6
       }
     },
@@ -1826,7 +1819,7 @@
           "url": "https://www.bilibili.com/video/BV1741iz8EGS"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213752-YfDpYySkg9ZM.jpg",
+      "cover_url": "covers/213752.jpg",
       "genres": [
         "搞笑",
         "战斗",
@@ -1923,7 +1916,7 @@
       "tag_confidence": {
         "搞笑": 0.85,
         "战斗": 0.8,
-        "恋爱": 0.75
+        "恋爱": 0.7
       }
     },
     {
@@ -1960,11 +1953,12 @@
           "url": "https://www.bilibili.com/video/BV11KS4zoEzR"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217433-FMRlzJZ64Yzw.jpg",
+      "cover_url": "covers/217433.jpg",
       "genres": [
         "恋爱",
         "奇幻",
-        "神魔"
+        "神魔",
+        "悬疑"
       ],
       "tags": [],
       "summary": "6年前、大規模な爆発が起きるも死者ゼロという「奇跡」が起きた街、逢摩(おうま)。\r\n\r\n空に謎の球体「グラス・サン」が浮かぶこの街で、\r\nどこか周囲に馴染めず退屈な日々を送る少年、\r\n燎メラ(かがりめら)は、16歳の誕生日に、謎の少女サーティーンと出会う。\r\n\r\n彼女との出会いにより、モノクロだったメラの日常は鮮やかに色づき始めるが、それと同時に、街では異変が起き始めていた───。",
@@ -2040,7 +2034,8 @@
       "tag_confidence": {
         "恋爱": 0.85,
         "奇幻": 0.8,
-        "神魔": 0.75
+        "神魔": 0.75,
+        "悬疑": 0.6
       }
     },
     {
@@ -2077,11 +2072,10 @@
           "url": "https://www.bilibili.com/video/BV12WkUzuEzZ"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx173334-swSZ8tepzbOw.jpg",
+      "cover_url": "covers/173334.jpg",
       "genres": [
         "奇幻",
-        "日常",
-        "泡面番"
+        "搞笑"
       ],
       "tags": [],
       "summary": "为了守护人们的笑容与快乐，今天也在不为人知的地方默默活动的「淘气！刀剑男士」现在，出阵！！",
@@ -2119,7 +2113,7 @@
       "source_type": "",
       "tag_confidence": {
         "奇幻": 0.72,
-        "日常": 0.6
+        "搞笑": 0.68
       }
     },
     {
@@ -2164,12 +2158,12 @@
           "url": "https://www.bilibili.com/video/BV1fR1uzxERR"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188892-Ri32v0CZDL3z.png",
+      "cover_url": "covers/188892.png",
       "genres": [
         "恋爱",
         "校园",
         "搞笑",
-        "青春"
+        "后宫"
       ],
       "tags": [],
       "summary": "川井モナ17歳。息をするようにモテる女。\r\n今まで自分になびかない男などいなかった彼女の前に、\r\n唯一オチない男・黒岩メダカが現れた。\r\n\r\n「アイツのことなんか好きじゃない！」\r\nそう言いながら、メダカを惚れさせようと奮闘するモナ。\r\nしかし、気づけば自分が恋にオチていた！\r\n\r\n自分の“好き”を自覚したモナが、次に目指すはメダカとのお付き合い。\r\nしかし、旭……そして新たなライバルの登場によって、\r\n恋模様はさらに波乱の展開へ――!?\r\n\r\n果たしてモナの想いは成就するのか？\r\nＴＶアニメ『黒岩メダカに私の可愛いが通じない』\r\n第２期、いよいよ開幕ですッ！",
@@ -2244,8 +2238,8 @@
       "tag_confidence": {
         "恋爱": 0.95,
         "校园": 0.85,
-        "搞笑": 0.7,
-        "青春": 0.6
+        "搞笑": 0.75,
+        "后宫": 0.6
       }
     },
     {
@@ -2282,7 +2276,7 @@
           "url": "https://www.bilibili.com/video/BV11h1AzmEgP"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197619-MS9mvIPyFC0j.png",
+      "cover_url": "covers/197619.png",
       "genres": [
         "奇幻",
         "恋爱",
@@ -2380,7 +2374,7 @@
       "source_type": "",
       "tag_confidence": {
         "奇幻": 0.9,
-        "恋爱": 0.8,
+        "恋爱": 0.75,
         "超能力": 0.7
       }
     },
@@ -2413,10 +2407,11 @@
           "url": "https://www.bilibili.com/video/BV1ts2nzzEud"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197620-COEsbB1otIdR.png",
+      "cover_url": "covers/197620.png",
       "genres": [
         "战斗",
-        "奇幻"
+        "奇幻",
+        "历史"
       ],
       "tags": [],
       "summary": "TVアニメ『SEKIRO: NO DEFEAT』の放送が2027年1月より決定いたしました。本作は劇場版のストーリーを踏襲しつつ、新規エピソードや新規カットを多数追加して再構築された、全8話のTVシリーズとなります。",
@@ -2494,8 +2489,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "战斗": 0.85,
-        "奇幻": 0.6
+        "战斗": 0.9,
+        "奇幻": 0.75,
+        "历史": 0.6
       }
     },
     {
@@ -2535,7 +2531,7 @@
           "url": "https://www.bilibili.com/video/BV1LPUMzpEzq"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209221-QBpwh553rVNr.png",
+      "cover_url": "covers/209221.png",
       "genres": [
         "异世界",
         "奇幻",
@@ -2628,11 +2624,10 @@
           "url": "https://www.bilibili.com/video/BV1dBCjzYEjg"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213498-VzyfUSSa1eTx.png",
+      "cover_url": "covers/213498.png",
       "genres": [
         "美食",
-        "搞笑",
-        "冒险"
+        "搞笑"
       ],
       "tags": [],
       "summary": "普通じゃ味わえない、極上グルメ体験がここにある──！？50000点の美味を求めて美少女（中身はおじさん）が世界各地のディープなスポットに赴き、現地の怪しくも魅惑的な料理の数々を喰らう！ノンフィクション＆カオス＆ハードグルメリポートアニメ！",
@@ -2712,8 +2707,7 @@
       "source_type": "",
       "tag_confidence": {
         "美食": 0.95,
-        "搞笑": 0.7,
-        "冒险": 0.6
+        "搞笑": 0.6
       }
     },
     {
@@ -2745,7 +2739,7 @@
           "url": "https://www.bilibili.com/video/BV1AiC1ztE7Q"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194030-pntX23odcXON.jpg",
+      "cover_url": "covers/194030.jpg",
       "genres": [
         "异世界",
         "奇幻",
@@ -2881,7 +2875,7 @@
           "url": "https://www.bilibili.com/video/BV1PaxC6hEDc"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx200578-F1U6GNXA0p3l.png",
+      "cover_url": "covers/200578.png",
       "genres": [
         "恋爱",
         "搞笑"
@@ -2956,8 +2950,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.96,
-        "搞笑": 0.62
+        "恋爱": 0.95,
+        "搞笑": 0.6
       }
     },
     {
@@ -3017,7 +3011,7 @@
           "url": "https://www.bilibili.com/video/BV1oc2Ez7ECq"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203116-d21HYBfgobvp.png",
+      "cover_url": "covers/203116.png",
       "genres": [],
       "tags": [],
       "summary": "ここはカリスマハウス。\r\n今日もカリスマな彼らは己の中のカリスマ性を見つめている。\r\n\r\nが、彼らはまだ『真のカリスマ』には辿り着けていないと言える。\r\n故にこうしてカリスマどうしで身を寄せあい、日々カリスマ性を育み、\r\nさらなる高みを目指すいわば仮住まいの状態。\r\n世間には嘲笑する者もいるだろう。\r\nが、カリスマな彼らにはノーダメージ。\r\nむしろそういった逆境を糧にさらなるカリスマを生成し、\r\n見事な『カリスマチャージ』を蓄積させていく。\r\nチャージの先にあるものとは......！？\r\n\r\n凡人にはよくわからないと思いますが、",
@@ -3140,7 +3134,7 @@
           "url": "https://www.bilibili.com/video/BV1wANb6aEca"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214055-TiRmRTuElSJb.jpg",
+      "cover_url": "covers/214055.jpg",
       "genres": [
         "末世",
         "战斗",
@@ -3190,10 +3184,10 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "末世": 0.92,
-        "战斗": 0.88,
-        "冒险": 0.8,
-        "科幻": 0.72,
+        "末世": 0.9,
+        "战斗": 0.85,
+        "冒险": 0.75,
+        "科幻": 0.7,
         "暗黑": 0.6
       }
     },
@@ -3234,13 +3228,12 @@
           "url": "https://www.bilibili.com/video/BV19yCzzoEw9"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216624-ZgSowlLTtu3G.png",
+      "cover_url": "covers/216624.png",
       "genres": [
         "奇幻",
         "战斗",
         "冒险",
-        "龙傲天",
-        "热血"
+        "龙傲天"
       ],
       "tags": [],
       "summary": "突如其来出现了一座神秘之「塔」，凶暴魔物横行，赌上性命的猎人游戏就此展开。F级吊车尾猎人金孔子，每天嫉妒着排行第一的「炎帝」，过着毫不起眼的日子。某天，他获得了以「自身死亡」发动的S+级复制技能，昔日最强猎人「剑帝」更成了他的背后灵搭档！立志从最底层登顶的孔子，与攀登至最高层前夕沦为背后灵的「剑帝」，这对异色搭档挑战「塔」的冒险正式展开！",
@@ -3311,8 +3304,7 @@
         "奇幻": 0.9,
         "战斗": 0.85,
         "冒险": 0.8,
-        "龙傲天": 0.7,
-        "热血": 0.6
+        "龙傲天": 0.65
       }
     },
     {
@@ -3344,14 +3336,14 @@
           "url": "https://www.bilibili.com/video/BV1Xo15z8ErQ"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220422-82UpI3c4CIPS.jpg",
+      "cover_url": "covers/220422.jpg",
       "genres": [
         "异世界",
         "乙女",
         "恋爱",
         "搞笑",
         "奇幻",
-        "反派主角"
+        "校园"
       ],
       "tags": [],
       "summary": "通り魔に刺され人生を終えた平凡なモブJK・田中英美里。\r\n気が付くと、大好きな乙女ゲーム『ときめき魔法学園』（通称『ときマホ』）に登場する\r\n悪役令嬢・サンドレインに転生していた。\r\n\r\nしかし、なぜか前世から「モブ顔」を引き継いでいて、\r\n「モブ顔令嬢」として生きることになってしまい──⁉\r\n\r\nゲーム通りであれば、正ヒロイン登場によりサンドレインの人生は破滅エンドを迎えることに。\r\n目立たず穏やかに生きていくはずが、婚約者のシュタイン王子や執事のフレディ、\r\n前世からの推し・ジェラルドをはじめ、なぜか周囲からの好感度はインフレ状態。\r\n\r\n正ヒロインや他のキャラたちも巻き込んで、全員でハッピーエンドを勝ち取れるのか⁉\r\n\r\n目指せ破滅エンド回避！「モブ顔」悪役令嬢のドタバタラブコメ、開幕‼",
@@ -3387,12 +3379,12 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "异世界": 0.95,
-        "乙女": 0.9,
-        "恋爱": 0.85,
-        "搞笑": 0.8,
+        "异世界": 0.9,
+        "乙女": 0.85,
+        "恋爱": 0.8,
+        "搞笑": 0.75,
         "奇幻": 0.7,
-        "反派主角": 0.65
+        "校园": 0.6
       }
     },
     {
@@ -3419,12 +3411,11 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183960-Hgd9AMxsOyPa.jpg",
+      "cover_url": "covers/183960.jpg",
       "genres": [
         "异世界",
         "奇幻",
         "冒险",
-        "智斗",
         "战斗"
       ],
       "tags": [],
@@ -3499,10 +3490,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "异世界": 0.97,
-        "奇幻": 0.9,
-        "冒险": 0.85,
-        "智斗": 0.75,
+        "异世界": 0.95,
+        "奇幻": 0.85,
+        "冒险": 0.8,
         "战斗": 0.6
       }
     },
@@ -3540,7 +3530,7 @@
           "url": "https://www.bilibili.com/video/BV19Qpp6LE2G"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186822-B2zr3LYps5Zh.png",
+      "cover_url": "covers/186822.png",
       "genres": [
         "恋爱",
         "百合",
@@ -3623,7 +3613,7 @@
         "百合": 0.85,
         "校园": 0.8,
         "音乐": 0.75,
-        "青春": 0.7
+        "青春": 0.65
       }
     },
     {
@@ -3668,7 +3658,7 @@
           "url": "https://www.bilibili.com/video/BV1e5CizDES8"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204579-2MZs9F70Fp2M.png",
+      "cover_url": "covers/204579.png",
       "genres": [
         "校园",
         "搞笑",
@@ -3787,12 +3777,12 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx208766-FIvJRb63ztBJ.jpg",
+      "cover_url": "covers/208766.jpg",
       "genres": [
         "青春",
         "校园",
-        "群像",
-        "剧情"
+        "剧情",
+        "群像"
       ],
       "tags": [],
       "summary": "講談社「月刊少年シリウス」で連載中の園山ゆきのによる『ブレス』。\r\n\r\nメイクアップアーティストになる夢を諦めた宇田川アイアと、モデルへの憧れを抱きながらも踏み出せずにいた炭崎純。やりたいことを隠し、周りに合わせてきた2人は、学園祭のコンテストをきっかけに、“メイク”で夢へ歩き出す――\r\n\r\n悩み、壁にぶつかりながらも夢に挑み続ける熱いストーリーと、リアルなメイク描写が話題を呼び、累計発行部数125万部を突破している人気作品がついにTVアニメ化！\r\n\r\nアニメーション制作はA-1Picturesが担当。監督・北村翔太郎を筆頭に実力派スタッフが集結し、眩しいほどに輝く青春群像劇を色鮮やかに描き出す――！",
@@ -3880,8 +3870,8 @@
       "tag_confidence": {
         "青春": 0.9,
         "校园": 0.85,
-        "群像": 0.7,
-        "剧情": 0.65
+        "剧情": 0.75,
+        "群像": 0.6
       }
     },
     {
@@ -3912,7 +3902,7 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx216404-FnJwb9h3Bn0Y.jpg",
+      "cover_url": "covers/216404.jpg",
       "genres": [
         "恋爱",
         "青春",
@@ -3953,8 +3943,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "青春": 0.88,
+        "恋爱": 0.92,
+        "青春": 0.9,
         "校园": 0.72,
         "剧情": 0.6
       }
@@ -3988,11 +3978,10 @@
           "url": "https://www.bilibili.com/video/BV1eA1kzgE15"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219866-c3SfrQJC1B4c.png",
+      "cover_url": "covers/219866.png",
       "genres": [
         "异世界",
         "奇幻",
-        "龙傲天",
         "冒险"
       ],
       "tags": [],
@@ -4037,7 +4026,6 @@
       "tag_confidence": {
         "异世界": 0.98,
         "奇幻": 0.85,
-        "龙傲天": 0.72,
         "冒险": 0.6
       }
     },
@@ -4070,7 +4058,7 @@
           "url": "https://www.bilibili.com/video/BV1RbUazpEGH"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189121-crIK004K2ZA0.png",
+      "cover_url": "covers/189121.png",
       "genres": [
         "音乐",
         "剧情",
@@ -4144,10 +4132,10 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "音乐": 0.98,
-        "剧情": 0.85,
-        "群像": 0.8,
-        "青春": 0.7
+        "音乐": 0.95,
+        "剧情": 0.8,
+        "群像": 0.7,
+        "青春": 0.65
       }
     },
     {
@@ -4184,7 +4172,7 @@
           "url": "https://www.bilibili.com/video/BV1zFkUzdEqU"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx196333-HRmwgn8j8tvi.jpg",
+      "cover_url": "covers/196333.jpg",
       "genres": [
         "日常",
         "治愈",
@@ -4325,7 +4313,7 @@
           "url": "https://www.bilibili.com/video/BV1hMywzDEpt"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx199337-ZGs9fsoxYT6N.jpg",
+      "cover_url": "covers/199337.jpg",
       "genres": [
         "战斗",
         "热血",
@@ -4445,7 +4433,7 @@
           "url": "https://www.bilibili.com/video/BV1j8ULBZEdg"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx202564-gueNtbyEJWfm.jpg",
+      "cover_url": "covers/202564.jpg",
       "genres": [
         "恋爱",
         "校园",
@@ -4609,13 +4597,13 @@
           "url": "https://www.bilibili.com/video/BV1FF1vzFEAi"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204747-INMrngH10Kwq.png",
+      "cover_url": "covers/204747.png",
       "genres": [
         "战斗",
         "热血",
         "超能力",
-        "群像",
-        "搞笑"
+        "搞笑",
+        "群像"
       ],
       "tags": [],
       "summary": "趣味でヒーローを始めた男、サイタマ。\n3年間の特訓により、\nあらゆる敵を一撃で倒す無敵のパワーを手に入れた彼は、\nひょんなことから弟子となったジェノスと共に、\n職業としてのヒーローが所属する\n組織・ヒーロー協会に入り、日々活動している。\nそんなある日、\n突如現れた怪人協会を名乗る怪人達に\n幹部の子供を人質に取られてしまったヒーロー協会。\nS級ヒーロー達が集まり、\n人質奪還のために怪人協会のアジトへの\n突入作戦が練られる。\n一方、ヒーロー達との戦いの最中怪人協会に連れ去られた\n“人間怪人”ガロウは、そのアジトで目を覚ます。",
@@ -4665,11 +4653,11 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "战斗": 0.95,
-        "热血": 0.9,
-        "超能力": 0.75,
-        "群像": 0.65,
-        "搞笑": 0.6
+        "战斗": 0.98,
+        "热血": 0.95,
+        "超能力": 0.85,
+        "搞笑": 0.8,
+        "群像": 0.7
       }
     },
     {
@@ -4717,7 +4705,7 @@
           "url": "https://www.bilibili.com/video/BV1uoyBz9EbM"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx205130-oasZ91IQMhMN.jpg",
+      "cover_url": "covers/205130.jpg",
       "genres": [
         "历史",
         "剧情",
@@ -4805,9 +4793,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "历史": 0.95,
-        "剧情": 0.8,
-        "冒险": 0.7
+        "历史": 0.97,
+        "剧情": 0.82,
+        "冒险": 0.62
       }
     },
     {
@@ -4844,7 +4832,7 @@
           "url": "https://www.bilibili.com/video/BV1a2sk6ME4X"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx207328-IukfCTafnp3u.jpg",
+      "cover_url": "covers/207328.jpg",
       "genres": [
         "奇幻",
         "冒险",
@@ -4956,7 +4944,7 @@
           "url": "https://www.bilibili.com/video/BV1vtTf6CEiZ"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213052-RzCXgG576ilW.jpg",
+      "cover_url": "covers/213052.jpg",
       "genres": [
         "恋爱",
         "少女",
@@ -5031,7 +5019,7 @@
         "恋爱": 0.9,
         "少女": 0.85,
         "校园": 0.75,
-        "剧情": 0.6
+        "剧情": 0.7
       }
     },
     {
@@ -5068,11 +5056,10 @@
           "url": "https://www.bilibili.com/video/BV17VnU6nEqM"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213360-xNEWCLeQkXkI.jpg",
+      "cover_url": "covers/213360.jpg",
       "genres": [
         "职场",
-        "剧情",
-        "青春"
+        "剧情"
       ],
       "tags": [],
       "summary": "「你接下来要见识的，正是落语的历史本身。」自幼追随身为落语家的父亲、深深着迷于落语表演，并立志登上落语界最高阶级「真打」的樱咲朱音。随着高中毕业，她正式拜入志熊一门，以「阿良川朱音」的身份踏出了落语家的第一步。朱音所造访的，是几乎每天都会上演落语的定席之一——弥荣亭。在这个「真打」云集的落语家大本营里，朱音的修行正式拉开序幕。落语家们在语言艺术的极致领域中激烈交锋，正统落语传奇——「前座修行篇」正式开幕！",
@@ -5153,8 +5140,7 @@
       "source_type": "",
       "tag_confidence": {
         "职场": 0.72,
-        "剧情": 0.7,
-        "青春": 0.62
+        "剧情": 0.68
       }
     },
     {
@@ -5191,7 +5177,7 @@
           "url": "https://www.bilibili.com/video/BV1ePMT6AEX7"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213877-Qw4fKRit5DP3.jpg",
+      "cover_url": "covers/213877.jpg",
       "genres": [
         "战斗",
         "暗黑",
@@ -5308,7 +5294,7 @@
           "url": "https://www.bilibili.com/video/BV141kmzKEwu"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214537-iwCVAJaviFw2.png",
+      "cover_url": "covers/214537.png",
       "genres": [
         "战斗",
         "奇幻"
@@ -5418,7 +5404,7 @@
           "url": "https://www.bilibili.com/video/BV1kpk9zLECn"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217011-QvTccL06Wc4d.jpg",
+      "cover_url": "covers/217011.jpg",
       "genres": [
         "奇幻",
         "治愈",
@@ -5535,7 +5521,7 @@
           "url": "https://www.bilibili.com/video/BV1J5WU6hET5"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx177704-f2TBC7j9d7ug.png",
+      "cover_url": "covers/177704.png",
       "genres": [
         "奇幻",
         "战斗",
@@ -5624,7 +5610,7 @@
         "战斗": 0.9,
         "热血": 0.85,
         "搞笑": 0.8,
-        "校园": 0.7,
+        "校园": 0.75,
         "冒险": 0.6
       }
     },
@@ -5657,7 +5643,7 @@
           "url": "https://www.bilibili.com/video/BV19QSxzTEng"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185697-hAEKGqiaUF2N.jpg",
+      "cover_url": "covers/185697.jpg",
       "genres": [
         "科幻",
         "奇幻"
@@ -5722,7 +5708,7 @@
       "source_type": "",
       "tag_confidence": {
         "科幻": 0.85,
-        "奇幻": 0.6
+        "奇幻": 0.7
       }
     },
     {
@@ -5758,13 +5744,12 @@
           "url": "https://www.bilibili.com/video/BV1WwkRzUE3L"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx185699-LBNuYhvjYoHB.jpg",
+      "cover_url": "covers/185699.jpg",
       "genres": [
         "治愈",
         "日常",
         "美食",
-        "萌系",
-        "职场"
+        "萌系"
       ],
       "tags": [],
       "summary": "猫だけで営むお店『ラーメン赤猫』、そこにバイトの面接で訪れた人間の珠子。\r\n正直に犬派と答えた彼女はあっさりと採用が決まり、任されたお仕事は猫たちのお世話係。\r\nブラッシングを通じて垣間見える猫模様に、様々なお客様が織りなす人間模様。\r\n身体も心も温まる『ラーメン赤猫』、愛しさ大盛り、召し上がれ。",
@@ -5849,11 +5834,10 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "治愈": 0.95,
-        "日常": 0.9,
-        "美食": 0.85,
-        "萌系": 0.75,
-        "职场": 0.6
+        "治愈": 0.9,
+        "日常": 0.85,
+        "美食": 0.8,
+        "萌系": 0.65
       }
     },
     {
@@ -5893,12 +5877,13 @@
           "url": "https://www.bilibili.com/video/BV17iCtzeEb3"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx188546-D7i6uOvfGD9p.jpg",
+      "cover_url": "covers/188546.jpg",
       "genres": [
         "恋爱",
         "日常",
         "治愈",
-        "萌系"
+        "萌系",
+        "青春"
       ],
       "tags": [],
       "summary": "「俺が責任とって悠兄を\r\n幸せにするんだ」\r\n\r\n小学生の椿は、\r\n幼馴染の高校生・悠のことが大好き。\r\n幼い頃に傷をつけてしまった責任を感じ、\r\n悠を絶対幸せにすると心に誓っている。\r\nだけど年の離れた悠は、\r\n椿が可愛くて完全に子ども扱い。\r\n椿もカッコよく悠を守りたいのに、\r\nなかなか上手くいかなくて空回り。\r\n\r\n「次はぜっっっったい守ってみせる……！」\r\n\r\n身長差42cm、年の差6歳。\r\n背伸びしたい小学生\r\n×\r\nおっとり高校生お兄さんの、\r\nきらめくあまキュンデイズ。",
@@ -5973,8 +5958,9 @@
       "tag_confidence": {
         "恋爱": 0.9,
         "日常": 0.85,
-        "治愈": 0.7,
-        "萌系": 0.65
+        "治愈": 0.75,
+        "萌系": 0.7,
+        "青春": 0.6
       }
     },
     {
@@ -6011,13 +5997,12 @@
           "url": "https://www.bilibili.com/video/BV1dnCbzYEuw"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx189323-gHXhqIOBUY8F.jpg",
+      "cover_url": "covers/189323.jpg",
       "genres": [
         "网游",
         "奇幻",
-        "战斗",
         "冒险",
-        "热血"
+        "战斗"
       ],
       "tags": [],
       "summary": "『シャングリラ・フロンティア』では、プレイ開始早々に、ユニークモンスター「七つの最強種」の一角、夜襲のリュカオーンと戦い「呪い」持ちとなってしまったサンラク。\nしかし、強力な魔法を操るNPC、エムルを相棒にし、その親姉弟たちとも協力関係を結び、持ち前のゲームスキルを武器に邁進。クソゲー仲間のアーサー・ペンシルゴンとオイカッツォと共闘して、リュカオーンと同じく「七つの最強種」の墓守のウェザエモンを撃破。\n今ではシャンフロをプレイするゲーマー、ゲームを作ったユートピア社の面々に知れ渡る存在に。\n仲間との出会い、宿敵との邂逅を経たサンラクは、シャンフロに少しの間“お休み”を告げ、魚臣慧（オイカッツォ）に誘われ助っ人参戦するゲームの祭典「グローバル・ゲーム・コンペティション』へ。\n同じく助っ人参戦の天音永遠（ペンシルゴン）らと共に、シャンフロエンジン採用の新作VR格闘ゲーム『ギャラクシア・ヒーローズ：カオス』で、全米最強のプロチーム「Star Rain」戦いを挑む！",
@@ -6105,9 +6090,8 @@
       "tag_confidence": {
         "网游": 0.98,
         "奇幻": 0.85,
-        "战斗": 0.8,
-        "冒险": 0.75,
-        "热血": 0.6
+        "冒险": 0.8,
+        "战斗": 0.75
       }
     },
     {
@@ -6155,7 +6139,7 @@
           "url": "https://www.bilibili.com/video/BV1r5CgzREGL"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx197095-DkwWaBqiNTlY.jpg",
+      "cover_url": "covers/197095.jpg",
       "genres": [
         "异世界",
         "奇幻",
@@ -6209,8 +6193,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "异世界": 0.9,
-        "奇幻": 0.88,
+        "异世界": 0.85,
+        "奇幻": 0.9,
         "冒险": 0.85,
         "战斗": 0.6
       }
@@ -6244,7 +6228,7 @@
           "url": "https://www.bilibili.com/video/BV1scpHzrEEP"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx198728-vuqIf9HHt6s7.jpg",
+      "cover_url": "covers/198728.jpg",
       "genres": [
         "历史",
         "剧情",
@@ -6286,7 +6270,7 @@
       "tag_confidence": {
         "历史": 0.95,
         "剧情": 0.8,
-        "群像": 0.6
+        "群像": 0.65
       }
     },
     {
@@ -6327,7 +6311,7 @@
           "url": "https://www.bilibili.com/video/BV1G11kzrECx"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209224-yaEd8jRwXT7R.png",
+      "cover_url": "covers/209224.png",
       "genres": [
         "异世界",
         "奇幻",
@@ -6413,7 +6397,7 @@
         "异世界": 0.95,
         "奇幻": 0.85,
         "网游": 0.8,
-        "冒险": 0.75
+        "冒险": 0.7
       }
     },
     {
@@ -6445,7 +6429,7 @@
           "url": "https://www.bilibili.com/video/BV1HesW6eE7U"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210157-imNeWrCSUsez.jpg",
+      "cover_url": "covers/210157.jpg",
       "genres": [
         "偶像",
         "音乐",
@@ -6524,9 +6508,9 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "偶像": 0.95,
-        "音乐": 0.85,
-        "校园": 0.85,
+        "偶像": 0.98,
+        "音乐": 0.9,
+        "校园": 0.9,
         "青春": 0.75,
         "少女": 0.7
       }
@@ -6560,12 +6544,11 @@
           "url": "https://www.bilibili.com/video/BV17hCqzfEr9"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210199-THddm86dG5PI.jpg",
+      "cover_url": "covers/210199.jpg",
       "genres": [
         "战斗",
         "悬疑",
-        "智斗",
-        "剧情"
+        "智斗"
       ],
       "tags": [],
       "summary": "怪人、現る──…。幼少期から殺し屋としての英才教育を受けどんな敵も6秒以内に鮮やかに葬り去る最強の天才殺し屋“ファブル”こと佐藤明──「1年間誰も殺してはならない」というボスの指令のもと数々のトラブルに見舞われながらも、平和な日常を取り戻した矢先……新たな魔の手が忍び寄る──陰謀と策略が蠢く新章──。明は「誰も殺さない」という最大のミッションを遂行することはできるのか──？命を懸けた「死のドラマ」が幕を開ける──。",
@@ -6623,9 +6606,8 @@
       "source_type": "",
       "tag_confidence": {
         "战斗": 0.85,
-        "悬疑": 0.75,
-        "智斗": 0.7,
-        "剧情": 0.65
+        "悬疑": 0.7,
+        "智斗": 0.6
       }
     },
     {
@@ -6669,10 +6651,10 @@
           "url": "https://www.bilibili.com/video/BV1anyhzKEf8"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx211070-tyvpjqxP1ctx.png",
+      "cover_url": "covers/211070.png",
       "genres": [
-        "恋爱",
         "悬疑",
+        "恋爱",
         "推理"
       ],
       "tags": [],
@@ -6751,8 +6733,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.85,
-        "悬疑": 0.8,
+        "悬疑": 0.85,
+        "恋爱": 0.8,
         "推理": 0.6
       }
     },
@@ -6785,7 +6767,7 @@
           "url": "https://www.bilibili.com/video/BV1xs4B6REhP"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214049-8lsk5vf0XIdu.jpg",
+      "cover_url": "covers/214049.jpg",
       "genres": [
         "恋爱",
         "搞笑"
@@ -6867,8 +6849,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "搞笑": 0.75
+        "恋爱": 0.85,
+        "搞笑": 0.8
       }
     },
     {
@@ -6908,7 +6890,7 @@
           "url": "https://www.bilibili.com/video/BV1u1kQzQE63"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214461-CDL87KmAgfe8.png",
+      "cover_url": "covers/214461.png",
       "genres": [
         "奇幻"
       ],
@@ -6982,7 +6964,7 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.9
+        "奇幻": 0.92
       }
     },
     {
@@ -7014,7 +6996,7 @@
           "url": "https://www.bilibili.com/video/BV1pcSFzjEQ3"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214973-KBWQ0gFtXs3I.png",
+      "cover_url": "covers/214973.png",
       "genres": [
         "萌系",
         "搞笑",
@@ -7076,13 +7058,10 @@
           "url": "https://www.bilibili.com/video/BV1wKC7zLEyd"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx215695-yMA5eRI5lz9f.png",
+      "cover_url": "covers/215695.png",
       "genres": [
-        "萌系",
-        "治愈",
-        "日常",
         "奇幻",
-        "泡面番"
+        "萌系"
       ],
       "tags": [],
       "summary": "モフモフ、ただいま地球侵入中！\r\n宇宙のどこかにある不思議な惑星にすむ、\r\n個性的で好奇心旺盛なモフモフした存在、「モフモフ」。\r\n地球への侵入作戦を開始したモフモフたちがたどり着いたのは、\r\nヒトが暮らす大きなすみか。\r\nすべてのモノにワクワクでドキドキなモフモフたちによる、\r\n楽しくて、真剣で、小さな大冒険がはじまる。",
@@ -7112,10 +7091,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "萌系": 0.85,
-        "治愈": 0.75,
-        "日常": 0.7,
-        "奇幻": 0.65
+        "奇幻": 0.72,
+        "萌系": 0.7
       }
     },
     {
@@ -7147,7 +7124,7 @@
           "url": "https://www.bilibili.com/video/BV1Q1CjzZESk"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217070-Muh7Kjw4RQsi.jpg",
+      "cover_url": "covers/217070.jpg",
       "genres": [
         "奇幻",
         "剧情"
@@ -7251,12 +7228,11 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219505-HjkAJVkffxS9.jpg",
+      "cover_url": "covers/219505.jpg",
       "genres": [
         "日常",
         "搞笑",
-        "奇幻",
-        "泡面番"
+        "奇幻"
       ],
       "tags": [],
       "summary": "銀河の彼方に輝く星\r\n「ペロペロ★スパ～クル星」から\r\nめろ、きゅん、るぅのやんちゃな3人組が地球へ（追い出さ…）\r\n文化の調査にやってきた！\r\n\r\n未知の地球カルチャーに大興奮！\r\n魔法乱発でハチャメチャな3人組の、いつも前向きで元気いっぱいな非日常の日常を描いたドタバタ地球調査ライフ！",
@@ -7311,7 +7287,7 @@
       "source_type": "",
       "tag_confidence": {
         "日常": 0.85,
-        "搞笑": 0.85,
+        "搞笑": 0.8,
         "奇幻": 0.6
       }
     },
@@ -7339,12 +7315,11 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220004-UI3cBUzNxndy.jpg",
+      "cover_url": "covers/220004.jpg",
       "genres": [
         "日常",
         "治愈",
-        "萌系",
-        "泡面番"
+        "萌系"
       ],
       "tags": [],
       "summary": "――しろくてふわふわのちいさなぉいぬ「じょせまる」はおしごとして\r\nしっぱいして にどねして ドーナツたべて せいいっぱい⽣きています\r\nじょせまると ちいさな いのち たちが送る ちょっぴりリアルな じんせ のまいにち――",
@@ -7409,12 +7384,11 @@
           "url": "https://www.bilibili.com/video/BV1iUCszZEo6"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220875-Ip8ELtWlhtkT.jpg",
+      "cover_url": "covers/220875.jpg",
       "genres": [
         "恐怖",
         "灵异",
-        "暗黑",
-        "泡面番"
+        "悬疑"
       ],
       "tags": [],
       "summary": "本系列是以纸芝居为形式的恐怖短篇动画。第一季于2013年7月播出后，取得了巨大反响，在后续又推出了许多新作和衍生作品。第十八季将于2027年1月10日放送，会讲述与“学”相关的都市传说。",
@@ -7427,7 +7401,7 @@
       "tag_confidence": {
         "恐怖": 0.98,
         "灵异": 0.85,
-        "暗黑": 0.7
+        "悬疑": 0.6
       }
     },
     {
@@ -7459,7 +7433,7 @@
           "url": "https://www.bilibili.com/video/BV1Ejk1z7ETU"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx187303-WjiSJzIFrNff.jpg",
+      "cover_url": "covers/187303.jpg",
       "genres": [
         "奇幻",
         "搞笑",
@@ -7584,7 +7558,7 @@
           "url": "https://www.bilibili.com/video/BV1AdUFz1Ebp"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx169579-KxMH0iq7jlPr.png",
+      "cover_url": "covers/169579.png",
       "genres": [
         "异世界",
         "奇幻",
@@ -7711,7 +7685,7 @@
           "url": "https://www.bilibili.com/video/BV1w1C4zzEHf"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx209980-CTTwiweBKBS2.png",
+      "cover_url": "covers/209980.png",
       "genres": [
         "异世界",
         "奇幻",
@@ -7830,11 +7804,11 @@
           "url": "https://www.bilibili.com/video/BV1pxHv6ZE1J"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx181951-jTcWy5CUkS7L.jpg",
+      "cover_url": "covers/181951.jpg",
       "genres": [
         "奇幻",
-        "冒险",
         "恋爱",
+        "冒险",
         "剧情"
       ],
       "tags": [],
@@ -7917,9 +7891,9 @@
       "source_type": "",
       "tag_confidence": {
         "奇幻": 0.95,
-        "冒险": 0.85,
         "恋爱": 0.75,
-        "剧情": 0.7
+        "冒险": 0.7,
+        "剧情": 0.65
       }
     },
     {
@@ -7951,12 +7925,12 @@
           "url": "https://www.bilibili.com/video/BV1M1UeznEzW"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx203141-g8Yi5csVnER2.jpg",
+      "cover_url": "covers/203141.jpg",
       "genres": [
         "搞笑",
         "日常",
         "职场",
-        "泡面番"
+        "群像"
       ],
       "tags": [],
       "summary": "ようこそ、クラブ・ワンへ！\r\nここはアットホームなホストクラブ(^o^)\r\n弟系、色恋系、オラオラ系、いろんなホストが在籍中！\r\n自然体の接客で、アットホームなひと時をお約束します…★\r\n\r\n日常は一旦忘れて、クラブ・ワンに集合！\r\nあなたのご来店をお待ちしております♪\r\n\r\nこの看板が目印です★",
@@ -7988,7 +7962,8 @@
       "tag_confidence": {
         "搞笑": 0.85,
         "日常": 0.8,
-        "职场": 0.6
+        "职场": 0.7,
+        "群像": 0.6
       }
     },
     {
@@ -8020,7 +7995,7 @@
           "url": "https://www.bilibili.com/video/BV1dBUBz6Ebd"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx214872-xQXr4LwgxE95.jpg",
+      "cover_url": "covers/214872.jpg",
       "genres": [
         "奇幻",
         "冒险",
@@ -8076,7 +8051,7 @@
           "url": "https://www.bilibili.com/video/BV1vF1Mz5Eqm"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx183692-DjWG6dp2JVE6.jpg",
+      "cover_url": "covers/183692.jpg",
       "genres": [
         "机战",
         "科幻",
@@ -8170,7 +8145,7 @@
         "科幻": 0.95,
         "战斗": 0.9,
         "军事": 0.75,
-        "剧情": 0.65
+        "剧情": 0.6
       }
     },
     {
@@ -8202,7 +8177,7 @@
           "url": "https://www.bilibili.com/video/BV1kYkUzAEsd"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206874-I8qWXitOSEP0.png",
+      "cover_url": "covers/206874.png",
       "genres": [
         "奇幻",
         "悬疑",
@@ -8288,7 +8263,7 @@
           "url": "https://www.bilibili.com/video/BV1kHUVzjEEn"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx204363-MtBgHE8uhEpJ.jpg",
+      "cover_url": "covers/204363.jpg",
       "genres": [
         "战斗",
         "热血",
@@ -8414,7 +8389,7 @@
           "url": "https://www.bilibili.com/video/BV1ozJe6GE3p"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx213814-nBNN9ikMHj9Y.png",
+      "cover_url": "covers/213814.png",
       "genres": [
         "偶像",
         "音乐",
@@ -8452,7 +8427,7 @@
         "偶像": 0.98,
         "音乐": 0.85,
         "少女": 0.8,
-        "青春": 0.65
+        "青春": 0.7
       }
     },
     {
@@ -8474,7 +8449,7 @@
       "pv_official": [],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219063-6IwmvXup3Em5.png",
+      "cover_url": "covers/219063.png",
       "genres": [
         "日常",
         "搞笑",
@@ -8530,11 +8505,10 @@
           "url": "https://www.bilibili.com/video/BV1wbCEzEEiG"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx219237-D8kW2FjgwLYD.png",
+      "cover_url": "covers/219237.png",
       "genres": [
-        "音乐",
-        "偶像",
-        "少女"
+        "运动",
+        "青春"
       ],
       "tags": [],
       "summary": "ポールダンスジャパンカップでの熱戦を終え、より一層ポールダンスへのめり込むギャラクシープリンセスの4人。それぞれが活躍の場を広げ、さらに初めて見るポール「ライラポール」にも挑戦しようとしていた。そんなある日、絶対王者・エルダンジュの御子白ユカリから突然の電話が。なんと、エルダンジュ主催のステージへのゲスト出演のオファーだった！喜んで引き受けるギャラクシープリンセス。エルダンジュとの特別な場所で夢のような交流が深まる中、アズミスタジオには突然見知らぬ少女が訪れて…！？",
@@ -8576,9 +8550,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "音乐": 0.85,
-        "偶像": 0.7,
-        "少女": 0.65
+        "运动": 0.85,
+        "青春": 0.6
       }
     },
     {
@@ -8600,11 +8573,10 @@
       "pv_official": [],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx217129-x2C0uapG6aia.png",
+      "cover_url": "covers/217129.png",
       "genres": [
         "搞笑",
-        "校园",
-        "日常"
+        "校园"
       ],
       "tags": [],
       "summary": "昔々あるところに、数々の名作キャラを輩出する学校がありました。\n 扱う作品は、桃太郎やシンデレラなどの不朽の名作に加え、\n ゲームやHIPHOPのような現代の名作まで様々。\n そこに転校してきた名作オタクの「松田名作」。\n 濃いクラスメイトたちに囲まれた名作くんは、\n 立派な名作キャラとして卒業できるのでしょうか？",
@@ -8616,8 +8588,7 @@
       "source_type": "",
       "tag_confidence": {
         "搞笑": 0.85,
-        "校园": 0.8,
-        "日常": 0.6
+        "校园": 0.8
       }
     },
     {
@@ -8653,7 +8624,7 @@
           "url": "https://www.bilibili.com/video/BV1Sa2LzbEDD"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx171630-JDUHqR6V2prg.jpg",
+      "cover_url": "covers/171630.jpg",
       "genres": [
         "冒险",
         "热血",
@@ -8785,7 +8756,7 @@
           "url": "https://www.bilibili.com/video/BV1oiUKzQEgW"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx186603-k8UXYXV2a5CU.jpg",
+      "cover_url": "covers/186603.jpg",
       "genres": [
         "偶像",
         "音乐",
@@ -8871,10 +8842,10 @@
       "source_type": "",
       "tag_confidence": {
         "偶像": 0.98,
-        "音乐": 0.92,
+        "音乐": 0.9,
         "校园": 0.85,
         "青春": 0.8,
-        "群像": 0.65
+        "群像": 0.7
       }
     },
     {
@@ -8915,7 +8886,7 @@
           "url": "https://www.bilibili.com/video/BV14nS5zfEem"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx194213-MZDr0UcflB0Y.jpg",
+      "cover_url": "covers/194213.jpg",
       "genres": [
         "科幻",
         "剧情"
@@ -8970,8 +8941,8 @@
       "country": "JP",
       "source_type": "",
       "tag_confidence": {
-        "科幻": 0.85,
-        "剧情": 0.8
+        "科幻": 0.82,
+        "剧情": 0.78
       }
     },
     {
@@ -9012,7 +8983,7 @@
           "url": "https://www.bilibili.com/video/BV1MBUDzFEnH"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx206298-34NCp0hH3E1L.png",
+      "cover_url": "covers/206298.png",
       "genres": [
         "运动",
         "热血",
@@ -9098,7 +9069,7 @@
       "tag_confidence": {
         "运动": 0.98,
         "热血": 0.85,
-        "青春": 0.8,
+        "青春": 0.75,
         "剧情": 0.7
       }
     },
@@ -9160,7 +9131,7 @@
           "url": "https://www.bilibili.com/video/BV1tvC7zsEqj"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx212653-eRPfWpO72vzm.jpg",
+      "cover_url": "covers/212653.jpg",
       "genres": [
         "科幻",
         "机战",
@@ -9196,7 +9167,7 @@
       "tag_confidence": {
         "科幻": 0.95,
         "机战": 0.9,
-        "职场": 0.6
+        "职场": 0.65
       }
     },
     {
@@ -9228,7 +9199,7 @@
           "url": "https://www.bilibili.com/video/BV17pmZz8E2Q"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210309-Wpu4ENxifjA2.jpg",
+      "cover_url": "covers/210309.jpg",
       "genres": [
         "恋爱",
         "剧情"
@@ -9315,12 +9286,12 @@
           "url": "https://www.bilibili.com/video/BV1PUDZBYELt"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx190244-u2yo4hPmVp6Z.png",
+      "cover_url": "covers/190244.png",
       "genres": [
         "奇幻",
-        "战斗",
         "恋爱",
         "后宫",
+        "战斗",
         "超能力"
       ],
       "tags": [],
@@ -9364,9 +9335,9 @@
       "source_type": "",
       "tag_confidence": {
         "奇幻": 0.85,
-        "战斗": 0.8,
-        "恋爱": 0.75,
-        "后宫": 0.7,
+        "恋爱": 0.8,
+        "后宫": 0.75,
+        "战斗": 0.7,
         "超能力": 0.65
       }
     },
@@ -9389,11 +9360,10 @@
       "pv_official": [],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx221646-25F8PAfPGyx1.jpg",
+      "cover_url": "covers/221646.jpg",
       "genres": [
         "奇幻",
-        "冒险",
-        "泡面番"
+        "冒险"
       ],
       "tags": [],
       "summary": "知育アニメ『地球のラテール』\nNHK Eテレ 2025年秋放送\n地球の妖精ラテールと出会い、ラテールの力で生きものに変身した子どもが、世界中の生態系を冒険し、生きもの達と友達になる。\nしかし、実は彼らは絶滅危惧種。友達になった生きもの達を救いたいという想いで、子どもはEarth Saverになることを決意する、というストーリー。",
@@ -9430,7 +9400,7 @@
       "source_type": "",
       "tag_confidence": {
         "奇幻": 0.72,
-        "冒险": 0.68
+        "冒险": 0.7
       }
     },
     {
@@ -9452,7 +9422,7 @@
       "pv_official": [],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx220286-7WsyFqfkLOz6.jpg",
+      "cover_url": "covers/220286.jpg",
       "genres": [
         "魔法少女",
         "奇幻"
@@ -9501,14 +9471,14 @@
           "url": "https://www.bilibili.com/video/BV1PyCQzjEt2"
         }
       ],
-      "cover_url": "https://s4.anilist.co/file/anilistcdn/media/anime/cover/large/bx210073-ZyVP60Cn7pLJ.jpg",
+      "cover_url": "covers/210073.jpg",
       "genres": [
         "冒险",
         "战斗",
         "历史",
         "悬疑",
         "群像",
-        "剧情"
+        "军事"
       ],
       "tags": [],
       "summary": "杉元とアシリパの旅はいよいよ終着駅へ!\r\nアイヌから奪われた金塊を巡る生存競争サバイバル、ついに完結ツツ!!!\r\n\r\n「不死身の杉元」こと杉元佐一とアイヌの少女・アシリパの一行は、\r\n脱獄囚を追って訪れた札幌で新撰組「鬼の副長」土方歳三の一味と遭遇。\r\n両障営は鶴見中尉率いる第七師団に金塊が渡ることを阻止すべく、協力の道を選ぶ。\r\nその後、図らずも杉元たちと鶴見中尉がほぼ同時に剌骨の暗号解読に成功し、\r\n金塊の在り処が函館の五稜郭であることが明らかに。\r\nそこで北海道の土地の権利書と金塊を発見した杉元たちだが、\r\n第七師団の攻勢を受け、金塊を井戸に残したまま土地の権利書を持って脱出。\r\nそのまま函館駅行きの列車に乗り込むも、\r\n車内で第七師団の第二陣と鉢合わせるという新たな危機に直面してしまう。\r\nさらに鶴見中尉たちや尾形百之助までもが姿を見せ、\r\n北の大地をノンストップで走る暴走列車を舞台に最終決戦の幕が開く!\r\nいよいよ大詰めを迎えた一攫千金サバイバルの結末を、刮目して見届けよ!！",
@@ -9531,7 +9501,7 @@
         "历史": 0.85,
         "悬疑": 0.8,
         "群像": 0.7,
-        "剧情": 0.65
+        "军事": 0.65
       }
     }
   ]
