@@ -602,12 +602,13 @@
     .layout { grid-template-columns: 1fr; padding: 16px; }
     .filters {
       position: fixed;
-      top: var(--topbar-h, 61px);
+      top: 0;
       left: 0;
       bottom: 0;
       width: min(320px, 82vw);
       max-height: none;
-      padding: 16px 16px 40px;
+      /* 顶部避开状态栏，底部避开手势条 */
+      padding: calc(16px + env(safe-area-inset-top, 0px)) 16px calc(40px + env(safe-area-inset-bottom, 0px));
       background: var(--panel);
       border-right: 1px solid var(--border);
       transform: translateX(-105%);
@@ -645,10 +646,7 @@
     .filter-mask {
       display: block;
       position: fixed;
-      top: var(--topbar-h, 61px);
-      left: 0;
-      right: 0;
-      bottom: 0;
+      inset: 0;
       background: rgba(0, 0, 0, 0.55);
       opacity: 0;
       pointer-events: none;
@@ -670,7 +668,7 @@
       font-weight: 600;
       cursor: pointer;
       position: sticky;
-      bottom: 0;
+      bottom: env(safe-area-inset-bottom, 0px);
     }
     .topbar {
       flex-wrap: wrap;
@@ -2888,25 +2886,8 @@
 
 
   function openFilters() {
-    syncTopbarHeight();
     els.filters.classList.add("open");
     els.filterMask.classList.add("open");
-
-    // 临时调试，测完删掉
-    setTimeout(() => {
-      const b = document.querySelector(".topbar");
-      const m = document.getElementById("filterMask");
-      const cs = getComputedStyle(m);
-      alert([
-        "bar h = " + (b ? b.getBoundingClientRect().height : "null"),
-        "var = " + getComputedStyle(document.documentElement).getPropertyValue("--topbar-h"),
-        "mask pos = " + cs.position,
-        "mask top = " + cs.top,
-        "mask inset = " + cs.inset,
-        "mask z = " + cs.zIndex,
-        "mask rect.top = " + m.getBoundingClientRect().top
-      ].join("\n"));
-    }, 300);
   }
 
   function closeFilters() {
