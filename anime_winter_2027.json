@@ -2,10 +2,10 @@
   "season": "WINTER",
   "season_cn": "冬季",
   "year": 2027,
-  "fetched_at": "2026-12-28T15:35:48+00:00",
+  "fetched_at": "2026-12-28T18:10:09+00:00",
   "filter_nsfw": true,
   "nsfw_dropped": 11,
-  "count": 90,
+  "count": 91,
   "items": [
     {
       "id": 205289,
@@ -34,10 +34,21 @@
       "cover_url": "covers/205289.jpg",
       "genres": [
         "奇幻",
-        "治愈",
-        "冒险"
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Fantasy"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "剧场版",
+        "原创",
+        "日本",
+        "短片集"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "第1作\r\n『北の国のオーロラ』(ダイジェスト版)\r\n監督：八代健志\r\n少年とノーマンは\r\nガタゴトと揺れる汽車に乗り込み、\r\nオーロラとフクロウを探す冒険へ\r\n出発する。\r\n\r\n第2作\r\n『流れ星のふる夜に』(ダイジェスト版)\r\n監督：八代健志\r\n流星群の夜、晴れ間を探す少年と\r\nノーマンのもとに現れたのは\r\n気球に乗った不思議な青年。\r\n二人は流星群を見ることはできるのか。\r\n\r\n第3作\r\n『こどもたちのひとつ星』\r\n監督：廣木綾子\r\n青年となったかつての少年が故郷へ帰り、\r\n懐かしい友だちノーマンと再会。\r\n「雪の花」を探す謎のこどもと一緒に、\r\n雪深い森の奥へと踏み出していく。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -56,12 +67,22 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ノーマン",
+          "voice": "吉野裕行"
+        },
+        {
+          "character": "青年",
+          "voice": "坂本真綾"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "治愈": 0.68,
-        "冒险": 0.6
+        "奇幻": 0.85
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 英文类型 Fantasy"
       }
     },
     {
@@ -96,11 +117,40 @@
       "cover_url": "covers/207782.jpg",
       "genres": [
         "异世界",
-        "反派主角",
         "恋爱",
-        "奇幻"
+        "奇幻",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Yandere",
+        "Heterosexual",
+        "Female Protagonist",
+        "Villainess",
+        "Josei",
+        "Isekai",
+        "Body Image"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "漫画改",
+        "异世界",
+        "恋爱",
+        "2027",
+        "TVA",
+        "恶役",
+        "漫改",
+        "葛谷直行",
+        "转生"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "病死した末に転生したのは、人気小説の\r\n\r\n悪役令嬢・我儘でおデブな嫌われ者\r\n\r\nのセリーヌだった。このままでは、物語の通りに王子に\r\n殺される惨めな死が待っている……！「今世は平穏な生活を送りたい」と、\r\n全力で更生を誓い奮闘するセリーヌ。\r\n努力は実を結ぶ…はずが、気づけば予想外の\r\n溺愛や執着に巻き込まれることに！？",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -182,13 +232,40 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "セリーヌ・エルドレッド",
+          "voice": "白石晴香"
+        },
+        {
+          "character": "ウィルフレッド・パーシヴァル",
+          "voice": "大塚剛央"
+        },
+        {
+          "character": "アデル",
+          "voice": "和泉風花"
+        },
+        {
+          "character": "ルイス",
+          "voice": "土岐隼一"
+        },
+        {
+          "character": "リチャード",
+          "voice": "松岡禎丞"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "异世界": 0.92,
-        "反派主角": 0.88,
-        "恋爱": 0.8,
-        "奇幻": 0.7
+        "异世界": 0.95,
+        "恋爱": 0.9,
+        "奇幻": 0.85,
+        "少女": 0.7
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；Bangumi 标签 异世界",
+        "恋爱": "AniList 标签 Romance；Bangumi 标签 恋爱",
+        "奇幻": "AniList 标签 Fantasy；热门小说中的反派千金",
+        "少女": "AniList 标签 Female Protagonist；主角为女性"
       }
     },
     {
@@ -219,10 +296,17 @@
       "genres": [
         "日常",
         "搞笑",
-        "治愈",
-        "群像"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Slice of Life"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "『あたしンちNEXT』新エピソード制作決定🎉\nタチバナ家の日常が、\nまた新たに動き出します🏠✨\n原作未アニメ化エピソードから、\n選りすぐりの物語を新たにアニメ化📺\n新作は公式YouTubeで無料公開予定！",
       "summary_source": "official",
       "summary_original": "",
@@ -247,13 +331,28 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "今治翠",
+          "voice": "渡辺久美子"
+        },
+        {
+          "character": "立花みかん",
+          "voice": "折笠富美子"
+        },
+        {
+          "character": "立花ユズヒコ",
+          "voice": "阪口大助"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "日常": 0.95,
-        "搞笑": 0.85,
-        "治愈": 0.7,
-        "群像": 0.6
+        "搞笑": 0.9
+      },
+      "tag_evidence": {
+        "日常": "AniList 标签 Slice of Life；简介「橘家的日常」",
+        "搞笑": "AniList 标签 Comedy；程序预判候选「搞笑」"
       }
     },
     {
@@ -296,11 +395,39 @@
       "cover_url": "covers/174427.jpg",
       "genres": [
         "末世",
-        "恐怖",
         "战斗",
-        "暗黑"
+        "后宫",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Ecchi",
+        "Supernatural",
+        "Thriller"
+      ],
+      "anilist_tags": [
+        "Zombie",
+        "Post-Apocalyptic",
+        "Male Protagonist",
+        "Seinen",
+        "Nudity"
+      ],
+      "bangumi_tags": [
+        "TV",
+        "小说改",
+        "2027年1月",
+        "轻小说改",
+        "僵尸",
+        "2027",
+        "日本",
+        "后宫",
+        "里番",
+        "Accaeffe",
+        "奇幻"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "街道上突然涌现大量僵尸，人类接连遭到攻击。世界在瞬间走向崩坏。在这场极度混乱的惊悚之中，唯独有个名叫武村雄介的男人，不知为何拥有不被僵尸袭击的特殊体质。\r\n在伦理与道德荡然无存的世界里，不受任何人妨碍，绝对安全的武村，没有像个英雄般挺身而出，而是随自己的欲望行事。\r\n\r\n以新颖的设定与高潮迭起的剧情，揭露”生”与”性”本质的僵尸惊悚动作作品！",
       "summary_source": "bangumi",
       "summary_original": "突如として街中にゾンビがあふれ、次々と人々が襲われるなか、世界は瞬く間に崩壊へと向かう。\r\nそんな極限のパニックのなか、なぜか自分だけがゾンビに襲われない特殊な体質を持った男、武村雄介。\r\n倫理も道徳も消え失せた世界で、誰にも邪魔されない絶対的な安全を手に入れた武村は、英雄として立ち上がるのではなく、己の欲望の赴くままに行動を開始する。\r\n斬新な設定と怒涛の展開で“生” と“性”の本質を暴き出すゾンビパニックアクション！",
@@ -356,13 +483,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "武村雄介",
+          "voice": "加藤渉"
+        },
+        {
+          "character": "藤野深月",
+          "voice": "東ゆの"
+        },
+        {
+          "character": "黒瀬時子",
+          "voice": "伊藤りかこ"
+        },
+        {
+          "character": "牧浦さやか",
+          "voice": "三宅麻理恵"
+        },
+        {
+          "character": "小椋霧子",
+          "voice": "ブリドカット・セーラ・恵美"
+        },
+        {
+          "character": "藤野隆司",
+          "voice": "栗林美月"
+        },
+        {
+          "character": "藤野優",
+          "voice": "松田利冴"
+        },
+        {
+          "character": "佐々木",
+          "voice": "松田修平"
+        },
+        {
+          "character": "工藤",
+          "voice": "横田成吾"
+        },
+        {
+          "character": "髑髏男",
+          "voice": "利根健太朗"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "末世": 0.95,
-        "恐怖": 0.85,
-        "战斗": 0.7,
-        "暗黑": 0.65
+        "战斗": 0.85,
+        "后宫": 0.7
+      },
+      "tag_evidence": {
+        "末世": "AniList 标签 Post-Apocalyptic；简介「世界在瞬间走向崩坏」",
+        "战斗": "AniList 类型 Action；简介「僵尸惊悚动作作品」",
+        "后宫": "Bangumi 标签「后宫」"
       }
     },
     {
@@ -398,9 +570,30 @@
       "genres": [
         "美食",
         "剧情",
-        "恋爱"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Food",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027",
+        "TV",
+        "SynergySP",
+        "2027年1月",
+        "漫画改",
+        "西田健一",
+        "美食",
+        "日本",
+        "未定档"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "時は熱気と活気に満ちていた’90年代。\r\n\r\n東西新聞の山岡と栗田が挑む「究極のメニュー」と、海原雄山率いる「至高のメニュー」の料理対決は激しさを増していた。\r\n\r\nそんな中、大研社の若き新社長・団一郎が対決の行司役に就任し、なんと栗田に一目惚れ！宿敵・雄山との熾烈な食の闘いを軸に、素直になれない山岡と栗田のじれったい恋が動き出す！？\r\n\r\n世代を超えて愛される国民的美食アニメ、35年の時を経てここに復活！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -473,12 +666,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "山岡士郎",
+          "voice": "阿座上洋平"
+        },
+        {
+          "character": "栗田 ゆう子",
+          "voice": "咲々木瞳"
+        },
+        {
+          "character": "海原 雄山",
+          "voice": "大塚明夫"
+        },
+        {
+          "character": "Seiichi Okaboshi",
+          "voice": "関智一"
+        },
+        {
+          "character": "Mantarou Kyougoku",
+          "voice": "山内健嗣"
+        },
+        {
+          "character": "大原大蔵",
+          "voice": "飛田展男"
+        },
+        {
+          "character": "荒川絹江",
+          "voice": "八百屋杏"
+        },
+        {
+          "character": "富井富雄",
+          "voice": "越後屋コースケ"
+        },
+        {
+          "character": "谷村秀夫",
+          "voice": "古澤融"
+        },
+        {
+          "character": "唐山陶人",
+          "voice": "魚建"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "美食": 0.98,
-        "剧情": 0.72,
-        "恋爱": 0.7
+        "剧情": 0.85
+      },
+      "tag_evidence": {
+        "美食": "AniList 标签 Food；Bangumi 标签 美食",
+        "剧情": "AniList 类型 Drama；简介“料理对决愈演愈烈”"
       }
     },
     {
@@ -530,10 +767,38 @@
       "cover_url": "covers/186741.jpg",
       "genres": [
         "奇幻",
+        "恋爱",
         "冒险",
-        "剧情"
+        "战斗",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Seinen",
+        "Ojou-sama"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "BLADE",
+        "TV",
+        "2027",
+        "轻小说改",
+        "奇幻",
+        "小说改",
+        "日本",
+        "轻改",
+        "恋爱",
+        "熊野千寻"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "大迷宮『千年白夜』が存在する迷宮都市『灰色の隣人(グレイ・ネイバー)』。\r\n数多の財宝が隠された迷宮の光に引き寄せられ冒険者が集まり、人が増えていく。\r\n光が強くなれば、闇もまた濃くなる。\r\n\r\nそんな混沌の街に汚れなき花の如く咲き誇る『深紅の姫騎士』アルウィン。\r\n祖国再興のため迷宮に挑む、その高潔な精神はひと際強い輝きを放つ。\r\nそしてアルウィンのヒモ、マシュー。\r\n喧嘩は弱く、迷宮探索もせずアルウィンに養われ、\r\n酒と女に溺れる日々を過ごし、『減らず口(ワイズクラック）』と揶揄されるクズ。\r\n二人には、誰も知らない秘密があった。\r\n歪んだ関係が招くのは明るい未来か、血塗られた悲劇か。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -600,12 +865,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "マシュー",
+          "voice": "諏訪部順一"
+        },
+        {
+          "character": "アルウィン・メイベル・プリムローズ・マクタロード",
+          "voice": "小松未可子"
+        },
+        {
+          "character": "ヴァネッサ",
+          "voice": "高橋李依"
+        },
+        {
+          "character": "デズ",
+          "voice": "稲田徹"
+        },
+        {
+          "character": "エイプリル",
+          "voice": "長江里加"
+        },
+        {
+          "character": "ラルフ",
+          "voice": "広瀬裕也"
+        },
+        {
+          "character": "ベアトリス",
+          "voice": "若山詩音"
+        },
+        {
+          "character": "ノエル",
+          "voice": "石見舞菜香"
+        },
+        {
+          "character": "セシリア",
+          "voice": "大西沙織"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.9,
+        "奇幻": 0.95,
+        "恋爱": 0.8,
         "冒险": 0.75,
-        "剧情": 0.7
+        "战斗": 0.6
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 类型 Fantasy；Bangumi 标签 奇幻",
+        "恋爱": "AniList 类型 Romance；Bangumi 标签 恋爱",
+        "冒险": "AniList 类型 Adventure；简介 冒险者们聚集于此",
+        "战斗": "AniList 类型 Action；简介 打架很弱"
       }
     },
     {
@@ -642,9 +951,33 @@
         "推理",
         "悬疑",
         "奇幻",
-        "冒险"
+        "少女",
+        "小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Fantasy",
+        "Mystery"
+      ],
+      "anilist_tags": [
+        "Female Protagonist",
+        "Fairy Tale"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "推理",
+        "小说改",
+        "BENTENFilm",
+        "2027",
+        "TV",
+        "轻小说改",
+        "日本",
+        "BENTEN",
+        "宮本侑芽",
+        "川崎逸朗"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "小说改",
       "summary": "在城镇的尽头，住着一位名叫「小红帽」的女孩，而她为了某个目的踏上旅程，但不可思议的是，她在旅途中接连被卷入各种事件。小红帽运用她与生俱来的好奇心与聪明才智，逐一解开这些谜团。\r\n「你的犯罪计划，为什么这么草率？」\r\n这是人人皆知的童话世界。",
       "summary_source": "bangumi",
       "summary_original": "街のはずれに“赤ずきん”という女の子が住んでいました。\r\nそんな彼女はある目的のために旅をすることになってしまいました。\r\nしかし、不思議なことに旅の途中で何度も事件に巻き込まれてしまうのです。\r\n赤ずきんは持ち前の好奇心と賢い頭脳を使って、事件を解決するのでした。\r\n\r\n「あなたの犯罪計画は、どうしてそんなに杜撰なの？」\r\n\r\nこれは誰もが知っている童話の世界――。",
@@ -713,13 +1046,48 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "赤ずきん",
+          "voice": "宮本侑芽"
+        },
+        {
+          "character": "ピノキオ",
+          "voice": "関根明良"
+        },
+        {
+          "character": "ジル",
+          "voice": "佐藤拓也"
+        },
+        {
+          "character": "アントニオ",
+          "voice": "田丸篤志"
+        },
+        {
+          "character": "ロドリゴ",
+          "voice": "くまいもとこ"
+        },
+        {
+          "character": "親指姫",
+          "voice": "雨蘭咲木子"
+        },
+        {
+          "character": "パオロ",
+          "voice": "西山宏太朗"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "推理": 0.92,
-        "悬疑": 0.8,
-        "奇幻": 0.7,
-        "冒险": 0.65
+        "推理": 0.95,
+        "悬疑": 0.9,
+        "奇幻": 0.75,
+        "少女": 0.7
+      },
+      "tag_evidence": {
+        "推理": "Bangumi 标签：推理；简介：逐一解开这些谜团",
+        "悬疑": "AniList 类型：Mystery；简介：接连被卷入各种事件",
+        "奇幻": "AniList 类型：Fantasy；简介：人人皆知的童话世界",
+        "少女": "AniList 标签：Female Protagonist；主角为小红帽"
       }
     },
     {
@@ -755,11 +1123,41 @@
       "genres": [
         "恋爱",
         "搞笑",
-        "日常",
         "奇幻",
-        "萌系"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Nudity",
+        "Cohabitation",
+        "Slapstick",
+        "Tsundere",
+        "Heterosexual",
+        "Female Protagonist",
+        "Male Protagonist",
+        "Swordplay"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "后宫",
+        "LIGHTBOX",
+        "TV",
+        "异世界",
+        "漫改",
+        "2027",
+        "漫画改",
+        "肉番",
+        "卖肉",
+        "Wolfsbane"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "剣の道を極めたい少年ユージン・ドーソンは、\r\n憧れの存在であり最強の剣士と名高い女師匠\r\nリザ・バルサンドラのもとで住み込み修行を始める。\r\n剣聖と呼ばれるほど圧倒的な実力を持つ反面、\r\n日常生活では驚くほど抜けているリザ。\r\n無防備な姿や天然な言動にユージンは心が乱され\r\n稽古どころではなくなって……!?\r\n最強で天然な師匠と振り回されつつ成長していく弟子の、\r\nドタバタ同居ラブコメディ。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -832,14 +1230,42 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "リザ・バルサンドラ",
+          "voice": "加隈亜衣"
+        },
+        {
+          "character": "ユージン・ドーソン",
+          "voice": "星希成奏"
+        },
+        {
+          "character": "メリス・エクリプス",
+          "voice": "高柳知葉"
+        },
+        {
+          "character": "フィオナ",
+          "voice": "富田美憂"
+        },
+        {
+          "character": "リュミエル",
+          "voice": "髙橋ミナミ"
+        },
+        {
+          "character": "エリン",
+          "voice": "辻森梓咲"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "搞笑": 0.85,
-        "日常": 0.8,
-        "奇幻": 0.7,
-        "萌系": 0.65
+        "恋爱": 0.95,
+        "搞笑": 0.9,
+        "奇幻": 0.85
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；简介「同居恋爱喜剧」",
+        "搞笑": "AniList 类型 Comedy；简介「吵吵闹闹」",
+        "奇幻": "AniList 类型 Fantasy；剑圣、剑士设定"
       }
     },
     {
@@ -873,12 +1299,38 @@
       ],
       "cover_url": "covers/207251.jpg",
       "genres": [
-        "搞笑",
         "战斗",
+        "搞笑",
         "奇幻",
-        "神魔"
+        "群像",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Adoption",
+        "Shounen",
+        "Male Protagonist",
+        "Ensemble Cast",
+        "Gangs",
+        "Mafia"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "TV",
+        "2027",
+        "校园",
+        "if线",
+        "奇幻",
+        "日本",
+        "2027冬"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "貧民街＜スラム＞で育った心優しい少年・イルマが、マフィアの若頭＜ボス＞に!? 繰り広げられるのは、本格アクションコメディー。\r\n\r\n2023年9月より、漫画・hiro者氏、原案・西修氏による同名人気連載作がスタート。2024年には「次にくるマンガ大賞」コミックス部門第2位を受賞し、作品累計発行部数166万部を突破（2026年10月現在）。大きな支持を集める話題作が、2027年1月よりNHK総合にてTVアニメ放送開始！\r\n\r\n暴力や犯罪は当たり前の貧民街(スラム)で暮らす、心優しい少年・イルマ。どんな空腹でも食料を分け与え、どんな人でもみな助ける。そんなイルマの前にある日、重傷を負った老人が現れる。実は、マフィア組織【バビル】のドン・サリバンで、彼を助けたことでイルマの人生は一変！ サリバンの孫として育てられることになってしまう…。\r\n\r\nファミリーを守るため、立派な若頭(ボス)になるため、イルマの波乱万丈なマフィア生活が始まる！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -940,13 +1392,52 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "鈴木入間",
+          "voice": "村瀬歩"
+        },
+        {
+          "character": "オペラ",
+          "voice": "斎賀みつき"
+        },
+        {
+          "character": "ナベリウス・カルエゴ",
+          "voice": "小野大輔"
+        },
+        {
+          "character": "アスモデウス・アリス",
+          "voice": "木村良平"
+        },
+        {
+          "character": "ウァラク・クララ",
+          "voice": "朝井彩加"
+        },
+        {
+          "character": "アザゼル・アメリ",
+          "voice": "早見沙織"
+        },
+        {
+          "character": "サリバン",
+          "voice": "黒田崇矢"
+        },
+        {
+          "character": "イフリート・ジン・エイト",
+          "voice": "田丸篤志"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
+        "战斗": 0.85,
         "搞笑": 0.85,
-        "战斗": 0.8,
-        "奇幻": 0.75,
-        "神魔": 0.7
+        "奇幻": 0.7,
+        "群像": 0.6
+      },
+      "tag_evidence": {
+        "战斗": "AniList 类型 Action；简介「真正的动作喜剧」",
+        "搞笑": "AniList 类型 Comedy；简介「动作喜剧」",
+        "奇幻": "Bangumi 标签「奇幻」；恶魔学校设定",
+        "群像": "AniList 标签 Ensemble Cast"
       }
     },
     {
@@ -982,9 +1473,32 @@
       "genres": [
         "奇幻",
         "战斗",
-        "冒险"
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Magic",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "J.C.STAFF",
+        "TV",
+        "漫画改",
+        "2027",
+        "奇幻",
+        "岡本英樹",
+        "冈本英树",
+        "小说改",
+        "日本",
+        "轻小说改"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "付与術師ヴィム＝シュトラウス。\r\nパーティーでは非戦闘員としてサポートと雑用を一手に引き受け、戦いの陰で仲間を支え続けてきた。\r\nある日、仲間の危機を救うため立ち上がった彼は、単独で階層主を倒すことに成功するのだが、手柄を横取りされたと激昂したリーダーのクロノスによって、パーティーから追放されてしまう。\r\n行き場を失い、途方に暮れるヴィムだったが、幼馴染で“ストーカー”のハイデマリーの勧誘によって、最大手パーティー「夜蜻蛉（ナキリベラ）」の一員となる。\r\n自身の能力に無自覚な〝雑用係〟がその真の力に気付くとき、物語の歯車は、大きく動き出す。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1060,12 +1574,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ヴィム・シュトラウス",
+          "voice": "川島零士"
+        },
+        {
+          "character": "ハイデマリー",
+          "voice": "菱川花菜"
+        },
+        {
+          "character": "クロノス",
+          "voice": "水中雅章"
+        },
+        {
+          "character": "カミラ",
+          "voice": "渡辺明乃"
+        },
+        {
+          "character": "リタ＝ハインケス",
+          "voice": "倉持若菜"
+        },
+        {
+          "character": "アーベル",
+          "voice": "石谷春貴"
+        },
+        {
+          "character": "モニカ",
+          "voice": "石川由依"
+        },
+        {
+          "character": "マルク",
+          "voice": "斧アツシ"
+        },
+        {
+          "character": "メーリス",
+          "voice": "高森奈津美"
+        },
+        {
+          "character": "ニクラ",
+          "voice": "広瀬ゆうき"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.9,
-        "战斗": 0.75,
-        "冒险": 0.6
+        "奇幻": 0.95,
+        "战斗": 0.85
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签 奇幻",
+        "战斗": "AniList 标签 Action；简介「独自击败了阶层主」"
       }
     },
     {
@@ -1109,9 +1667,35 @@
       "genres": [
         "异世界",
         "奇幻",
-        "龙傲天"
+        "战斗",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Magic",
+        "Seinen",
+        "Male Protagonist",
+        "Isekai"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "轻小说改",
+        "后宫",
+        "2027",
+        "小说改",
+        "金杉弘子",
+        "异世界",
+        "日本",
+        "稲垣隆行"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "オンラインゲーム「ソード・アンド・ソーサリス」の\r\nトッププレイヤーに上り詰めた40歳独身の大迫聡は、\r\nログイン中の事故によって命を落としてしまう。\r\n\r\n目を覚ました場所は、なんとゲームとそっくりの異世界！\r\nしかも女神の計らいによって、ゲーム内で育て上げた大賢者「ゼロス・マーリン」の\r\nステータスをすべて引き継いでいた。\r\n\r\n規格外の魔法を操りながらも、ゼロスの望みは静かな土地で穏やかに暮らすこと。\r\nしかし、野盗に襲われた公爵令嬢セレスティーナを助けたことから、\r\n彼女の家庭教師を務めることに。\r\n\r\n魔法が使えず悩んでいた少女を導き、\r\nさらには新たな弟子とも出会っていくゼロス。\r\nそして、この世界にはどうやら彼以外にも“元プレイヤー”がいるらしく――!?\r\n\r\n気ままな生活を目指すアラフォー賢者の、ままならない異世界生活が始まる！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1148,12 +1732,38 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ゼロス・マーリン",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "セレスティーナ・ ヴァン・ソリステア",
+          "voice": "会沢紗弥"
+        },
+        {
+          "character": "ツヴェイト・ ヴァン・ソリステア",
+          "voice": "石井孝英"
+        },
+        {
+          "character": "ルーセリス",
+          "voice": "風間万裕子"
+        },
+        {
+          "character": "イリス",
+          "voice": "寺澤百花"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.97,
-        "奇幻": 0.9,
-        "龙傲天": 0.82
+        "奇幻": 0.93,
+        "战斗": 0.6
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介“醒来之处，竟然是和游戏一模一样的异世界”",
+        "奇幻": "AniList 类型 Fantasy；简介“剑与魔法”",
+        "战斗": "AniList 类型 Action；简介“救下了遭到盗贼袭击的公爵千金”"
       }
     },
     {
@@ -1191,12 +1801,30 @@
       ],
       "cover_url": "covers/216858.png",
       "genres": [
-        "治愈",
-        "催泪",
         "日常",
-        "剧情"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "漫画改",
+        "2027",
+        "TVA",
+        "イマジカインフォス",
+        "五十嵐裕美",
+        "动态漫画",
+        "島田敏",
+        "日常",
+        "日本",
+        "日本动画"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "个性固执的70岁老人阿源，收养了过世女儿留下的3岁孙女小春。过去只顾着工作而忽略家庭、导致妻女离去的他，从此独自生活，面对年幼的小春，日常中充满接连不断的困惑。即便如此，在笨拙却竭尽全力面对小春的过程中，阿源渐渐回想起几乎遗忘的家庭温暖。这是一个描绘笨拙祖父与天真孙女如何成为真正家人的，令人又笑又泪的温馨故事。",
       "summary_source": "bangumi",
       "summary_original": "KADOKAWAタテスクコミック話題作、\r\n「ハルとゲン ~70歳、はじめての子育て~」ついにTVアニメ化！\r\n\r\n堅物な70歳のゲンは、亡き娘の忘れ形見である3歳の孫娘・ハルを引き取ることになる。\r\n\r\nかつて仕事ばかりで家庭を顧みず、妻と娘に去られたゲン。\r\n以来、一人で生きてきた彼にとって、幼いハルとの暮らしは戸惑いの連続だった。\r\nそれでも不器用ながら懸命にハルと向き合うなかで、\r\nゲンは忘れかけていた家族の温かさを思い出していく—。\r\n\r\n不器用な祖父と無邪気な孫娘が、本当の家族になっていくまでを描く、\r\n笑って泣けるハートフルストーリー。",
@@ -1227,13 +1855,26 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ゲン",
+          "voice": "島田敏"
+        },
+        {
+          "character": "ハル",
+          "voice": "五十嵐裕美"
+        },
+        {
+          "character": "サクラ",
+          "voice": "風間万裕子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "治愈": 0.85,
-        "催泪": 0.8,
-        "日常": 0.75,
-        "剧情": 0.7
+        "日常": 0.9
+      },
+      "tag_evidence": {
+        "日常": "AniList 类型 Slice of Life；Bangumi 标签 日常"
       }
     },
     {
@@ -1272,9 +1913,30 @@
       ],
       "cover_url": "covers/219618.jpg",
       "genres": [
-        "搞笑"
+        "恋爱",
+        "剧情",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Romance"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "里番",
+        "漫画改",
+        "2027",
+        "2027年1月",
+        "TV",
+        "にしやん",
+        "僧侣",
+        "泡面番",
+        "狗血设定",
+        "黒崎エーヨ"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "彼に触れる――\r\nその瞬間、カラダが恋に堕ちる。\r\n\r\n「あなたの体を触っていると……すっごく気持ちよくなっちゃう♡」\r\n通勤電車では乗り合わせた女性にキモがられ、\r\n同級生だった女の子には悪徳商法のカモにされ、\r\n冴えない日々を送る男はある事故で新しい体質へと生まれ変わった。\r\nそれは……触るとすっごく気持ちイイ！？\r\n世にも不思議、触っていると（触った側が）気持ちよくなっちゃう男！\r\nTOUCH AND ECSTASY……IT’S SHOWTIME！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1348,10 +2010,32 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "고호상",
+          "voice": "日差敦"
+        },
+        {
+          "character": "주리다",
+          "voice": "長妻樹里"
+        },
+        {
+          "character": "조가희",
+          "voice": "あまいみるく"
+        },
+        {
+          "character": "도해연",
+          "voice": "都とわ"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "搞笑": 0.72
+        "恋爱": 0.75,
+        "剧情": 0.6
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 标签 Romance",
+        "剧情": "AniList 标签 Drama"
       }
     },
     {
@@ -1385,11 +2069,42 @@
       ],
       "cover_url": "covers/219621.jpg",
       "genres": [
-        "偶像",
         "战斗",
-        "搞笑"
+        "偶像",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action"
+      ],
+      "anilist_tags": [
+        "Martial Arts",
+        "Nudity",
+        "Work",
+        "Tanned Skin",
+        "Gyaru",
+        "Seinen",
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Primarily Adult Cast",
+        "LGBTQ+ Themes"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "TV",
+        "2027",
+        "raiose",
+        "卖肉",
+        "日本",
+        "战斗",
+        "白城なお",
+        "日本动画",
+        "小公司"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "歌って戦って脱がされる!?\r\n超過激アイドルエンタメ\r\n\r\n一肌脱ぎます、戦います!!\r\n芸能界の生き残りを賭けて戦うセクシーアイドル伝説、\r\nここに開幕!!\r\n\r\n己の肉体を武器に、\r\n褐色少女はどこまでセクシーバイオレンスになれるのか!?",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1462,12 +2177,34 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "南風原海空",
+          "voice": "東城日沙子"
+        },
+        {
+          "character": "豪島セーラ",
+          "voice": "白城なお"
+        },
+        {
+          "character": "桑折嶺音",
+          "voice": "飯田ヒカル"
+        },
+        {
+          "character": "チェ・ユニ",
+          "voice": "村上奈津実"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "偶像": 0.95,
-        "战斗": 0.85,
-        "搞笑": 0.6
+        "战斗": 0.95,
+        "偶像": 0.9,
+        "少女": 0.75
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "偶像": "简介「超激烈偶像娱乐」；标题「偶像」",
+        "少女": "AniList 标签 Female Protagonist；简介「褐色少女」"
       }
     },
     {
@@ -1518,10 +2255,43 @@
       ],
       "cover_url": "covers/199590.jpg",
       "genres": [
-        "历史",
-        "剧情"
+        "恋爱",
+        "剧情",
+        "少女",
+        "奇幻",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Shoujo",
+        "Female Protagonist",
+        "Politics",
+        "Kingdom Management",
+        "Ancient China",
+        "School",
+        "Maids",
+        "Royal Affairs"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "MAHOFILM",
+        "中华风",
+        "轻小说改",
+        "2027",
+        "TV",
+        "恋爱",
+        "小说改",
+        "中泽勇一",
+        "日本",
+        "轻改"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "白楼国の後宮で働く女官・晧茉莉花の特技は\r\n「人より物覚えがいい」こと。 倉庫に置かれた物の場所、書籍の名前と内容など、\r\n一度見るだけで完璧に覚えることが出来る。 そんな中、同僚の代理で名門子息のお見合いの\r\n練習相手に任命された茉莉花。 指定された場所へ行くと、そこにはなぜか、\r\n容姿端麗で文武両道、 完璧な白楼国の皇帝・珀陽がいた。 彼女の類まれなる記憶力に興味を持った珀陽に\r\n見初められた茉莉花は、 度々呼び出されるようになり…… 端役の人生を歩むつもりだった少女が、 やがて国の希望へと成長していく物語。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1606,11 +2376,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "晧茉莉花",
+          "voice": "高橋李依"
+        },
+        {
+          "character": "珀陽",
+          "voice": "島﨑信長"
+        },
+        {
+          "character": "芳子星",
+          "voice": "西山宏太朗"
+        },
+        {
+          "character": "黎天河",
+          "voice": "大塚剛央"
+        },
+        {
+          "character": "鉦春雪",
+          "voice": "小村将"
+        },
+        {
+          "character": "暁月",
+          "voice": "佐藤拓也"
+        },
+        {
+          "character": "蕗莉杏",
+          "voice": "河野ひより"
+        },
+        {
+          "character": "韋玉霞",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "舒海成",
+          "voice": "田丸篤志"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "历史": 0.72,
-        "剧情": 0.7
+        "恋爱": 0.85,
+        "剧情": 0.85,
+        "少女": 0.8,
+        "奇幻": 0.6
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；Bangumi 标签 恋爱",
+        "剧情": "AniList 类型 Drama；简介 成长为国家的希望",
+        "少女": "AniList 标签 Shoujo、Female Protagonist",
+        "奇幻": "AniList 类型 Fantasy"
       }
     },
     {
@@ -1662,10 +2477,38 @@
       "genres": [
         "奇幻",
         "冒险",
-        "治愈",
-        "日常"
+        "搞笑",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Family Life",
+        "Food",
+        "Exiled",
+        "Parenthood",
+        "Found Family",
+        "Adoption",
+        "Travel"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "小说改",
+        "TV",
+        "奇幻",
+        "2027",
+        "轻改",
+        "日本",
+        "稻叶友纪",
+        "轻小说改",
+        "2026"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "かつては最強の魔術師として伝説になっていたダグラス。\r\n\r\nしかしおっさんと言われる年になり、体は衰え、\r\n冒険者ライセンスを剥奪されてしまう。\r\n流れ者になったダグラスは、呪われた少女ラビと出会い、\r\n身寄りのない彼女と旅を続けることを決意する。\r\n難関クエストをこなし、立ち寄った先で人助けをし、\r\n美味しい料理に笑顔がこぼれる––。\r\n本当の父娘のように絆を深めながら、\r\n\r\nふたりの冒険は今日も続く。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1752,13 +2595,26 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ダグラス・フォード",
+          "voice": "安元洋貴"
+        },
+        {
+          "character": "ラビ",
+          "voice": "井口裕香"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.85,
-        "冒险": 0.8,
-        "治愈": 0.7,
-        "日常": 0.6
+        "奇幻": 0.95,
+        "冒险": 0.9,
+        "搞笑": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签 奇幻",
+        "冒险": "AniList 标签 Adventure；简介「两人的冒险今天也在继续」",
+        "搞笑": "AniList 标签 Comedy"
       }
     },
     {
@@ -1821,11 +2677,43 @@
       ],
       "cover_url": "covers/213752.jpg",
       "genres": [
-        "搞笑",
         "战斗",
-        "恋爱"
+        "恋爱",
+        "搞笑",
+        "剧情",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Urban Fantasy",
+        "Assassins",
+        "Marriage",
+        "Shounen",
+        "Male Protagonist",
+        "Primarily Adult Cast",
+        "Boys' Love"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "BONES",
+        "恋爱",
+        "TV",
+        "2027",
+        "战斗",
+        "堀元宣",
+        "日本",
+        "漫改",
+        "BONESFILM"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "数百年にわたり殺しの技術を研ぎ続ける者たち『使い手』。\r\nその中でも最強の力と権力を持つとされる五大名家の『毒使い』。その血筋を受け継ぐ青年・下呂ヒカル。\r\n裏稼業に身を置き、女性と関わることなく生きてきた彼にとって“結婚”とは縁遠いものであった。\r\nしかし、『毒使い』の血を絶えさせないため下呂家の当主は彼の妹に対し、強制的に跡継ぎを産ませることを通告。\r\nそんな時、下呂は仕事のターゲットとなる凄腕の結婚詐欺師・城崎メイと出会う。\r\n後継ぎ問題を解決し妹を守るため、自らが結婚することを思いついた下呂は、その場で城崎に結婚の手伝いを依頼する。\r\n「――そんな提案（プロポーズ）、初めて」\r\nかくして、一流の殺し屋・下呂は、凄腕結婚詐欺師・城崎をアドバイザーに、人生初の超難関ミッション『婚活』をスタート！\r\n目指すは最高の結婚…\r\n殺し屋×結婚詐欺師の最強バディが挑む、なんでもアリの婚活アクションコメディ！\r\n第2期、堂々開幕！！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -1911,12 +2799,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "下呂ヒカル",
+          "voice": "石谷春貴"
+        },
+        {
+          "character": "城崎メイ",
+          "voice": "若山詩音"
+        },
+        {
+          "character": "潮雫",
+          "voice": "伊瀬茉莉也"
+        },
+        {
+          "character": "下呂アカリ",
+          "voice": "白石晴香"
+        },
+        {
+          "character": "下呂テルアキ",
+          "voice": "上村祐翔"
+        },
+        {
+          "character": "赤倉ちなつ",
+          "voice": "鈴代紗弓"
+        },
+        {
+          "character": "蔵王エリナ",
+          "voice": "明智璃子"
+        },
+        {
+          "character": "鉄輪カズマ",
+          "voice": "小西克幸"
+        },
+        {
+          "character": "氷見マコト",
+          "voice": "関根瞳"
+        },
+        {
+          "character": "別府レオ",
+          "voice": "福西勝也"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "搞笑": 0.85,
-        "战斗": 0.8,
-        "恋爱": 0.7
+        "战斗": 0.9,
+        "恋爱": 0.85,
+        "搞笑": 0.8,
+        "剧情": 0.65
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "恋爱": "AniList 标签 Romance；Bangumi 标签 恋爱",
+        "搞笑": "简介：无所不有的婚活动作喜剧",
+        "剧情": "AniList 标签 Drama"
       }
     },
     {
@@ -1955,12 +2891,40 @@
       ],
       "cover_url": "covers/217433.jpg",
       "genres": [
-        "恋爱",
         "奇幻",
-        "神魔",
-        "悬疑"
+        "恋爱",
+        "科幻",
+        "超能力"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Urban Fantasy",
+        "Super Power",
+        "Ensemble Cast",
+        "Monster Girl",
+        "Video Games",
+        "Heterosexual"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "Qzil.la",
+        "2027",
+        "TV",
+        "栉谷健太",
+        "TVA",
+        "大東大介",
+        "日本",
+        "櫛谷健太",
+        "石川界人"
+      ],
+      "anilist_source": "",
+      "source_type": "",
       "summary": "6年前、大規模な爆発が起きるも死者ゼロという「奇跡」が起きた街、逢摩(おうま)。\r\n\r\n空に謎の球体「グラス・サン」が浮かぶこの街で、\r\nどこか周囲に馴染めず退屈な日々を送る少年、\r\n燎メラ(かがりめら)は、16歳の誕生日に、謎の少女サーティーンと出会う。\r\n\r\n彼女との出会いにより、モノクロだったメラの日常は鮮やかに色づき始めるが、それと同時に、街では異変が起き始めていた───。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2029,13 +2993,36 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "燎メラ",
+          "voice": "石川界人"
+        },
+        {
+          "character": "サーティーン",
+          "voice": "若山詩音"
+        },
+        {
+          "character": "レンゲ",
+          "voice": "久野美咲"
+        },
+        {
+          "character": "燎ミズキ",
+          "voice": "菱川花菜"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.85,
-        "奇幻": 0.8,
-        "神魔": 0.75,
-        "悬疑": 0.6
+        "奇幻": 0.9,
+        "恋爱": 0.9,
+        "科幻": 0.8,
+        "超能力": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；简介「神秘少女十三」",
+        "恋爱": "AniList 标签 Romance；标题「異常な恋」",
+        "科幻": "AniList 标签 Sci-Fi；简介「玻璃太阳」",
+        "超能力": "AniList 标签 Super Power"
       }
     },
     {
@@ -2074,10 +3061,24 @@
       ],
       "cover_url": "covers/173334.jpg",
       "genres": [
-        "奇幻",
-        "搞笑"
+        "搞笑",
+        "日常",
+        "游戏改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "TV",
+        "原创",
+        "日常",
+        "日本",
+        "游戏改"
+      ],
+      "anilist_source": "VIDEO_GAME",
+      "source_type": "游戏改",
       "summary": "为了守护人们的笑容与快乐，今天也在不为人知的地方默默活动的「淘气！刀剑男士」现在，出阵！！",
       "summary_source": "bangumi",
       "summary_original": "人々の笑顔を、はっぴーを守るべく今日も人知れず活動する「わんぱく！刀剣男士」。\r\nいざ、出陣！！",
@@ -2109,11 +3110,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "三日月宗近",
+          "voice": "鳥海浩輔"
+        },
+        {
+          "character": "陸奥守吉行",
+          "voice": "濱健人"
+        },
+        {
+          "character": "加州清光",
+          "voice": "増田俊樹"
+        },
+        {
+          "character": "歌仙兼定",
+          "voice": "石川界人"
+        },
+        {
+          "character": "蜂須賀虎徹",
+          "voice": "興津和幸"
+        },
+        {
+          "character": "大倶利伽羅",
+          "voice": "古川慎"
+        },
+        {
+          "character": "燭台切光忠",
+          "voice": "佐藤拓也"
+        },
+        {
+          "character": "小狐丸",
+          "voice": "近藤隆"
+        },
+        {
+          "character": "鶴丸国永",
+          "voice": "斉藤壮馬"
+        },
+        {
+          "character": "へし切長谷部",
+          "voice": "新垣樽助"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "搞笑": 0.68
+        "搞笑": 0.9,
+        "日常": 0.75
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 英文类型 Comedy",
+        "日常": "Bangumi 中文标签 日常"
       }
     },
     {
@@ -2161,11 +3207,42 @@
       "cover_url": "covers/188892.png",
       "genres": [
         "恋爱",
+        "后宫",
         "校园",
         "搞笑",
-        "后宫"
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Heterosexual",
+        "School",
+        "Male Protagonist",
+        "Female Harem",
+        "Primarily Teen Cast",
+        "Shounen",
+        "Female Protagonist",
+        "Tomboy"
+      ],
+      "bangumi_tags": [
+        "漫画改",
+        "2027年1月",
+        "SynergySP",
+        "TV",
+        "日本",
+        "校园",
+        "后宫",
+        "恋爱",
+        "日本动画",
+        "2027",
+        "卖肉"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "川井モナ17歳。息をするようにモテる女。\r\n今まで自分になびかない男などいなかった彼女の前に、\r\n唯一オチない男・黒岩メダカが現れた。\r\n\r\n「アイツのことなんか好きじゃない！」\r\nそう言いながら、メダカを惚れさせようと奮闘するモナ。\r\nしかし、気づけば自分が恋にオチていた！\r\n\r\n自分の“好き”を自覚したモナが、次に目指すはメダカとのお付き合い。\r\nしかし、旭……そして新たなライバルの登場によって、\r\n恋模様はさらに波乱の展開へ――!?\r\n\r\n果たしてモナの想いは成就するのか？\r\nＴＶアニメ『黒岩メダカに私の可愛いが通じない』\r\n第２期、いよいよ開幕ですッ！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2233,13 +3310,54 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "川井モナ",
+          "voice": "芹澤優"
+        },
+        {
+          "character": "黒岩メダカ",
+          "voice": "岩崎諒太"
+        },
+        {
+          "character": "湘南旭",
+          "voice": "雨宮天"
+        },
+        {
+          "character": "難波朋",
+          "voice": "矢野妃菜喜"
+        },
+        {
+          "character": "春野つぼみ",
+          "voice": "花澤香菜"
+        },
+        {
+          "character": "白浜美波",
+          "voice": "前田佳織里"
+        },
+        {
+          "character": "木戸譲",
+          "voice": "畠中祐"
+        },
+        {
+          "character": "小早川翔",
+          "voice": "山下大輝"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "恋爱": 0.95,
-        "校园": 0.85,
-        "搞笑": 0.75,
-        "后宫": 0.6
+        "后宫": 0.9,
+        "校园": 0.9,
+        "搞笑": 0.85,
+        "少女": 0.7
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 标签 Romance；简介“意识到自己‘喜欢’”",
+        "后宫": "Bangumi 标签 后宫；AniList 标签 Female Harem",
+        "校园": "Bangumi 标签 校园；AniList 标签 School",
+        "搞笑": "AniList 标签 Comedy",
+        "少女": "AniList 标签 Female Protagonist；主角川井莫娜"
       }
     },
     {
@@ -2280,9 +3398,37 @@
       "genres": [
         "奇幻",
         "恋爱",
-        "超能力"
+        "剧情",
+        "少女",
+        "小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Magic",
+        "Female Protagonist",
+        "Heterosexual",
+        "Marriage"
+      ],
+      "bangumi_tags": [
+        "TROYCA",
+        "2027年1月",
+        "TV",
+        "2027",
+        "小说改",
+        "恋爱",
+        "喜多幡彻",
+        "女性向",
+        "日本",
+        "奇幻",
+        "戸谷菊之介"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "小说改",
       "summary": "遥か昔から、５つの柱石により外敵から護られてきた日本。\r\n柱石を護る術者の分家に生まれた一瀬いちせ華はなは、\r\n幼いころから優秀な双子の姉と比べられ、虐げられ続けてきた。\r\n\r\nある日突然、華は強大な力に目覚めるも、平穏な生活を望んで力を隠し、\r\n落ちこぼれ術者として暮らしていく。\r\n\r\nしかし、本家の若き当主である、一ノ宮いちのみや朔さくにその力を見抜かれ、\r\n強引に結婚を迫られてしまい——？\r\n\r\n華は望んでいた静かな暮らしを手に入れることができるのか。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2370,12 +3516,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "一瀬華",
+          "voice": "鬼頭明里"
+        },
+        {
+          "character": "一ノ宮朔",
+          "voice": "戸谷菊之介"
+        },
+        {
+          "character": "一瀬葉月",
+          "voice": "高尾奏音"
+        },
+        {
+          "character": "一ノ宮望",
+          "voice": "清水大登"
+        },
+        {
+          "character": "雅",
+          "voice": "市道真央"
+        },
+        {
+          "character": "葵",
+          "voice": "木村太飛"
+        },
+        {
+          "character": "あずは",
+          "voice": "田向結月"
+        },
+        {
+          "character": "一瀬柳",
+          "voice": "小林千晃"
+        },
+        {
+          "character": "三光楼雪笹",
+          "voice": "江口拓也"
+        },
+        {
+          "character": "嵐",
+          "voice": "速水奨"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.9,
-        "恋爱": 0.75,
-        "超能力": 0.7
+        "奇幻": 0.95,
+        "恋爱": 0.9,
+        "剧情": 0.8,
+        "少女": 0.75
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；简介「五根柱石守护」",
+        "恋爱": "AniList 标签 Romance；简介「强行逼她结婚」",
+        "剧情": "AniList 标签 Drama",
+        "少女": "AniList 标签 Female Protagonist；简介「一濑华」"
       }
     },
     {
@@ -2410,10 +3604,46 @@
       "cover_url": "covers/197620.png",
       "genres": [
         "战斗",
+        "冒险",
         "奇幻",
-        "历史"
+        "历史",
+        "灵异",
+        "游戏改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Supernatural"
+      ],
+      "anilist_tags": [
+        "Swordplay",
+        "Ninja",
+        "Samurai",
+        "War",
+        "Male Protagonist",
+        "Historical",
+        "Primarily Male Cast",
+        "Youkai",
+        "Primarily Adult Cast",
+        "Martial Arts"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "游戏改",
+        "TV",
+        "2027",
+        "Qzil.la",
+        "战斗",
+        "沓名健一",
+        "只狼",
+        "27年1月",
+        "SEKIRO",
+        "剧集"
+      ],
+      "anilist_source": "VIDEO_GAME",
+      "source_type": "游戏改",
       "summary": "TVアニメ『SEKIRO: NO DEFEAT』の放送が2027年1月より決定いたしました。本作は劇場版のストーリーを踏襲しつつ、新規エピソードや新規カットを多数追加して再構築された、全8話のTVシリーズとなります。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2486,12 +3716,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "狼",
+          "voice": "浪川大輔"
+        },
+        {
+          "character": "九郎",
+          "voice": "佐藤美由希"
+        },
+        {
+          "character": "葦名弦一郎",
+          "voice": "津田健次郎"
+        },
+        {
+          "character": "葦名一心",
+          "voice": "金尾哲夫"
+        },
+        {
+          "character": "梟",
+          "voice": "土師孝也"
+        },
+        {
+          "character": "エマ",
+          "voice": "伊藤静"
+        },
+        {
+          "character": "死なず半兵衛",
+          "voice": "高瀬右光"
+        },
+        {
+          "character": "仏師",
+          "voice": "浦山迅"
+        },
+        {
+          "character": "変若の御子",
+          "voice": "清水理沙"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "战斗": 0.9,
+        "战斗": 0.95,
+        "冒险": 0.8,
         "奇幻": 0.75,
-        "历史": 0.6
+        "历史": 0.7,
+        "灵异": 0.6
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Swordplay、Martial Arts；Bangumi 标签 战斗",
+        "冒险": "AniList 类型 Adventure",
+        "奇幻": "AniList 类型 Fantasy",
+        "历史": "AniList 标签 Historical、Samurai",
+        "灵异": "AniList 类型 Supernatural；标签 Youkai"
       }
     },
     {
@@ -2535,10 +3811,40 @@
       "genres": [
         "异世界",
         "奇幻",
-        "龙傲天",
-        "战斗"
+        "战斗",
+        "后宫",
+        "冒险",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Dissociative Identities",
+        "Isekai",
+        "Male Protagonist",
+        "Politics",
+        "Female Harem",
+        "War",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "2027",
+        "樱井弘明",
+        "小说改",
+        "スタジオディーン",
+        "奇幻",
+        "日本",
+        "冬季",
+        "后宫"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "毛利希亚王国贵族科尔内留斯伯爵家的嫡子巴尔德，体内寄宿着战国武将「冈左内」与热爱兽耳的现代御宅族高中生「冈雅晴」的灵魂！左内磨练了他的商才与武艺，雅晴的现代知识则带来无数发明与庞大利益。三魂合一的巴尔德在领地经营与战斗中崭露头角，甚至足以左右国家命运……！？\r\n贵族×武将×御宅族——三位一体，在异世界迈向巅峰吧！",
       "summary_source": "bangumi",
       "summary_original": "マウリシア王国の貴族コルネリアス伯爵家の嫡子、バルド。\r\nその体の中には上杉家に仕えた戦国武将・岡左内と\r\nケモミミを愛するオタク高校生・岡雅晴の魂が入り込んでいた！\r\n\r\n守銭奴武将の左内の魂はバルドの商才と武芸を磨き、\r\n現代人である雅晴の知識は数々の発明と莫大な利益をもたらしていく。\r\n\r\n三つの魂がひとつになって、領地経営や戦闘で頭角を現していくバルド。\r\nやがて彼は国の命運すら左右する存在に……!?\r\n\r\n貴族×武将×オタク――\r\n三位一体で異世界を成り上がれ!!",
@@ -2581,13 +3887,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "バルド・コルネリアス",
+          "voice": "小林裕介"
+        },
+        {
+          "character": "岡左内",
+          "voice": "松山鷹志"
+        },
+        {
+          "character": "岡雅晴",
+          "voice": "猪股慧士"
+        },
+        {
+          "character": "テレサ・ブラッドフォード",
+          "voice": "小澤亜李"
+        },
+        {
+          "character": "フランコ・コルドバ・デ・サンファン",
+          "voice": "榊原優希"
+        },
+        {
+          "character": "セリーナ",
+          "voice": "伊藤彩沙"
+        },
+        {
+          "character": "セイルーン",
+          "voice": "安齋由香里"
+        },
+        {
+          "character": "イグニス・コルネリアス",
+          "voice": "子安武人"
+        },
+        {
+          "character": "マルグリット・コルネリアス",
+          "voice": "井上麻里奈"
+        },
+        {
+          "character": "ブルックス・アーバイン",
+          "voice": "熊谷俊輝"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.95,
-        "奇幻": 0.85,
-        "龙傲天": 0.7,
-        "战斗": 0.6
+        "奇幻": 0.9,
+        "战斗": 0.75,
+        "后宫": 0.7,
+        "冒险": 0.65
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介「在异世界迈向巅峰」",
+        "奇幻": "AniList 类型 Fantasy；Bangumi 标签 奇幻",
+        "战斗": "AniList 标签 War；简介「在领地经营与战斗中崭露头角」",
+        "后宫": "AniList 标签 Female Harem；Bangumi 标签 后宫",
+        "冒险": "AniList 类型 Adventure"
       }
     },
     {
@@ -2627,9 +3982,37 @@
       "cover_url": "covers/213498.png",
       "genres": [
         "美食",
-        "搞笑"
+        "冒险",
+        "搞笑",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Food",
+        "Travel",
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "J.C.STAFF",
+        "TV",
+        "漫画改",
+        "2027",
+        "美食",
+        "日本",
+        "漫改",
+        "平冈正浩",
+        "搞笑",
+        "冒险"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "普通じゃ味わえない、極上グルメ体験がここにある──！？50000点の美味を求めて美少女（中身はおじさん）が世界各地のディープなスポットに赴き、現地の怪しくも魅惑的な料理の数々を喰らう！ノンフィクション＆カオス＆ハードグルメリポートアニメ！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2703,11 +4086,40 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "青木潤太朗",
+          "voice": "内田秀"
+        },
+        {
+          "character": "ロブ",
+          "voice": "久野美咲"
+        },
+        {
+          "character": "ロドリゴ",
+          "voice": "山村響"
+        },
+        {
+          "character": "デビッド",
+          "voice": "松村柚芽"
+        },
+        {
+          "character": "オーエン",
+          "voice": "平山ゆりか"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "美食": 0.95,
-        "搞笑": 0.6
+        "冒险": 0.8,
+        "搞笑": 0.75,
+        "少女": 0.6
+      },
+      "tag_evidence": {
+        "美食": "Bangumi 标签「美食」；简介「极致美食体验」",
+        "冒险": "Bangumi 标签「冒险」；简介「奔赴世界各地的深度隐秘地点」",
+        "搞笑": "Bangumi 标签「搞笑」；简介「纪实＆混沌＆硬核」",
+        "少女": "AniList 标签 Female Protagonist；简介「美少女（内在是大叔）」"
       }
     },
     {
@@ -2745,9 +4157,40 @@
         "奇幻",
         "后宫",
         "战斗",
-        "冒险"
+        "冒险",
+        "搞笑",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Female Harem",
+        "Shounen",
+        "Isekai",
+        "Medieval"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "异世界",
+        "轻小说改",
+        "小说改",
+        "2027",
+        "后宫",
+        "日本",
+        "穿越",
+        "奇幻",
+        "战斗"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "沉迷手机游戏《Girls Corps》的大仓平八，意外抽中UR道具「前往异世界的邀请函」而穿越到残酷的异世界。在这里，他唯一能依靠的只有手机与抽卡召唤出的美少女们！为了生存与打倒魔物，平八必须不断抽卡、组建最强美少女军团并肩作战。他究竟能否顺利回到原本的世界？平八的崭新抽卡人生即将揭开序幕！",
       "summary_source": "bangumi",
       "summary_original": "ソシャゲ廃人の大倉平八は\r\nスマホゲーム『Girls Corps』のガチャで\r\nURアイテム「異世界への招待状」を引き当て、異世界転移してしまう。 異世界で頼れるものはスマホとガチャから召喚された美少女だけ。\r\nガチャを引いてゲームのユニットだった彼女達を仲間にし、 魔物と戦い抜かなければならない苛烈な冒険が待ち受けていた。\r\n果たして平八は最強の美少女軍団を築き、元の世界に帰ることができるのか？\r\n平八の新たなガチャ人生が、今始まる！",
@@ -2828,14 +4271,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "大倉平八",
+          "voice": "阪口大助"
+        },
+        {
+          "character": "ノール・ファニャ",
+          "voice": "富田美憂"
+        },
+        {
+          "character": "エステル",
+          "voice": "野口衣織"
+        },
+        {
+          "character": "モフット",
+          "voice": "櫻井もも"
+        },
+        {
+          "character": "ルーナ・ヴァラド",
+          "voice": "釘宮理恵"
+        },
+        {
+          "character": "シスハ・アルヴィ",
+          "voice": "茅野愛衣"
+        },
+        {
+          "character": "レノン",
+          "voice": "江角怜音"
+        },
+        {
+          "character": "ミグル",
+          "voice": "小澤愛実"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.95,
-        "奇幻": 0.85,
-        "后宫": 0.8,
-        "战斗": 0.7,
-        "冒险": 0.6
+        "奇幻": 0.9,
+        "后宫": 0.9,
+        "战斗": 0.85,
+        "冒险": 0.8,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介「穿越到残酷的异世界」",
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签 奇幻",
+        "后宫": "AniList 标签 Female Harem；Bangumi 标签 后宫",
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "冒险": "AniList 标签 Adventure；简介「生存与打倒魔物」",
+        "搞笑": "AniList 标签 Comedy"
       }
     },
     {
@@ -2878,9 +4363,41 @@
       "cover_url": "covers/200578.png",
       "genres": [
         "恋爱",
-        "搞笑"
+        "搞笑",
+        "悬疑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Mystery",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Heterosexual",
+        "Shounen",
+        "Work",
+        "Espionage",
+        "Detective",
+        "Primarily Adult Cast"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "SakuraCreate",
+        "TV",
+        "恋爱",
+        "2027",
+        "日本",
+        "纯爱",
+        "駒井一也",
+        "驹井一也",
+        "梅田修一朗"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "飛び級で大学を首席卒業し、齢17にして 「現代犯罪対応特化捜査本部」の警部となった一式リンナ。\r\n\r\n頭脳明晰、冷静沈着。“鋼鉄”と呼ばれる彼女は、 ロマンチックな世界とは無縁……のはずだった。\r\n\r\nところが、捜査協力者の“へっぽこ探偵”六反田メイシと一緒にいると、 ドキドキ、あたふた……原因不明の動悸が加速していく！ それでも“鋼鉄”でありたいリンナにメイシが提案してきたのは――\r\n\r\n「僕と、お付き合いしてみませんかっ」\r\n\r\n動悸の原因を解明するべく、秘密の擬似カップルとしてお付き合いをすることに……！？ 恋の初心者同士の二人が、“初恋”という名の難事件に挑む！ 恋を知っていく激甘ラブコメディー、開幕！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -2947,11 +4464,50 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "リンナ・ミルフォード",
+          "voice": "明智璃子"
+        },
+        {
+          "character": "メイシ・リーランド",
+          "voice": "梅田修一朗"
+        },
+        {
+          "character": "中谷真斗",
+          "voice": "永塚拓馬"
+        },
+        {
+          "character": "松元誓",
+          "voice": "石橋陽彩"
+        },
+        {
+          "character": "山河れな",
+          "voice": "和久井優"
+        },
+        {
+          "character": "岩田団十郎",
+          "voice": "石谷春貴"
+        },
+        {
+          "character": "羽下ねね",
+          "voice": "えなこ"
+        },
+        {
+          "character": "森谷帝一",
+          "voice": "保村真"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.95,
-        "搞笑": 0.6
+        "恋爱": 0.98,
+        "搞笑": 0.85,
+        "悬疑": 0.6
+      },
+      "tag_evidence": {
+        "恋爱": "AniList Romance；Bangumi 恋爱、纯爱；简介“超甜恋爱喜剧”",
+        "搞笑": "AniList Comedy；简介“超甜恋爱喜剧”",
+        "悬疑": "AniList Mystery；简介“现代犯罪应对特化搜查本部”"
       }
     },
     {
@@ -3012,8 +4568,32 @@
         }
       ],
       "cover_url": "covers/203116.png",
-      "genres": [],
+      "genres": [
+        "搞笑",
+        "音乐",
+        "原创"
+      ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Music"
+      ],
+      "anilist_tags": [
+        "Primarily Male Cast"
+      ],
+      "bangumi_tags": [
+        "原创",
+        "2027年1月",
+        "2027",
+        "TV",
+        "女性向",
+        "日本",
+        "音乐改",
+        "古田丈司",
+        "松原秀"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "原创",
       "summary": "ここはカリスマハウス。\r\n今日もカリスマな彼らは己の中のカリスマ性を見つめている。\r\n\r\nが、彼らはまだ『真のカリスマ』には辿り着けていないと言える。\r\n故にこうしてカリスマどうしで身を寄せあい、日々カリスマ性を育み、\r\nさらなる高みを目指すいわば仮住まいの状態。\r\n世間には嘲笑する者もいるだろう。\r\nが、カリスマな彼らにはノーダメージ。\r\nむしろそういった逆境を糧にさらなるカリスマを生成し、\r\n見事な『カリスマチャージ』を蓄積させていく。\r\nチャージの先にあるものとは......！？\r\n\r\n凡人にはよくわからないと思いますが、",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -3101,9 +4681,45 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "天堂天彦",
+          "voice": "橋詰知久"
+        },
+        {
+          "character": "猿川慧",
+          "voice": "細田健太"
+        },
+        {
+          "character": "本橋依央利",
+          "voice": "福原かつみ"
+        },
+        {
+          "character": "伊藤ふみや",
+          "voice": "小野友樹"
+        },
+        {
+          "character": "草薙理解",
+          "voice": "山中真尋"
+        },
+        {
+          "character": "湊大瀬",
+          "voice": "日向朔公"
+        },
+        {
+          "character": "テラ",
+          "voice": "大河元気"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
-      "tag_confidence": {}
+      "tag_confidence": {
+        "搞笑": 0.85,
+        "音乐": 0.8
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 英文类型 Comedy",
+        "音乐": "AniList 英文类型 Music"
+      }
     },
     {
       "id": 214055,
@@ -3137,12 +4753,37 @@
       "cover_url": "covers/214055.jpg",
       "genres": [
         "末世",
+        "科幻",
         "战斗",
         "冒险",
-        "科幻",
-        "暗黑"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Post-Apocalyptic",
+        "Survival",
+        "Rescue"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "漫画改",
+        "入江泰浩",
+        "晓",
+        "日本",
+        "漫改",
+        "剧集",
+        "日本动画",
+        "暁"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "漫画改",
       "summary": "遥远的未来。在高辐射环境下，异形生物横行四方。「旧日本」早已成了一片无人居住的「魔境」。雷欧尼蒙冤入狱，被迫与妻儿分离，还被判了死刑。如今，他奉命执行一项「不成功就得死」的机密任务。在那里，雷欧尼遇见了少女、巨兽，以及其他异形……开拓漫画表现新境界的 ippatu 献上这部超硬派生存动作巨作！",
       "summary_source": "bangumi",
       "summary_original": "はるか未来――。\r\n高放射線量下で異形の生物たちが跋扈する、\r\n永きにわたり人の住まぬ“魔境”となった地、「旧日本」。\r\n無実の罪で妻と子から引き離され死刑囚となったレオーネは\r\n「成功か死か」の極秘任務を命じられる。\r\nそこでレオーネは少女や巨獣など数々の異形に出会う……。\r\n漫画描写の新地平を拓く ippatu が贈る、\r\n超本格スペクタクル・アポカリプス!!!!",
@@ -3181,14 +4822,44 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "レオーネ",
+          "voice": "水中雅章"
+        },
+        {
+          "character": "つぐみ",
+          "voice": "和多田美咲"
+        },
+        {
+          "character": "ドゥドゥ",
+          "voice": "石谷春貴"
+        },
+        {
+          "character": "たま",
+          "voice": "古賀葵"
+        },
+        {
+          "character": "さたけ",
+          "voice": "渡辺明乃"
+        },
+        {
+          "character": "とら",
+          "voice": "下山吉光"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "末世": 0.9,
+        "末世": 0.95,
+        "科幻": 0.9,
         "战斗": 0.85,
-        "冒险": 0.75,
-        "科幻": 0.7,
-        "暗黑": 0.6
+        "冒险": 0.8
+      },
+      "tag_evidence": {
+        "末世": "AniList 标签 Post-Apocalyptic；简介「旧日本」成了无人居住的「魔境」",
+        "科幻": "AniList 类型 Sci-Fi；简介「遥远的未来」「高辐射环境」",
+        "战斗": "简介「超硬派生存动作巨作」；AniList 类型 Action",
+        "冒险": "AniList 类型 Adventure；简介「机密任务」"
       }
     },
     {
@@ -3233,9 +4904,34 @@
         "奇幻",
         "战斗",
         "冒险",
-        "龙傲天"
+        "小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Suicide",
+        "Male Protagonist",
+        "Dungeon"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "Studiofu",
+        "小说改",
+        "战斗",
+        "樱井弘明",
+        "奇幻",
+        "漫改",
+        "韩漫",
+        "日本动画"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "小说改",
       "summary": "突如其来出现了一座神秘之「塔」，凶暴魔物横行，赌上性命的猎人游戏就此展开。F级吊车尾猎人金孔子，每天嫉妒着排行第一的「炎帝」，过着毫不起眼的日子。某天，他获得了以「自身死亡」发动的S+级复制技能，昔日最强猎人「剑帝」更成了他的背后灵搭档！立志从最底层登顶的孔子，与攀登至最高层前夕沦为背后灵的「剑帝」，这对异色搭档挑战「塔」的冒险正式展开！",
       "summary_source": "bangumi",
       "summary_original": "この世に突如として現れた謎の\"塔\"。\r\nそこでは凶暴なモンスターがあふれ、命懸けのハンターゲームが繰り広げられていた。\r\n\r\nFランクのおちこぼれハンター・金 孔子（キム コンジャ）は、ハンターランキング1位に君臨する-炎帝-を妬みながら、冴えない日々を送っていた。\r\n\r\nある日、「自身の死」をトリガーに発動するランク：S＋のコピースキルを手に入れ、かつて最強ハンターとして名を馳せた-剣帝-が背後霊の相棒に！\r\n\r\n最底辺から最強のハンターを目指す孔子と\"塔\"の最上階直前まで上り詰めるも背後霊になってしまった-剣帝-による異色タッグの\"塔\"への挑戦が、いま始まる！",
@@ -3298,13 +4994,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "김공자",
+          "voice": "大塚剛央"
+        },
+        {
+          "character": "검제",
+          "voice": "日野聡"
+        },
+        {
+          "character": "아나스타샤 젤렌스카",
+          "voice": "潘めぐみ"
+        },
+        {
+          "character": "유소하",
+          "voice": "増田俊樹"
+        },
+        {
+          "character": "니샤",
+          "voice": "清水理沙"
+        },
+        {
+          "character": "랴오판",
+          "voice": "古川慎"
+        },
+        {
+          "character": "밤볼리나",
+          "voice": "藤原夏海"
+        },
+        {
+          "character": "파트리시아",
+          "voice": "木下紗華"
+        },
+        {
+          "character": "약제사",
+          "voice": "井口裕香"
+        },
+        {
+          "character": "마르쿠스 칼렌베리",
+          "voice": "咲野俊介"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.9,
-        "战斗": 0.85,
-        "冒险": 0.8,
-        "龙傲天": 0.65
+        "奇幻": 0.95,
+        "战斗": 0.9,
+        "冒险": 0.85
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 类型 Fantasy；Bangumi 标签 奇幻",
+        "战斗": "Bangumi 标签 战斗；简介「凶暴魔物横行」",
+        "冒险": "AniList 类型 Adventure；简介「挑战『塔』的冒险」"
       }
     },
     {
@@ -3339,13 +5080,38 @@
       "cover_url": "covers/220422.jpg",
       "genres": [
         "异世界",
-        "乙女",
         "恋爱",
         "搞笑",
         "奇幻",
-        "校园"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Josei",
+        "Heterosexual",
+        "Isekai",
+        "Villainess",
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "动态漫画",
+        "2027",
+        "2027年1月",
+        "イマジカインフォス",
+        "中澤佳菜",
+        "大橋彩香",
+        "日本",
+        "日本动画",
+        "梶裕貴",
+        "漫画改"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "通り魔に刺され人生を終えた平凡なモブJK・田中英美里。\r\n気が付くと、大好きな乙女ゲーム『ときめき魔法学園』（通称『ときマホ』）に登場する\r\n悪役令嬢・サンドレインに転生していた。\r\n\r\nしかし、なぜか前世から「モブ顔」を引き継いでいて、\r\n「モブ顔令嬢」として生きることになってしまい──⁉\r\n\r\nゲーム通りであれば、正ヒロイン登場によりサンドレインの人生は破滅エンドを迎えることに。\r\n目立たず穏やかに生きていくはずが、婚約者のシュタイン王子や執事のフレディ、\r\n前世からの推し・ジェラルドをはじめ、なぜか周囲からの好感度はインフレ状態。\r\n\r\n正ヒロインや他のキャラたちも巻き込んで、全員でハッピーエンドを勝ち取れるのか⁉\r\n\r\n目指せ破滅エンド回避！「モブ顔」悪役令嬢のドタバタラブコメ、開幕‼",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -3376,15 +5142,44 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "サンドレイン・ローゼンベルグ",
+          "voice": "大橋彩香"
+        },
+        {
+          "character": "シュタイン・フォン・R・ウォルダー",
+          "voice": "梶裕貴"
+        },
+        {
+          "character": "ジェラルド・バルリング",
+          "voice": "岸尾だいすけ"
+        },
+        {
+          "character": "フレディ・ゼクルス",
+          "voice": "葉山翔太"
+        },
+        {
+          "character": "フィーネ・ベルーケ",
+          "voice": "雨宮天"
+        },
+        {
+          "character": "アルバート・ブルメスター",
+          "voice": "峯田大夢"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "异世界": 0.9,
-        "乙女": 0.85,
-        "恋爱": 0.8,
-        "搞笑": 0.75,
-        "奇幻": 0.7,
-        "校园": 0.6
+        "异世界": 0.95,
+        "恋爱": 0.9,
+        "搞笑": 0.85,
+        "奇幻": 0.8
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介「转生到了乙女游戏」",
+        "恋爱": "AniList 类型 Romance；简介「闹剧恋爱喜剧」",
+        "搞笑": "AniList 类型 Comedy；简介「闹剧恋爱喜剧」",
+        "奇幻": "AniList 类型 Fantasy；简介「魔法学园」"
       }
     },
     {
@@ -3411,14 +5206,36 @@
       ],
       "pv_bilibili": [],
       "pv_bilibili_cn": [],
-      "cover_url": "covers/183960.jpg",
+      "cover_url": "covers/183960.png",
       "genres": [
         "异世界",
         "奇幻",
         "冒险",
-        "战斗"
+        "战斗",
+        "反派主角",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Shounen",
+        "Male Protagonist",
+        "Full CGI",
+        "Anti-Hero",
+        "Isekai",
+        "Dungeon",
+        "Board Game",
+        "Magic",
+        "Female Harem",
+        "Swordplay"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "マンチキン――それはルールを駆使し、時にはその穴をも意図的に利用して、自分に有利なプレイをするTRPG(テーブルトークRPG)プレイヤー。 \nTRPG好きのありふれた高校生「桐原行人(ユキト）」は、最愛の妹「佐奈」とTRPGに興じている最中、突然異世界より現れたモンスターに襲撃され、理不尽な死を迎えてしまう。 \n異世界〈エバーワールド〉の女神「ネフィリア」から転生の機会を与えられたユキトは、偶然にもネフィリアの所有する〈世界書（ワールド・マスターズ・ガイド）〉に佐奈の記述を発見。大切な妹を異世界で探すために〈世界書〉を奪って転生するのだった。 \n「マンチキンにならなければ、この世界では生き残れない」 \nマンチキン――それは過酷な異世界で生き残るための術。強靱な意志と〈ダイス〉が運命を決めるTRPG冒険譚、開幕！",
       "summary_source": "official",
       "summary_original": "",
@@ -3487,13 +5304,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "桐原行人",
+          "voice": "浦和希"
+        },
+        {
+          "character": "シャルロッテ・R・ブラウニア",
+          "voice": "優木かな"
+        },
+        {
+          "character": "ルミリア・シャーウッド",
+          "voice": "石川由依"
+        },
+        {
+          "character": "リヴェルナ・ダーク",
+          "voice": "前田佳織里"
+        },
+        {
+          "character": "桐原佐奈",
+          "voice": "月城日花"
+        },
+        {
+          "character": "ネフィリア・カース",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "マーナガルム",
+          "voice": "伊藤彩沙"
+        },
+        {
+          "character": "ロシナンテ",
+          "voice": "落合福嗣"
+        },
+        {
+          "character": "ジャラーザ",
+          "voice": "梅原裕一郎"
+        },
+        {
+          "character": "ラング",
+          "voice": "古川慎"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.95,
-        "奇幻": 0.85,
-        "冒险": 0.8,
-        "战斗": 0.6
+        "奇幻": 0.9,
+        "冒险": 0.85,
+        "战斗": 0.75,
+        "反派主角": 0.6
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介「转生到异世界」",
+        "奇幻": "AniList 标签 Fantasy；简介「女神」「魔法」",
+        "冒险": "AniList 标签 Adventure；简介「TRPG冒险谭」",
+        "战斗": "AniList 标签 Action、Swordplay",
+        "反派主角": "AniList 标签 Anti-Hero；简介「夺走世界书」"
       }
     },
     {
@@ -3532,13 +5398,45 @@
       ],
       "cover_url": "covers/186822.png",
       "genres": [
-        "恋爱",
         "百合",
-        "校园",
+        "恋爱",
         "音乐",
-        "青春"
+        "校园",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Music",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Yuri",
+        "School",
+        "Female Protagonist",
+        "Rock Music",
+        "Primarily Teen Cast",
+        "LGBTQ+ Themes",
+        "Iyashikei",
+        "Tomboy",
+        "Gyaru",
+        "Work"
+      ],
+      "bangumi_tags": [
+        "CloverWorks",
+        "百合",
+        "2027年1月",
+        "漫画改",
+        "2027",
+        "音乐",
+        "TV",
+        "校园",
+        "摇滚",
+        "日本",
+        "日常"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "\"音楽\"は、繋がらない世界を繋げてくれる\r\n洋楽ロック好きの女子高生・大沢 綾が気になっているのは、CDショップで働く黒ずくめの「おにーさん」。\r\nミステリアスで遠い存在だけれど、もっと距離を縮めたくて、\r\n音楽の話をするたびに、ますます惹かれて、もっと知りたくなっていく。\r\nけれど、その「おにーさん」の正体は同じ学校に通うまさかの人物で──。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -3606,14 +5504,50 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "大沢綾",
+          "voice": "鬼頭明里"
+        },
+        {
+          "character": "古賀美月",
+          "voice": "伊瀬茉莉也"
+        },
+        {
+          "character": "成田恵",
+          "voice": "畠中祐"
+        },
+        {
+          "character": "千鶴",
+          "voice": "天海由梨奈"
+        },
+        {
+          "character": "マオ",
+          "voice": "ファイルーズあい"
+        },
+        {
+          "character": "ジョー",
+          "voice": "津田健次郎"
+        },
+        {
+          "character": "カンナ",
+          "voice": "野村麻衣子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
+        "百合": 0.95,
         "恋爱": 0.9,
-        "百合": 0.85,
-        "校园": 0.8,
-        "音乐": 0.75,
-        "青春": 0.65
+        "音乐": 0.9,
+        "校园": 0.85,
+        "少女": 0.7
+      },
+      "tag_evidence": {
+        "百合": "AniList 标签 Yuri；Bangumi 标签 百合",
+        "恋爱": "AniList 类型 Romance；简介「越来越被他吸引」",
+        "音乐": "AniList 类型 Music；Bangumi 标签 音乐、摇滚",
+        "校园": "AniList 标签 School；Bangumi 标签 校园",
+        "少女": "AniList 标签 Female Protagonist；主角为女高中生"
       }
     },
     {
@@ -3660,11 +5594,39 @@
       ],
       "cover_url": "covers/204579.png",
       "genres": [
-        "校园",
+        "恋爱",
         "搞笑",
-        "恋爱"
+        "校园",
+        "日常",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Romance",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Heterosexual",
+        "Iyashikei",
+        "School",
+        "Shounen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "SynergySP",
+        "TV",
+        "2027",
+        "漫改",
+        "恋爱",
+        "日本",
+        "藤井康晶",
+        "校园",
+        "鈴代紗弓"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "春――新学期の日。\r\nクラス替えを経て、新学期の初日。\r\n隣の席は、噂の地雷系の人でした。\r\n\r\n人形のような肌に、赤らんだ目元。\r\n妙に赤い唇。\r\n常に憂いを含んだような表情。\r\n容姿の面で、いわゆる『地雷』っぽいを\r\n醸しまくっている女子生徒――地原舞。\r\n高校2年に進級した地味系男子・黒木は、\r\n危険人物と噂される地原と隣の席になる。\r\nしかし、側で見る地原は、\r\n噂とはちょっと違う女の子のようで……。\r\n\r\n予測不能な地原の言動に、\r\n翻弄されっぱなしの黒木。\r\nそして、地原の意外な一面を\r\n目の当たりにすることで、\r\n彼女のイメージが徐々に変化していく。\r\n\r\n地雷系に見えて、\r\n意外と天然でポンコツ……？\r\n猫好き……？\r\n餃子ファンのカリスマ……！？\r\n\r\n“可愛い地雷系？”と隣り合わせの\r\nドキドキスクールコメディ、\r\nスタート！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -3725,12 +5687,48 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "地原舞",
+          "voice": "鈴代紗弓"
+        },
+        {
+          "character": "黒木",
+          "voice": "浦和希"
+        },
+        {
+          "character": "岩倉千夏",
+          "voice": "内田真礼"
+        },
+        {
+          "character": "日比谷",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "風見",
+          "voice": "小野大輔"
+        },
+        {
+          "character": "地原の父",
+          "voice": "安元洋貴"
+        },
+        {
+          "character": "黒木の妹",
+          "voice": "橘杏咲"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "校园": 0.95,
+        "恋爱": 0.85,
         "搞笑": 0.85,
-        "恋爱": 0.6
+        "校园": 0.85,
+        "日常": 0.7
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；Bangumi 标签 恋爱",
+        "搞笑": "AniList 类型 Comedy；简介「校园喜剧」",
+        "校园": "AniList 标签 School；Bangumi 标签 校园",
+        "日常": "AniList 类型 Slice of Life"
       }
     },
     {
@@ -3780,11 +5778,38 @@
       "cover_url": "covers/208766.jpg",
       "genres": [
         "青春",
-        "校园",
-        "剧情",
-        "群像"
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Makeup",
+        "Fashion",
+        "Heterosexual",
+        "Shounen",
+        "Male Protagonist",
+        "Female Protagonist",
+        "Coming of Age",
+        "Modeling"
+      ],
+      "bangumi_tags": [
+        "A-1Pictures",
+        "2027年1月",
+        "2027",
+        "漫画改",
+        "TV",
+        "北村翔太郎",
+        "化妆",
+        "恋爱",
+        "漫改",
+        "日本",
+        "菊池贵行"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "講談社「月刊少年シリウス」で連載中の園山ゆきのによる『ブレス』。\r\n\r\nメイクアップアーティストになる夢を諦めた宇田川アイアと、モデルへの憧れを抱きながらも踏み出せずにいた炭崎純。やりたいことを隠し、周りに合わせてきた2人は、学園祭のコンテストをきっかけに、“メイク”で夢へ歩き出す――\r\n\r\n悩み、壁にぶつかりながらも夢に挑み続ける熱いストーリーと、リアルなメイク描写が話題を呼び、累計発行部数125万部を突破している人気作品がついにTVアニメ化！\r\n\r\nアニメーション制作はA-1Picturesが担当。監督・北村翔太郎を筆頭に実力派スタッフが集結し、眩しいほどに輝く青春群像劇を色鮮やかに描き出す――！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -3865,13 +5890,52 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "宇田川アイア",
+          "voice": "大野智敬"
+        },
+        {
+          "character": "炭崎純",
+          "voice": "三浦千幸"
+        },
+        {
+          "character": "大屋輝",
+          "voice": "新垣樽助"
+        },
+        {
+          "character": "代々木ギンガ",
+          "voice": "岡本信彦"
+        },
+        {
+          "character": "大崎ジョー",
+          "voice": "中島ヨシキ"
+        },
+        {
+          "character": "MM",
+          "voice": "熊谷健太郎"
+        },
+        {
+          "character": "皇したた花",
+          "voice": "寺澤百花"
+        },
+        {
+          "character": "皇おろ花",
+          "voice": "青山吉能"
+        },
+        {
+          "character": "中野明治",
+          "voice": "内山昂輝"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "青春": 0.9,
-        "校园": 0.85,
-        "剧情": 0.75,
-        "群像": 0.6
+        "青春": 0.92,
+        "少女": 0.85
+      },
+      "tag_evidence": {
+        "青春": "简介：耀眼夺目的青春群像剧",
+        "少女": "简介：宇田川爱亚、炭崎纯两位女性主角"
       }
     },
     {
@@ -3905,11 +5969,32 @@
       "cover_url": "covers/216404.jpg",
       "genres": [
         "恋爱",
+        "剧情",
         "青春",
-        "校园",
-        "剧情"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Romance",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Boys' Love",
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "BL",
+        "动态漫画",
+        "日本",
+        "漫改",
+        "漫画改",
+        "2027",
+        "2027年1月",
+        "情感"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "小林隼人总是梦见高中时期与大西律那段特别的回忆。在无人的图书室里，他被阳光下律那抹虚幻的美丽深深吸引，不由自主地吻了他。彼此接纳却不曾跨出界线，两人的青春就在这段没有名字的暧昧中悄然流逝。直到太迟的时候，隼人才惊觉自己早已爱上了律。多年后在职场意外重逢，深埋心底的爱火再度燃起，隼人于是向律提议：「我们再经历一次青春吧！」",
       "summary_source": "bangumi",
       "summary_original": "青春のきらめき全てが、きみだった。\r\n小林隼人は夢をみる。高校時代に、大西律と特別な関係だった頃の記憶を…。\r\n\r\n美しい空気を纏いたたずむ律を目で追う放課後。\r\n人気のない図書室で、日に透けた律の儚さに隼人は吸い込まれるようにキスをした。\r\n受け入れるけど、お互い踏み込まない。名前を持たない関係のまま、青春は過ぎ去っていった。\r\n\r\n＜律に恋をしていた＞なんて、気づくにはあまりにも遅すぎる恋心――。\r\n時は流れ、職場でまさかの律と再会をした隼人は、\r\n胸の奥でくすぶり続けた想いが熱を帯びて騒ぎはじめる。\r\n\r\nそして、「もう一度アオハルしよう」と律へ提案して――？\r\n天然たらし大型ワンコ×清浄無垢なクーデレ美人\r\nあの日の恋が走り出す、大人のアオハル再会ラブ！",
@@ -3940,13 +6025,26 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "小林隼人",
+          "voice": "海渡翼"
+        },
+        {
+          "character": "大西律",
+          "voice": "浦和希"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.92,
-        "青春": 0.9,
-        "校园": 0.72,
-        "剧情": 0.6
+        "恋爱": 0.95,
+        "剧情": 0.9,
+        "青春": 0.85
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；简介「爱上了律」",
+        "剧情": "AniList 类型 Drama；Bangumi 标签「情感」",
+        "青春": "简介「我们再经历一次青春吧」"
       }
     },
     {
@@ -3982,9 +6080,36 @@
       "genres": [
         "异世界",
         "奇幻",
-        "冒险"
+        "冒险",
+        "搞笑",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "动态漫画",
+        "小说改",
+        "异世界",
+        "日本",
+        "日本动画",
+        "轻小说改",
+        "轻改",
+        "鈴代紗弓"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "仕事に追われ、趣味を楽しむ余裕もなく過ごしていた三十代の男。\r\n久しぶりの長期休暇を前に、見知らぬ世界に迷い込んでしまった——！\r\n\r\nそこは、魔法やスキル、レベルという概念が存在する不思議な異世界。\r\nしかも男は、思いがけず規格外の力を手に入れてしまう。\r\n\r\nそんな世界で男が選んだ生き方は——自由気ままな「道楽」の旅だった！\r\n気の向くままに異世界を満喫する男だったが、\r\n本人にとっては何気ない行動も、異世界では波乱を呼び……!?\r\n\r\n冴えない中年男による\r\n\r\n自由気ままな異世界道楽ファンタジー、開幕！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -4021,12 +6146,44 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "グリン",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "エンコ",
+          "voice": "大久保瑠美"
+        },
+        {
+          "character": "キイコ",
+          "voice": "鈴代紗弓"
+        },
+        {
+          "character": "エレレ",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "ソマリ",
+          "voice": "内田彩"
+        },
+        {
+          "character": "アンコ",
+          "voice": "福嶋美里衣"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "异世界": 0.98,
-        "奇幻": 0.85,
-        "冒险": 0.6
+        "异世界": 0.97,
+        "奇幻": 0.9,
+        "冒险": 0.85,
+        "搞笑": 0.75
+      },
+      "tag_evidence": {
+        "异世界": "简介：迷失到了陌生的世界；Bangumi 标签：异世界",
+        "奇幻": "简介：魔法、技能、等级；AniList：Fantasy",
+        "冒险": "简介：自由自在的“玩乐”之旅；AniList：Adventure",
+        "搞笑": "AniList：Comedy；简介：无意举动掀起波澜"
       }
     },
     {
@@ -4062,10 +6219,37 @@
       "genres": [
         "音乐",
         "剧情",
-        "群像",
-        "青春"
+        "少女",
+        "百合",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Music"
+      ],
+      "anilist_tags": [
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Band",
+        "Rock Music",
+        "Yuri"
+      ],
+      "bangumi_tags": [
+        "原创",
+        "TV",
+        "音乐",
+        "BandDream",
+        "2027年1月",
+        "无法预测的命运之舞台",
+        "乐队",
+        "百合",
+        "日本",
+        "2027",
+        "续作"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "原创",
       "summary": "結成から1年、夏のライブを終えたMyGO!!!!!。\n言いたいことを言い合える仲間との日々は、\nいつの間にか当たり前になっていた。\n卒業まで、あと1年半。進路を考える時期を迎え、\n5人はバンドとそれぞれの\n「これから」に向き合うことになる。\n事務所から独立したAve Mujica。\n後ろ盾を失いながらも、\n5人は次のマスカレードの舞台を探しはじめる。\nふたつのバンドの、\nそれぞれの物語が動き出す。",
       "summary_source": "official",
       "summary_original": "",
@@ -4129,13 +6313,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "高松燈",
+          "voice": "羊宮妃那"
+        },
+        {
+          "character": "三角初華",
+          "voice": "佐々木李子"
+        },
+        {
+          "character": "千早愛音",
+          "voice": "立石凛"
+        },
+        {
+          "character": "豊川祥子",
+          "voice": "高尾奏音"
+        },
+        {
+          "character": "椎名立希",
+          "voice": "林鼓子"
+        },
+        {
+          "character": "若葉睦",
+          "voice": "渡瀬結月"
+        },
+        {
+          "character": "長崎そよ",
+          "voice": "小日向美香"
+        },
+        {
+          "character": "八幡海鈴",
+          "voice": "岡田夢以"
+        },
+        {
+          "character": "要楽奈",
+          "voice": "青木陽菜"
+        },
+        {
+          "character": "祐天寺にゃむ",
+          "voice": "米澤茜"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "音乐": 0.95,
-        "剧情": 0.8,
-        "群像": 0.7,
-        "青春": 0.65
+        "剧情": 0.9,
+        "少女": 0.8,
+        "百合": 0.7
+      },
+      "tag_evidence": {
+        "音乐": "AniList 标签 Music；Bangumi 标签 音乐、乐队",
+        "剧情": "AniList 标签 Drama；简介「各自的故事开始转动」",
+        "少女": "AniList 标签 Primarily Female Cast, Female Protagonist",
+        "百合": "AniList 标签 Yuri；Bangumi 标签 百合"
       }
     },
     {
@@ -4176,9 +6407,40 @@
       "genres": [
         "日常",
         "治愈",
-        "剧情"
+        "剧情",
+        "搞笑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Drama",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Iyashikei",
+        "Seinen",
+        "Family Life",
+        "Primarily Adult Cast",
+        "Male Protagonist",
+        "Female Protagonist",
+        "LGBTQ+ Themes"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "TV",
+        "Production+h.",
+        "日常",
+        "2027",
+        "治愈",
+        "漫改",
+        "日本",
+        "末泽慧",
+        "青年向"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "生田ヒロト、29歳、フリーター。\r\n定職なし、恋人なし、普通ならあるはずの？将来の不安も一切ない、お気楽な自由人。\r\nそんな彼は、人柄のよさだけで、仲良くなった近所のおばあちゃん・和田はなえさんから、タダで一戸建ての平屋を譲り受けることに。\r\n阿佐ヶ谷・高円寺など東京都杉並区を舞台に、変わりゆく季節と変わらない日々を、今日も優しく照らし出す、もらった平屋モラトリアム\r\nあなたも「ひらやすみ」してみませんか？",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -4252,12 +6514,48 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "生田ヒロト",
+          "voice": "内田雄馬"
+        },
+        {
+          "character": "小林なつみ",
+          "voice": "髙橋茉優"
+        },
+        {
+          "character": "横山あかり",
+          "voice": "宮本侑芽"
+        },
+        {
+          "character": "立花よもぎ",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "和田はなえ",
+          "voice": "愛河里花子"
+        },
+        {
+          "character": "野口ヒデキ",
+          "voice": "浪川大輔"
+        },
+        {
+          "character": "石川リョウ",
+          "voice": "梅原裕一郎"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "日常": 0.95,
-        "治愈": 0.9,
-        "剧情": 0.7
+        "治愈": 0.95,
+        "剧情": 0.75,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "日常": "Bangumi 标签「日常」；简介「在变迁的季节与不变的日常中」",
+        "治愈": "Bangumi 标签「治愈」；AniList 标签 Iyashikei",
+        "剧情": "AniList 类型 Drama",
+        "搞笑": "AniList 类型 Comedy；简介「无忧无虑的自由人」"
       }
     },
     {
@@ -4316,12 +6614,22 @@
       "cover_url": "covers/199337.jpg",
       "genres": [
         "战斗",
-        "热血",
-        "奇幻",
         "冒险",
-        "神魔"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure"
+      ],
+      "anilist_tags": [
+        "Swordplay",
+        "Shounen",
+        "Samurai"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "龍神の試練を乗り越え、魔剣・龍神剣を手に入れた鉄刃は、宿敵・鬼丸との決戦に挑む。\nその戦いのさなか、巨大な宇宙船が襲来し、現れたのは千年の眠りから目覚めた月の支配者・かぐやだった。\nかぐやの目的は地球侵略で、さっそく圧倒的な力で刃と鬼丸を追い詰める。\n絶体絶命かと思われたその時、かぐやは突如苦しみ始め、そのまま撤退していくのだった。\n一か月の時が経ち、かぐやとの再戦を誓う刃と鬼丸は次なる戦いのための準備をしていた。\n一方、かぐやは若い女性の生命エネルギーを吸収し力を蓄え、再び地球侵略へと動き出す。\n千年もの時を越え、龍神とかぐやの因縁は再び\n今、刃、鬼丸、かぐやによる三つどもえの戦いが幕を開ける",
       "summary_source": "official",
       "summary_original": "",
@@ -4389,14 +6697,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "鉄刃",
+          "voice": "高山みなみ"
+        },
+        {
+          "character": "峰さやか",
+          "voice": "石見舞菜香"
+        },
+        {
+          "character": "鬼丸猛",
+          "voice": "細谷佳正"
+        },
+        {
+          "character": "鉄剣十郎",
+          "voice": "小西克幸"
+        },
+        {
+          "character": "ゲロ田ゲロ左衛門",
+          "voice": "大西健晴"
+        },
+        {
+          "character": "庄之助",
+          "voice": "越後屋コースケ"
+        },
+        {
+          "character": "カゲトラ",
+          "voice": "千葉一伸"
+        },
+        {
+          "character": "クモ男",
+          "voice": "阪口周平"
+        },
+        {
+          "character": "宮本武蔵",
+          "voice": "諏訪部順一"
+        },
+        {
+          "character": "峰雷蔵",
+          "voice": "宮内敦士"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "战斗": 0.95,
-        "热血": 0.9,
-        "奇幻": 0.85,
-        "冒险": 0.8,
-        "神魔": 0.7
+        "冒险": 0.85
+      },
+      "tag_evidence": {
+        "战斗": "AniList 类型 Action；简介「三方战斗拉开帷幕」",
+        "冒险": "AniList 类型 Adventure"
       }
     },
     {
@@ -4436,11 +6786,40 @@
       "cover_url": "covers/202564.jpg",
       "genres": [
         "恋爱",
+        "搞笑",
         "校园",
-        "青春",
-        "搞笑"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Ecchi",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Gyaru",
+        "Otaku Culture",
+        "Heterosexual",
+        "Seinen",
+        "Drawing",
+        "School",
+        "Primarily Teen Cast"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "ROLL2",
+        "恋爱",
+        "TV",
+        "2027",
+        "石川俊介",
+        "喜剧",
+        "漫改",
+        "日本",
+        "后宫"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "僕の世界が、上書きされていく。\r\n\r\n2次元をこよなく愛する上原くんの夢は、漫画家。\r\n\r\nしかし、編集部へ持ち込みをしたラブコメ漫画は「恋愛にリアリティが無い」と一蹴され、撃沈…。\r\n夢を諦めようとしていたそんな時、同じクラスのギャル・宮本仁衣奈に原稿を見られてしまう。\r\nただのキラキラギャルだと思っていた仁衣奈の密かな夢もまた、漫画家だった。\r\n\r\n『超運命じゃん！　あたしと付き合ってくれない！？』\r\n\r\nそうしてはじまったのは、漫画のための「秘密の疑似恋愛」で…！？\r\n\r\n一生交わるはずのなかったふたりの出会いが、まだ見ぬ青春へと動き出す！\r\n\r\n夢×青春、どまんなかラブコメディ、\r\nはじまります！！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -4519,13 +6898,30 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "宮本仁衣奈",
+          "voice": "鈴代紗弓"
+        },
+        {
+          "character": "上原勇紀",
+          "voice": "村瀬歩"
+        },
+        {
+          "character": "汐入恋",
+          "voice": "羊宮妃那"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "恋爱": 0.95,
-        "校园": 0.9,
-        "青春": 0.85,
-        "搞笑": 0.6
+        "搞笑": 0.85,
+        "校园": 0.85
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；简介「秘密伪恋爱」",
+        "搞笑": "AniList 类型 Comedy；Bangumi 标签 喜剧",
+        "校园": "AniList 标签 School；简介「同班」"
       }
     },
     {
@@ -4600,12 +6996,43 @@
       "cover_url": "covers/204747.png",
       "genres": [
         "战斗",
-        "热血",
-        "超能力",
         "搞笑",
-        "群像"
+        "超能力",
+        "科幻",
+        "热血",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi",
+        "Supernatural"
+      ],
+      "anilist_tags": [
+        "Superhero",
+        "Seinen",
+        "Super Power",
+        "Urban Fantasy",
+        "Male Protagonist",
+        "Primarily Male Cast",
+        "Primarily Adult Cast"
+      ],
+      "bangumi_tags": [
+        "漫画改",
+        "2027年1月",
+        "2027",
+        "战斗",
+        "J.C.STAFF",
+        "搞笑",
+        "TV",
+        "一拳超人",
+        "奇幻",
+        "热血",
+        "漫改"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "趣味でヒーローを始めた男、サイタマ。\n3年間の特訓により、\nあらゆる敵を一撃で倒す無敵のパワーを手に入れた彼は、\nひょんなことから弟子となったジェノスと共に、\n職業としてのヒーローが所属する\n組織・ヒーロー協会に入り、日々活動している。\nそんなある日、\n突如現れた怪人協会を名乗る怪人達に\n幹部の子供を人質に取られてしまったヒーロー協会。\nS級ヒーロー達が集まり、\n人質奪還のために怪人協会のアジトへの\n突入作戦が練られる。\n一方、ヒーロー達との戦いの最中怪人協会に連れ去られた\n“人間怪人”ガロウは、そのアジトで目を覚ます。",
       "summary_source": "official",
       "summary_original": "",
@@ -4650,14 +7077,34 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "サイタマ",
+          "voice": "古川慎"
+        },
+        {
+          "character": "ジェノス",
+          "voice": "石川界人"
+        },
+        {
+          "character": "閃光のフラッシュ",
+          "voice": "鳥海浩輔"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "战斗": 0.98,
-        "热血": 0.95,
+        "战斗": 0.95,
+        "搞笑": 0.9,
         "超能力": 0.85,
-        "搞笑": 0.8,
-        "群像": 0.7
+        "科幻": 0.7,
+        "热血": 0.7
+      },
+      "tag_evidence": {
+        "战斗": "Bangumi 标签「战斗」；简介「一击打倒任何敌人」",
+        "搞笑": "Bangumi 标签「搞笑」；AniList 标签 Comedy",
+        "超能力": "AniList 标签 Super Power；简介「无敌力量」",
+        "科幻": "AniList 标签 Sci-Fi",
+        "热血": "Bangumi 标签「热血」"
       }
     },
     {
@@ -4709,9 +7156,39 @@
       "genres": [
         "历史",
         "剧情",
-        "冒险"
+        "冒险",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure",
+        "Drama",
+        "Psychological"
+      ],
+      "anilist_tags": [
+        "Historical",
+        "Gore",
+        "Body Horror",
+        "Seinen",
+        "Male Protagonist",
+        "Foreign",
+        "Medieval"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "LIDENFILMS",
+        "TV",
+        "漫画改",
+        "2027",
+        "历史",
+        "剧情",
+        "漫改",
+        "日本",
+        "岩明均",
+        "镰仲史阳"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "公元前四世纪，兼具学识与涵养的青年尤米尼斯，遇见了大哲学家亚里士多德，两人一同前往他的故乡——城邦卡地亚。身为名门次子的尤米尼斯自幼才华洋溢，通晓希腊典籍且观察力敏锐，令人刮目相看。然而，卡地亚发生的一起事件，迫使他直面自己的命运。航海、漂泊与新的邂逅……日后将成为亚历山大大帝书记官的尤米尼斯，他漫长的「旅程」就此展开。",
       "summary_source": "bangumi",
       "summary_original": "紀元前4世紀。\r\n豊かな知識と教養を備えた青年・エウメネスは、\r\n偉大な哲学者・アリストテレスと出会い、ともに都市国家カルディアを目指していた。\r\nそこはエウメネスの故郷であり、“始まり”の場所――。\r\n\r\n名家の次男として育てられたエウメネスは、幼少期より類い希なる才能を開花させる。\r\nギリシアの書物に通じるだけでなく、鋭い観察眼と判断力を備え、\r\n幼いながらに周囲の大人たちから一目置かれるほどであった。\r\n\r\nしかし、カルディアで起こったある事件をきっかけに、\r\nエウメネスは自らの運命と向き合うことになる。\r\n\r\n航海、放浪、そして新たな出会い……。\r\nのちに、アレキサンダー大王の書記官となる\r\nエウメネスの長き“旅(オデッセイ)”がここから始まる。",
@@ -4790,12 +7267,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "エウメネス",
+          "voice": "島﨑信長"
+        },
+        {
+          "character": "フィリッポス2世",
+          "voice": "立木文彦"
+        },
+        {
+          "character": "アリストテレス",
+          "voice": "最上嗣生"
+        },
+        {
+          "character": "カロン",
+          "voice": "高木渉"
+        },
+        {
+          "character": "トラクス",
+          "voice": "勝杏里"
+        },
+        {
+          "character": "兄ヒエロニュモス",
+          "voice": "鈴木崚汰"
+        },
+        {
+          "character": "父ヒエロニュモス",
+          "voice": "一条和矢"
+        },
+        {
+          "character": "ニコゲネス",
+          "voice": "藤原聖侑"
+        },
+        {
+          "character": "ヘカタイオス",
+          "voice": "鶴岡聡"
+        },
+        {
+          "character": "ペリアラ",
+          "voice": "仮屋美希"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "历史": 0.97,
-        "剧情": 0.82,
-        "冒险": 0.62
+        "历史": 0.95,
+        "剧情": 0.9,
+        "冒险": 0.8
+      },
+      "tag_evidence": {
+        "历史": "Bangumi 标签「历史」；简介「公元前四世纪」",
+        "剧情": "AniList 类型 Drama；Bangumi 标签「剧情」",
+        "冒险": "AniList 类型 Adventure；简介「航海、漂泊」"
       }
     },
     {
@@ -4835,11 +7358,35 @@
       "cover_url": "covers/207328.jpg",
       "genres": [
         "奇幻",
-        "冒险",
         "搞笑",
-        "龙傲天"
+        "恋爱",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance",
+        "Supernatural"
+      ],
+      "anilist_tags": [
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "小说改",
+        "日本",
+        "奇幻",
+        "大西景介",
+        "轻小说改",
+        "日本动画",
+        "日笠陽子",
+        "砂山蔵澄"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "阿兹利因喝下偶然炼制出的神药「悠久灵水」，获得了长生不老之躯。拥有无比充裕时间的他埋首研究，在无数魔法与魔术上耗费了整整五千年，如今已成为能操纵失传古代魔术的「破格」魔法师。为了增广见闻，他与八百岁的搭档使魔波奇踏上旅程，却因一次偶然出手助人迎来人生巨变。由五千岁青年与八百岁狗狗共同谱写，强大却脱节常理的欢闹青春奇幻故事就此揭幕！",
       "summary_source": "bangumi",
       "summary_original": "偶然精製した神薬「悠久の雫」により、不老の身体を手に入れたアズリー。\r\n余りある時間で研究に没頭し、数多の魔法や魔術に費やすこと5000年。彼は失われた古代魔術を操る“規格外”の魔法士となっていた。\r\nアズリーは相棒の使い魔ポチと共に、見聞を広めるべく旅に出る。そんなアズリーの人生は、とある人助けをきっかけに大きく動き出す。\r\n五千歳の青年と八百歳の犬が送る、最強だけどどこかズレた、悠久の時を超えたドタバタ青春ファンタジー、ここに開幕！",
@@ -4906,13 +7453,34 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "アズリー",
+          "voice": "豊永利行"
+        },
+        {
+          "character": "ポチ",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "リナ",
+          "voice": "藤寺美徳"
+        },
+        {
+          "character": "アイリーン",
+          "voice": "釘宮理恵"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "奇幻": 0.95,
-        "冒险": 0.85,
-        "搞笑": 0.7,
-        "龙傲天": 0.65
+        "搞笑": 0.85,
+        "恋爱": 0.6
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；简介「魔法与魔术」",
+        "搞笑": "AniList 标签 Comedy；简介「欢闹青春奇幻故事」",
+        "恋爱": "AniList 标签 Romance"
       }
     },
     {
@@ -4948,10 +7516,41 @@
       "genres": [
         "恋爱",
         "少女",
+        "剧情",
         "校园",
-        "剧情"
+        "搞笑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Shoujo",
+        "Female Protagonist",
+        "Heterosexual",
+        "School",
+        "Software Development",
+        "Primarily Teen Cast",
+        "Orphan"
+      ],
+      "bangumi_tags": [
+        "studiodeen",
+        "2027年1月",
+        "2027",
+        "恋爱",
+        "TV",
+        "上野壮大",
+        "漫画改",
+        "漫改",
+        "少女向",
+        "日本",
+        "平林佐和子"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "何があっても きみを守るよ――\r\n女子高生の紅林照は唯一の肉親である兄・奏一朗を亡くしてから、\r\n兄がくれた携帯電話に届く「DAISY」\r\nという謎の人物からのメールが心の支えだった。\r\nある日、窓ガラスを割ってしまった照は、\r\n校務員の黒崎祐の下僕として働くことに。\r\n口が悪く人使いが荒いが、なぜか照のことを優しく見守る黒崎。\r\nそんな黒崎との出会いが、照の運命を大きく変えていく――。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -5013,13 +7612,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "紅林照",
+          "voice": "青山吉能"
+        },
+        {
+          "character": "黒崎祐",
+          "voice": "八代拓"
+        },
+        {
+          "character": "鬼塚理子",
+          "voice": "寺崎裕香"
+        },
+        {
+          "character": "紅林奏一郎",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "増田",
+          "voice": "佐藤せつじ"
+        },
+        {
+          "character": "長谷川清",
+          "voice": "石橋陽彩"
+        },
+        {
+          "character": "安藤数正",
+          "voice": "小山力也"
+        },
+        {
+          "character": "沢口遥",
+          "voice": "永瀬アンナ"
+        },
+        {
+          "character": "一之瀬玲奈",
+          "voice": "天城サリー"
+        },
+        {
+          "character": "アキラ",
+          "voice": "天崎滉平"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "少女": 0.85,
-        "校园": 0.75,
-        "剧情": 0.7
+        "恋爱": 0.95,
+        "少女": 0.9,
+        "剧情": 0.85,
+        "校园": 0.8,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；Bangumi 标签 恋爱",
+        "少女": "AniList 标签 Shoujo；Bangumi 标签 少女向",
+        "剧情": "AniList 类型 Drama；简介“大大改变照的命运”",
+        "校园": "AniList 标签 School；简介“女高中生”“校工”",
+        "搞笑": "AniList 类型 Comedy"
       }
     },
     {
@@ -5058,10 +7706,41 @@
       ],
       "cover_url": "covers/213360.jpg",
       "genres": [
-        "职场",
-        "剧情"
+        "剧情",
+        "热血",
+        "青春",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama"
+      ],
+      "anilist_tags": [
+        "Rakugo",
+        "Female Protagonist",
+        "Acting",
+        "Shounen",
+        "Coming of Age",
+        "Primarily Adult Cast",
+        "Work",
+        "Found Family"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "ZEXCS",
+        "TV",
+        "漫画改",
+        "2027",
+        "热血",
+        "落语",
+        "日本",
+        "渡边步",
+        "漫改",
+        "续作"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "「你接下来要见识的，正是落语的历史本身。」自幼追随身为落语家的父亲、深深着迷于落语表演，并立志登上落语界最高阶级「真打」的樱咲朱音。随着高中毕业，她正式拜入志熊一门，以「阿良川朱音」的身份踏出了落语家的第一步。朱音所造访的，是几乎每天都会上演落语的定席之一——弥荣亭。在这个「真打」云集的落语家大本营里，朱音的修行正式拉开序幕。落语家们在语言艺术的极致领域中激烈交锋，正统落语传奇——「前座修行篇」正式开幕！",
       "summary_source": "bangumi",
       "summary_original": "「これからお前が知るのは、落語の歴史そのものだ」\r\n噺家の父の落語に魅せられ、落語界の最高位〝真打〟を目指す桜咲朱音。\r\n高校卒業とともに正式に志ぐま一門に弟子入りを果たし、〝阿良川あかね〟として落語家の第一歩を踏み出した朱音が訪れたのは、毎日のように落語が行われる伝統ある定席のひとつ――弥栄亭。\r\n〝真打〟たちがひしめく噺家の本拠地で、ついに朱音の修業の日々が幕を開ける。\r\n話芸の極致で噺家たちが鎬を削る、本格落語ものがたり――前座修業篇 突入!!",
@@ -5136,11 +7815,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "桜咲朱音",
+          "voice": "永瀬アンナ"
+        },
+        {
+          "character": "練磨家からし",
+          "voice": "江口拓也"
+        },
+        {
+          "character": "高良木ひかる",
+          "voice": "高橋李依"
+        },
+        {
+          "character": "阿良川魁生",
+          "voice": "塩野瑛久"
+        },
+        {
+          "character": "蘭彩歌うらら",
+          "voice": "田村睦心"
+        },
+        {
+          "character": "今昔亭ちょう朝",
+          "voice": "関智一"
+        },
+        {
+          "character": "阿良川ぐりこ",
+          "voice": "山下誠一郎"
+        },
+        {
+          "character": "阿良川享二",
+          "voice": "阿座上洋平"
+        },
+        {
+          "character": "阿良川こぐま",
+          "voice": "小林千晃"
+        },
+        {
+          "character": "阿良川まいける",
+          "voice": "島﨑信長"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "职场": 0.72,
-        "剧情": 0.68
+        "剧情": 0.9,
+        "热血": 0.75,
+        "青春": 0.7,
+        "少女": 0.65
+      },
+      "tag_evidence": {
+        "剧情": "AniList 类型 Drama；简介「正统落语传奇」",
+        "热血": "Bangumi 标签「热血」；简介「激烈交锋」",
+        "青春": "AniList 标签 Coming of Age；简介「高中毕业」",
+        "少女": "AniList 标签 Female Protagonist；主角樱咲朱音"
       }
     },
     {
@@ -5180,10 +7908,44 @@
       "cover_url": "covers/213877.jpg",
       "genres": [
         "战斗",
-        "暗黑",
-        "悬疑"
+        "反派主角",
+        "百合",
+        "搞笑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Supernatural"
+      ],
+      "anilist_tags": [
+        "Gore",
+        "Anti-Hero",
+        "Assassins",
+        "Female Protagonist",
+        "Police",
+        "Nudity",
+        "Guns",
+        "Detective",
+        "Yuri",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "百合",
+        "2027",
+        "TV",
+        "StapleEntertainment",
+        "Satelight",
+        "日本",
+        "漫改",
+        "战斗",
+        "浅见松雄"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "以恶制恶──。\r\n国家为了对付凶恶犯罪，采取了超越法规的处置方式，选中曾夺走715条人命的大量杀人者・红守黑湖，担任「国选杀手」。\r\n国家还派出拥有超绝车技的天然少女・屠樱雏子，担任她的监视役兼搭档。\r\n接连找上门的凶恶事件，就交给这对最狂搭档──\r\n打破常规、让人上瘾的剧药系双人动作剧，即将开演！",
       "summary_source": "bangumi",
       "summary_original": "悪を以て悪を制す ─。\r\n\r\n超法規的措置によって選ばれた元死刑囚にして国選処刑人 紅守黒湖\r\nその監視役であり、超絶なドラテクを操る相棒 弔桜ひな子\r\n最狂コンビの元に舞い込む凶悪事件の数々。\r\n\r\n型破りな狂気がクセになる\r\n劇薬系バディアクションが始動 ─。",
@@ -5257,12 +8019,40 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "紅守黒湖",
+          "voice": "上田瞳"
+        },
+        {
+          "character": "屠桜ひな子",
+          "voice": "鈴木みのり"
+        },
+        {
+          "character": "柳岡 千代",
+          "voice": "上坂すみれ"
+        },
+        {
+          "character": "朽葉怜子",
+          "voice": "大地葉"
+        },
+        {
+          "character": "浅葱凛子",
+          "voice": "大森日雅"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "战斗": 0.9,
-        "暗黑": 0.75,
-        "悬疑": 0.6
+        "战斗": 0.95,
+        "反派主角": 0.9,
+        "百合": 0.75,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "反派主角": "AniList 标签 Anti-Hero；简介「大量杀人者・红守黑湖」",
+        "百合": "AniList 标签 Yuri；Bangumi 标签 百合",
+        "搞笑": "AniList 标签 Comedy；简介「天然少女」"
       }
     },
     {
@@ -5297,9 +8087,20 @@
       "cover_url": "covers/214537.png",
       "genres": [
         "战斗",
-        "奇幻"
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [],
+      "anilist_tags": [
+        "Card Battle"
+      ],
+      "bangumi_tags": [
+        "TV",
+        "原创",
+        "日本"
+      ],
+      "anilist_source": "",
+      "source_type": "原创",
       "summary": "導夢アルカは、誰よりも強いヴァンガードファイター。そして、デバンカー。\r\n世界は、“噓とまやかし“に溢れている。\r\nスピリチュアル、超能力、霊能力、そうした力があると人々に信じ込ませて騙そうとする詐欺師たち。\r\n彼らの悪事を暴き、デバンクするのがアルカの仕事だ。\r\n\r\nある日、アルカのもとへ舞い込んだ一つの依頼。\r\n数奇な運命に導かれるように、アルカは新人ヴァンガード配信者（ストリーマー）の少年・玉野サクと出会う。\r\n\r\n誰よりも疑り深く、常に相手の先を読んで行動するアルカ。\r\n相手を信じやすく、天真爛漫に前へ突き進んでしまうサク。\r\n正反対の二人が出会ってしまった時、物語は大きく動き出す――！！\r\n\r\nヴァンガード15周年記念作品\r\nTVアニメ「カードファイト!! ヴァンガード ベールリフト」\r\n2027年1月9日(土)放送＆配信！\r\n\r\n――見える現実を疑え。これから見せる幻こそが真実。\r\n\r\nキャラクター原案・構成 伊藤彰で贈る待望のシリーズが幕を開ける。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -5368,11 +8169,50 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "導夢アルカ",
+          "voice": "前田誠二"
+        },
+        {
+          "character": "玉野サク",
+          "voice": "周央サンゴ"
+        },
+        {
+          "character": "大石セリオ",
+          "voice": "森嶋秀太"
+        },
+        {
+          "character": "夜空ネオン",
+          "voice": "宮田俊哉"
+        },
+        {
+          "character": "柚木ヤノフ",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "ヴァンバン",
+          "voice": "西尾夕香"
+        },
+        {
+          "character": "緒葉エイジ",
+          "voice": "柳田淳一"
+        },
+        {
+          "character": "柚木マドカ",
+          "voice": "各務華梨"
+        },
+        {
+          "character": "星乃アステラ",
+          "voice": "高尾奏音"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "战斗": 0.85,
-        "奇幻": 0.6
+        "战斗": 0.85
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Card Battle"
       }
     },
     {
@@ -5408,9 +8248,39 @@
       "genres": [
         "奇幻",
         "治愈",
-        "日常"
+        "日常",
+        "冒险",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Anthropomorphism",
+        "Magic",
+        "Iyashikei",
+        "Dragons",
+        "Animals",
+        "Found Family",
+        "Primarily Animal Cast"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "OLM",
+        "奇幻",
+        "小说改",
+        "2027",
+        "日常",
+        "治愈",
+        "轻小说改",
+        "日本",
+        "吴珍九"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "在幽深的森林深处，生活着一只会喷火的龙与一群能使用魔法的猫咪。这只龙在出生前就失去了亲生父母，被一只偶然相遇的母猫抚养长大。在猫咪们看来，它是一只会飞翔、会喷火，「有点特别的猫」，但它们还是将它视为家人接纳进族群里。龙似乎想报答母猫的养育之恩，因此总是陪伴在森林的猫咪们身旁，默默守护着它们。而猫咪们则称呼它为「翅膀大叔」，十分仰慕且依赖着龙。另一方面，人类则怀着敬畏之心，奉它为「猫龙」……",
       "summary_source": "bangumi",
       "summary_original": "深い深い、森の奥。一匹の火吹き竜が、魔法を操る猫たちと暮らしています。\r\n生まれる前に実親を失ったその竜は、偶然出会った一匹の母猫によって育てられました。猫たちは、空を飛び火を噴く“ちょっと変わった猫”として、竜を家族に迎え入れたのです。\r\n好奇心旺盛な森の猫たちの生き方は十猫十色。竜は母猫への恩を返すかのように、森の猫たちに寄り添い、見守り続けます。そんな竜を猫たちは“羽のおじちゃん”と呼び、慕っています。一方、人間は畏怖を込めて“猫竜”と呼ぶのでした……。",
@@ -5484,12 +8354,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "猫竜",
+          "voice": "子安武人"
+        },
+        {
+          "character": "ママにゃん",
+          "voice": "井上喜久子"
+        },
+        {
+          "character": "シロタエ",
+          "voice": "和泉風花"
+        },
+        {
+          "character": "クロバネ",
+          "voice": "速水奨"
+        },
+        {
+          "character": "ハイブチ",
+          "voice": "杉山紀彰"
+        },
+        {
+          "character": "チークロ",
+          "voice": "河瀬茉希"
+        },
+        {
+          "character": "クロタマ",
+          "voice": "徳留慎乃佑"
+        },
+        {
+          "character": "ガリー",
+          "voice": "種﨑敦美"
+        },
+        {
+          "character": "スタン",
+          "voice": "榎木淳弥"
+        },
+        {
+          "character": "アンネロッサ",
+          "voice": "安済知佳"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "奇幻": 0.95,
-        "治愈": 0.85,
-        "日常": 0.7
+        "治愈": 0.9,
+        "日常": 0.75,
+        "冒险": 0.6
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签 奇幻",
+        "治愈": "AniList 标签 Iyashikei；Bangumi 标签 治愈",
+        "日常": "Bangumi 标签 日常；简介「默默守护着它们」",
+        "冒险": "AniList 标签 Adventure"
       }
     },
     {
@@ -5524,13 +8442,44 @@
       "cover_url": "covers/177704.png",
       "genres": [
         "奇幻",
-        "战斗",
-        "热血",
         "搞笑",
+        "战斗",
         "校园",
-        "冒险"
+        "超能力",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Magic",
+        "Fitness",
+        "Kuudere",
+        "Parody",
+        "Super Power",
+        "Medieval",
+        "Male Protagonist",
+        "School",
+        "Shounen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "A-1Pictures",
+        "战斗",
+        "TV",
+        "奇幻",
+        "2027",
+        "日本",
+        "物理魔法使马修",
+        "未上映",
+        "搞笑"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "在魔法决定一切的世界，不会使用魔法的少年马修班地德，为夺回与家人的平静生活，立志成为顶尖的「神觉者」！在抵御纯粹的根源袭击并通过神觉者候补选拔试验后，马修与伙伴迎来最后的「三魔对争神觉者最终试验」。随着各大菁英魔法学校高手云集，新的刺客也暗中蠢动。以千锤百炼的肌肉力量粉碎所有魔法，颠覆常识的魔法奇幻故事第三章正式揭幕！",
       "summary_source": "bangumi",
       "summary_original": "ここは魔法界。\r\n誰もが魔法を使い、魔法が全ての優劣を決める世界。\r\nそんな世界に暮らす魔法が使えない少年 マッシュ・バーンデッドは\r\n家族との平和な暮らしを取り戻すため、魔法界の頂点である「神覚者」を目指す――！\r\n無邪気な淵源(イノセント・ゼロ)の襲撃を受けながらも、神覚者候補選抜試験を突破したマッシュと友人たちは\r\nついに最終試験である「三魔対争神覚者最終試験」に挑む。\r\nしかし、エリート魔法学校の精鋭たちが集う最終試験では、新たな刺客も蠢き始めていた。\r\n鍛え抜かれたパワーで全ての魔法を粉砕する、アブノーマル魔法ファンタジー、第３章開幕──!!",
@@ -5603,15 +8552,50 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "マッシュ・バーンデッド",
+          "voice": "小林千晃"
+        },
+        {
+          "character": "ランス・クラウン",
+          "voice": "石川界人"
+        },
+        {
+          "character": "フィン・エイムズ",
+          "voice": "川島零士"
+        },
+        {
+          "character": "ドット・バレット",
+          "voice": "江口拓也"
+        },
+        {
+          "character": "レモン・アーヴィン",
+          "voice": "上田麗奈"
+        },
+        {
+          "character": "ドミナ・ブローライブ",
+          "voice": "斉藤壮馬"
+        },
+        {
+          "character": "レヴィ・ローズクォーツ",
+          "voice": "鈴木崚汰"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "奇幻": 0.95,
+        "搞笑": 0.9,
         "战斗": 0.9,
-        "热血": 0.85,
-        "搞笑": 0.8,
-        "校园": 0.75,
-        "冒险": 0.6
+        "校园": 0.8,
+        "超能力": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；简介「魔法决定一切的世界」",
+        "搞笑": "AniList 标签 Comedy；Bangumi 标签「搞笑」",
+        "战斗": "AniList 标签 Action；Bangumi 标签「战斗」",
+        "校园": "AniList 标签 School；简介「各大菁英魔法学校」",
+        "超能力": "AniList 标签 Super Power；简介「肌肉力量粉碎魔法」"
       }
     },
     {
@@ -5646,9 +8630,26 @@
       "cover_url": "covers/185697.jpg",
       "genres": [
         "科幻",
-        "奇幻"
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "原创",
+        "2027年1月",
+        "TV",
+        "横滨AnimationLABO",
+        "2027",
+        "日本",
+        "机娘",
+        "川口敬一郎",
+        "寿屋",
+        "TVA",
+        "冨岡淳広"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "原创",
       "summary": "次世代エネルギー「アルカナ粒子」の発見により、目まぐるしい発展を遂げた近未来。\r\n\r\n無気力に生きてきた大学生・空閑翔吾の前に、突如空から手のひらサイズの少女・ルミティアが降ってきた。\r\n彼女に「マスター」と呼ばれた瞬間から、空閑の日常は少しずつ変わり始める。\r\n世界の均衡を変えた『アルカナ粒子』\r\n世界に変化をもたらした『壊世ノ夜―カイセノヨル―』\r\n世界に異変を引き起こす『アルカナストーン』\r\n空閑の色褪せた日々は、ルミティアとの出会いによって急速に色付いていく。\r\n\r\nシリーズ累計出荷数70万個超！\r\nコトブキヤ発の人気プラモデルシリーズ『アルカナディア』が待望のTVアニメ化！\r\n\r\nこれは、手のひらサイズのパートナーと紡ぐ、「絆」の物語——",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -5704,11 +8705,54 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ルミティア",
+          "voice": "本渡楓"
+        },
+        {
+          "character": "空閑翔吾",
+          "voice": "島﨑信長"
+        },
+        {
+          "character": "ユクモ",
+          "voice": "日高里菜"
+        },
+        {
+          "character": "ヴェルルッタ",
+          "voice": "岡咲美保"
+        },
+        {
+          "character": "桐乃上凛",
+          "voice": "菅野真衣"
+        },
+        {
+          "character": "浅黄香穂",
+          "voice": "稲垣好"
+        },
+        {
+          "character": "ギィ",
+          "voice": "神﨑桃伽"
+        },
+        {
+          "character": "エルメダ",
+          "voice": "市道真央"
+        },
+        {
+          "character": "ソフィエラ",
+          "voice": "加隈亜衣"
+        },
+        {
+          "character": "ステラ",
+          "voice": "日笠陽子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "科幻": 0.85,
-        "奇幻": 0.7
+        "科幻": 0.85
+      },
+      "tag_evidence": {
+        "科幻": "次世代能源“阿尔卡纳粒子”近未来设定"
       }
     },
     {
@@ -5748,10 +8792,39 @@
       "genres": [
         "治愈",
         "日常",
-        "美食",
-        "萌系"
+        "搞笑",
+        "群像",
+        "奇幻",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Shounen",
+        "Iyashikei",
+        "Restaurant",
+        "Ensemble Cast",
+        "Primarily Animal Cast",
+        "Female Protagonist"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "漫画改",
+        "2027冬",
+        "日本",
+        "治愈",
+        "未定档",
+        "未确定",
+        "清水久敏"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "猫だけで営むお店『ラーメン赤猫』、そこにバイトの面接で訪れた人間の珠子。\r\n正直に犬派と答えた彼女はあっさりと採用が決まり、任されたお仕事は猫たちのお世話係。\r\nブラッシングを通じて垣間見える猫模様に、様々なお客様が織りなす人間模様。\r\n身体も心も温まる『ラーメン赤猫』、愛しさ大盛り、召し上がれ。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -5831,13 +8904,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "文蔵",
+          "voice": "津田健次郎"
+        },
+        {
+          "character": "ジュエル",
+          "voice": "畠中祐"
+        },
+        {
+          "character": "サブ",
+          "voice": "村瀬迪与"
+        },
+        {
+          "character": "ハナ",
+          "voice": "釘宮理恵"
+        },
+        {
+          "character": "佐々木プリン",
+          "voice": "杉山紀彰"
+        },
+        {
+          "character": "クリシュナ",
+          "voice": "早見沙織"
+        },
+        {
+          "character": "社珠子",
+          "voice": "折原くるみ"
+        },
+        {
+          "character": "丑満丸",
+          "voice": "速水奨"
+        },
+        {
+          "character": "テトラ",
+          "voice": "井澤詩織"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "治愈": 0.9,
-        "日常": 0.85,
-        "美食": 0.8,
-        "萌系": 0.65
+        "治愈": 0.95,
+        "日常": 0.9,
+        "搞笑": 0.85,
+        "群像": 0.8,
+        "奇幻": 0.6
+      },
+      "tag_evidence": {
+        "治愈": "Bangumi 标签「治愈」；简介「暖身又暖心」",
+        "日常": "AniList 标签 Slice of Life",
+        "搞笑": "AniList 标签 Comedy",
+        "群像": "AniList 标签 Ensemble Cast；简介「各式各样客人」",
+        "奇幻": "AniList 标签 Fantasy；简介「由猫独自经营」"
       }
     },
     {
@@ -5881,11 +8999,33 @@
       "genres": [
         "恋爱",
         "日常",
-        "治愈",
-        "萌系",
-        "青春"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Romance",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Boys' Love",
+        "Male Protagonist",
+        "Cute Boys Doing Cute Things"
+      ],
+      "bangumi_tags": [
+        "BL",
+        "2027年1月",
+        "漫画改",
+        "漫改",
+        "TV",
+        "正太",
+        "恋爱",
+        "日常",
+        "日本",
+        "2027",
+        "未确定"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "「俺が責任とって悠兄を\r\n幸せにするんだ」\r\n\r\n小学生の椿は、\r\n幼馴染の高校生・悠のことが大好き。\r\n幼い頃に傷をつけてしまった責任を感じ、\r\n悠を絶対幸せにすると心に誓っている。\r\nだけど年の離れた悠は、\r\n椿が可愛くて完全に子ども扱い。\r\n椿もカッコよく悠を守りたいのに、\r\nなかなか上手くいかなくて空回り。\r\n\r\n「次はぜっっっったい守ってみせる……！」\r\n\r\n身長差42cm、年の差6歳。\r\n背伸びしたい小学生\r\n×\r\nおっとり高校生お兄さんの、\r\nきらめくあまキュンデイズ。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -5953,14 +9093,40 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "沢代椿",
+          "voice": "徳留慎乃佑"
+        },
+        {
+          "character": "清水悠",
+          "voice": "梅田修一朗"
+        },
+        {
+          "character": "比嘉徹",
+          "voice": "榊原優希"
+        },
+        {
+          "character": "安西",
+          "voice": "天海由梨奈"
+        },
+        {
+          "character": "田口",
+          "voice": "佐藤元"
+        },
+        {
+          "character": "田村",
+          "voice": "平塚紗依"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "日常": 0.85,
-        "治愈": 0.75,
-        "萌系": 0.7,
-        "青春": 0.6
+        "恋爱": 0.95,
+        "日常": 0.9
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 标签 Romance；简介「闪耀甜蜜的心动日常」",
+        "日常": "AniList 标签 Slice of Life；Bangumi 标签「日常」"
       }
     },
     {
@@ -6000,11 +9166,34 @@
       "cover_url": "covers/189323.jpg",
       "genres": [
         "网游",
+        "战斗",
         "奇幻",
         "冒险",
-        "战斗"
+        "搞笑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Virtual World",
+        "Video Games",
+        "Male Protagonist",
+        "Swordplay",
+        "Shounen",
+        "Animals",
+        "E-Sports",
+        "Dungeon",
+        "Anthropomorphism"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "『シャングリラ・フロンティア』では、プレイ開始早々に、ユニークモンスター「七つの最強種」の一角、夜襲のリュカオーンと戦い「呪い」持ちとなってしまったサンラク。\nしかし、強力な魔法を操るNPC、エムルを相棒にし、その親姉弟たちとも協力関係を結び、持ち前のゲームスキルを武器に邁進。クソゲー仲間のアーサー・ペンシルゴンとオイカッツォと共闘して、リュカオーンと同じく「七つの最強種」の墓守のウェザエモンを撃破。\n今ではシャンフロをプレイするゲーマー、ゲームを作ったユートピア社の面々に知れ渡る存在に。\n仲間との出会い、宿敵との邂逅を経たサンラクは、シャンフロに少しの間“お休み”を告げ、魚臣慧（オイカッツォ）に誘われ助っ人参戦するゲームの祭典「グローバル・ゲーム・コンペティション』へ。\n同じく助っ人参戦の天音永遠（ペンシルゴン）らと共に、シャンフロエンジン採用の新作VR格闘ゲーム『ギャラクシア・ヒーローズ：カオス』で、全米最強のプロチーム「Star Rain」戦いを挑む！",
       "summary_source": "official",
       "summary_original": "",
@@ -6085,13 +9274,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "陽務楽郎",
+          "voice": "内田雄馬"
+        },
+        {
+          "character": "斎賀玲",
+          "voice": "和氣あず未"
+        },
+        {
+          "character": "天音永遠",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "魚臣慧",
+          "voice": "小市眞琴"
+        },
+        {
+          "character": "エムル",
+          "voice": "日高里菜"
+        },
+        {
+          "character": "ヴァイスアッシュ",
+          "voice": "大塚明夫"
+        },
+        {
+          "character": "斎賀百",
+          "voice": "花守ゆみり"
+        },
+        {
+          "character": "ビィラック",
+          "voice": "富田美憂"
+        },
+        {
+          "character": "秋津茜",
+          "voice": "寺崎裕香"
+        },
+        {
+          "character": "シークルゥ",
+          "voice": "花江夏樹"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "网游": 0.98,
+        "网游": 0.95,
+        "战斗": 0.9,
         "奇幻": 0.85,
         "冒险": 0.8,
-        "战斗": 0.75
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "网游": "AniList 标签 Video Games；简介「玩香开游戏的玩家」",
+        "战斗": "AniList 类型 Action；简介「击破…维扎艾蒙」",
+        "奇幻": "AniList 类型 Fantasy；简介「七大最强种」",
+        "冒险": "AniList 类型 Adventure；简介「勇往直前」",
+        "搞笑": "AniList 类型 Comedy"
       }
     },
     {
@@ -6141,12 +9379,42 @@
       ],
       "cover_url": "covers/197095.jpg",
       "genres": [
-        "异世界",
         "奇幻",
         "冒险",
-        "战斗"
+        "异世界",
+        "战斗",
+        "少女",
+        "剧情",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "anilist_tags": [
+        "Vampire",
+        "Female Protagonist",
+        "Dungeon",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "TV",
+        "轻小说改",
+        "奇幻",
+        "Teddy",
+        "冒险",
+        "吸血鬼",
+        "小说改",
+        "日本",
+        "轻改"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "現代日本の会社員から吸血鬼に転生した少女・メルセデス。彼女は目的もなく空っぽなまま人生を終えてしまった前世に対して、深い後悔を抱えていた。\r\n貧乏貴族の吸血鬼として二度目の生を受けたメルセデスは、今世こそ「悔いなく生き、そして笑って死にたい」と願う。\r\nそんな彼女は貧しい生活から脱却し、自らの力で道を切り開くため探索者（シーカー）としてダンジョンに挑むことを決意する。\r\nしかし修行を積み実力を伸ばした彼女の前に待っていたのはダンジョンの最奥に待ち構える魔物…そして大いなるダンジョンの謎だった…！\r\nもう欠けたままでは終われない— 月に誓った吸血鬼少女の攻略冒険ファンタジー、開幕！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6190,13 +9458,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "メルセデス・グリューネヴァルト",
+          "voice": "永瀬アンナ"
+        },
+        {
+          "character": "ベンケイ",
+          "voice": "三宅健太"
+        },
+        {
+          "character": "フロリアン",
+          "voice": "諏訪部順一"
+        },
+        {
+          "character": "リューディア",
+          "voice": "茅野愛衣"
+        },
+        {
+          "character": "クロ",
+          "voice": "綿貫竜之介"
+        },
+        {
+          "character": "マルギット",
+          "voice": "大森日雅"
+        },
+        {
+          "character": "モニカ",
+          "voice": "富田美憂"
+        },
+        {
+          "character": "ベルンハルト",
+          "voice": "速水奨"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
+        "奇幻": 0.95,
+        "冒险": 0.93,
         "异世界": 0.85,
-        "奇幻": 0.9,
-        "冒险": 0.85,
-        "战斗": 0.6
+        "战斗": 0.8,
+        "少女": 0.75,
+        "剧情": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "Bangumi 标签：奇幻；AniList：Fantasy",
+        "冒险": "Bangumi 标签：冒险；AniList：Adventure",
+        "异世界": "简介：转生为吸血鬼的少女",
+        "战斗": "AniList：Action；简介：挑战地下城",
+        "少女": "AniList：Female Protagonist；简介：吸血鬼少女梅赛德斯",
+        "剧情": "AniList：Drama；简介：无悔地活着"
       }
     },
     {
@@ -6231,10 +9542,36 @@
       "cover_url": "covers/198728.jpg",
       "genres": [
         "历史",
-        "剧情",
-        "群像"
+        "战斗",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Samurai",
+        "Historical",
+        "Primarily Male Cast",
+        "Amnesia",
+        "Flash"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "原创",
+        "Live2DCreativeStudio",
+        "TV",
+        "历史",
+        "2027",
+        "drive",
+        "日本",
+        "河村友宏",
+        "悠木碧",
+        "梶裕贵"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "文久3年6月。\r\n京都・壬生浪士組屯所に\r\n記憶を失ったひとりの隊士が運び込まれる。\r\nそんな彼に手を差し伸べたのは\r\n壬生浪士組助勤・沖田総司。\r\n「あなたの名前は立川迅助ですよ」\r\nそして始まる記憶喪失の迅助の、\r\n隊士としての日々。\r\n図らずも幕末の混迷のなか\r\n壬生浪士組――\r\n新選組はその存在感を増していき、迅助、\r\nそして新選組は激動の波に呑まれていく。\r\nそして迅助がすべての記憶を\r\n取り戻したとき\r\n世界は大きな変貌を遂げる。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6265,12 +9602,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "立川迅助",
+          "voice": "佐久間大介"
+        },
+        {
+          "character": "⼩⾦井兵庫",
+          "voice": "悠木碧"
+        },
+        {
+          "character": "沖田総司",
+          "voice": "梶裕貴"
+        },
+        {
+          "character": "土方歳三",
+          "voice": "内山昂輝"
+        },
+        {
+          "character": "近藤勇",
+          "voice": "中村悠一"
+        },
+        {
+          "character": "クロスケ",
+          "voice": "大森日雅"
+        },
+        {
+          "character": "永倉 新八",
+          "voice": "木村良平"
+        },
+        {
+          "character": "藤堂平助",
+          "voice": "村瀬歩"
+        },
+        {
+          "character": "原田左之助",
+          "voice": "土屋神葉"
+        },
+        {
+          "character": "山南敬助",
+          "voice": "大塚剛央"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "历史": 0.95,
-        "剧情": 0.8,
-        "群像": 0.65
+        "战斗": 0.7
+      },
+      "tag_evidence": {
+        "历史": "AniList 标签 Historical；简介「文久3年6月」「幕末的混乱」",
+        "战斗": "AniList 类型 Action；AniList 标签 Samurai"
       }
     },
     {
@@ -6315,10 +9696,33 @@
       "genres": [
         "异世界",
         "奇幻",
-        "网游",
-        "冒险"
+        "冒险",
+        "战斗",
+        "后宫",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "2027",
+        "轻小说改",
+        "后宫",
+        "奇幻",
+        "小说改",
+        "异世界",
+        "穿越",
+        "日本"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "转生到玩到极致的游戏世界，竟然超级幸福！！\r\n系列累计突破40万册的人气「游戏世界转生奇幻」动画化！\r\n拥有1021种职业、超过400种结局，越玩越能获得新力量与道具的传说级神作游戏〈地下城就职指南〉，简称〈地职〉。\r\n游玩〈地职〉超过8000小时、将游戏彻底玩透的玩家（PN：泽菲尔斯），转生之后竟然来到了〈地职〉的世界——！\r\n就职、招募伙伴、组成队伍和公会，挑战地下城。\r\n这是一名转生到游戏世界的玩家，尽情享受梦寐以求的真实〈地职〉的地下城攻略奇幻故事！",
       "summary_source": "bangumi",
       "summary_original": "超絶やりこんだゲームの世界に転生したら…、超絶ハッピーだった！！シリーズ累計40万部突破・人気”ゲーム世界転生ファンタジー”がアニメ化！\r\n異色のジョブ数1021職、驚異の400以上のエンディングを有する、やり込むほど新たな強さとアイテムを手にできる伝説の神ゲー〈ダンジョン就活のススメ〉。\r\n通称〈ダン活〉。\r\n〈ダン活〉を8000時間以上プレイし、極め尽くしたゲーマー（PN：ゼフィルス）が転生した先は…、まさかの〈ダン活〉の世界だった――！\r\nジョブに就いて仲間をスカウトして、パーティーやギルドを組んでダンジョンに挑む\r\nこれは、ゲーム世界へ転生したゲーマーが、夢にまで見たリアル〈ダン活〉を楽しみながらプレイしてゆく、ダンジョン攻略ファンタジー！",
@@ -6391,13 +9795,54 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ゼフィルス",
+          "voice": "上村祐翔"
+        },
+        {
+          "character": "ラナ",
+          "voice": "飯田ヒカル"
+        },
+        {
+          "character": "ハンナ",
+          "voice": "七瀬彩夏"
+        },
+        {
+          "character": "シエラ",
+          "voice": "和泉琴音"
+        },
+        {
+          "character": "エステル",
+          "voice": "浅倉千颯"
+        },
+        {
+          "character": "マリー",
+          "voice": "矢野妃菜喜"
+        },
+        {
+          "character": "学園長",
+          "voice": "大塚芳忠"
+        },
+        {
+          "character": "フィリス",
+          "voice": "寿美菜子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.95,
-        "奇幻": 0.85,
-        "网游": 0.8,
-        "冒险": 0.7
+        "奇幻": 0.9,
+        "冒险": 0.85,
+        "战斗": 0.7,
+        "后宫": 0.6
+      },
+      "tag_evidence": {
+        "异世界": "Bangumi 标签「异世界」；简介「转生之后竟然来到了〈地职〉的世界」",
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签「奇幻」",
+        "冒险": "AniList 标签 Adventure；简介「挑战地下城」",
+        "战斗": "AniList 标签 Action；简介「挑战地下城」",
+        "后宫": "Bangumi 标签「后宫」"
       }
     },
     {
@@ -6434,10 +9879,37 @@
         "偶像",
         "音乐",
         "校园",
-        "青春",
-        "少女"
+        "少女",
+        "群像",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Music",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Idol",
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Ensemble Cast",
+        "Yuri"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "2027",
+        "LoveLive!",
+        "原创",
+        "偶像",
+        "莲之空",
+        "音乐",
+        "Sublimation",
+        "游戏改",
+        "校园"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "原创",
       "summary": "私立蓮ノ空女学院。\r\n石川県金沢市にある、歴史と伝統がいまも息づく学校。\r\n\r\n皆を花咲かせようと、夢を叶えようと、\r\n懸命に走る少女たちが集うその場所に。\r\n\r\nかつて「笑顔の天使」と呼ばれたひとりの少女が、\r\n桜とともにやって来た。\r\n\r\n降り積もる別れと出会いの中で、\r\n封じた過去は動き出す時間へと変わり、\r\n彼女たちの歩みを、あざやかに彩りはじめる。\r\n\r\nこれは、自分を変えたいと夢見る少女たちの\r\n「みんなで叶える物語」――",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6505,14 +9977,54 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "徒町小鈴",
+          "voice": "葉山風花"
+        },
+        {
+          "character": "セラス 柳田 リリエンフェルト",
+          "voice": "三宅美羽"
+        },
+        {
+          "character": "安養寺姫芽",
+          "voice": "来栖りん"
+        },
+        {
+          "character": "百生吟子",
+          "voice": "櫻井陽菜"
+        },
+        {
+          "character": "桂城泉",
+          "voice": "進藤あまね"
+        },
+        {
+          "character": "錦上マイカ",
+          "voice": "星宮じゅりあ"
+        },
+        {
+          "character": "令沢葵",
+          "voice": "朝陽花菜"
+        },
+        {
+          "character": "紫輪みおん",
+          "voice": "湯浅かなえ"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "偶像": 0.98,
+        "偶像": 0.95,
         "音乐": 0.9,
-        "校园": 0.9,
-        "青春": 0.75,
-        "少女": 0.7
+        "校园": 0.85,
+        "少女": 0.8,
+        "群像": 0.7
+      },
+      "tag_evidence": {
+        "偶像": "Bangumi 标签：偶像；AniList 标签：Idol",
+        "音乐": "AniList 类型：Music；Bangumi 标签：音乐",
+        "校园": "Bangumi 标签：校园；简介：私立莲之空女学院",
+        "少女": "AniList 标签：Primarily Female Cast、Female Protagonist",
+        "群像": "AniList 标签：Ensemble Cast；简介：少女们聚集于此"
       }
     },
     {
@@ -6547,10 +10059,44 @@
       "cover_url": "covers/210199.jpg",
       "genres": [
         "战斗",
+        "搞笑",
+        "剧情",
         "悬疑",
-        "智斗"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "anilist_tags": [
+        "Seinen",
+        "Assassins",
+        "Yakuza",
+        "Urban",
+        "Crime",
+        "Primarily Adult Cast",
+        "Surreal Comedy",
+        "Guns"
+      ],
+      "bangumi_tags": [
+        "手塚PRODUCTION",
+        "TV",
+        "2027年1月",
+        "漫画改",
+        "搞笑",
+        "高桥良辅",
+        "战斗",
+        "青年向",
+        "2027",
+        "漫改",
+        "续作"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "怪人、現る──…。幼少期から殺し屋としての英才教育を受けどんな敵も6秒以内に鮮やかに葬り去る最強の天才殺し屋“ファブル”こと佐藤明──「1年間誰も殺してはならない」というボスの指令のもと数々のトラブルに見舞われながらも、平和な日常を取り戻した矢先……新たな魔の手が忍び寄る──陰謀と策略が蠢く新章──。明は「誰も殺さない」という最大のミッションを遂行することはできるのか──？命を懸けた「死のドラマ」が幕を開ける──。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6602,12 +10148,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ファブル",
+          "voice": "興津和幸"
+        },
+        {
+          "character": "佐藤洋子",
+          "voice": "沢城みゆき"
+        },
+        {
+          "character": "ユーカリ",
+          "voice": "吉野裕行"
+        },
+        {
+          "character": "浜田広志",
+          "voice": "石井康嗣"
+        },
+        {
+          "character": "海老原剛士",
+          "voice": "大塚明夫"
+        },
+        {
+          "character": "清水岬",
+          "voice": "花澤香菜"
+        },
+        {
+          "character": "ボス",
+          "voice": "小村哲生"
+        },
+        {
+          "character": "山岡",
+          "voice": "山寺宏一"
+        },
+        {
+          "character": "黒塩遼",
+          "voice": "岩崎諒太"
+        },
+        {
+          "character": "マツ",
+          "voice": "水内清光"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "战斗": 0.85,
-        "悬疑": 0.7,
-        "智斗": 0.6
+        "战斗": 0.9,
+        "搞笑": 0.85,
+        "剧情": 0.8,
+        "悬疑": 0.7
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "搞笑": "AniList 标签 Comedy；Bangumi 标签 搞笑",
+        "剧情": "AniList 标签 Drama；简介“阴谋与算计蠢蠢欲动”",
+        "悬疑": "AniList 标签 Thriller；简介“新的魔爪悄然逼近”"
       }
     },
     {
@@ -6653,11 +10247,42 @@
       ],
       "cover_url": "covers/211070.png",
       "genres": [
-        "悬疑",
         "恋爱",
-        "推理"
+        "搞笑",
+        "悬疑",
+        "推理",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Mystery",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Detective",
+        "Heterosexual",
+        "Drawing",
+        "Police",
+        "Seinen",
+        "Crime",
+        "Disability"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "漫画改",
+        "TV",
+        "恋爱",
+        "2027",
+        "EMT2",
+        "搞笑",
+        "推理",
+        "日本",
+        "漫改",
+        "石山贵明"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "真相は、スケッチブックに描かれる――。\r\n\r\n『ベルセルク』『3月のライオン』『あそびあそばせ』など数々の超人気作品を輩出してきた「ヤングアニマル」（白泉社）で好評連載中。\r\nコミックス累計40万部突破（既刊6巻（※2026年4月現在））の大人気作品『ペンと手錠と事実婚』（原作：椹木伸一、作画：ガス山タンク）がファン待望のアニメ化！　\r\n\r\n一言も言葉を発しない筆談女子高生ヒロイン・梔子鶫と、現場一筋のカタブツ中年刑事・切鮫鋭二。\r\n世代も立場も超えた名コンビが繰り広げる、新感覚ラブコメ×ミステリー、ここに開幕！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6730,12 +10355,40 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "切鮫鋭二",
+          "voice": "前野智昭"
+        },
+        {
+          "character": "梔子鶇",
+          "voice": "水瀬いのり"
+        },
+        {
+          "character": "晴山日撫",
+          "voice": "諸星すみれ"
+        },
+        {
+          "character": "石室明日香",
+          "voice": "雨宮天"
+        },
+        {
+          "character": "賢島渡",
+          "voice": "小林裕介"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
+        "恋爱": 0.9,
+        "搞笑": 0.85,
         "悬疑": 0.85,
-        "恋爱": 0.8,
-        "推理": 0.6
+        "推理": 0.7
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 类型 Romance；简介「新感觉恋爱喜剧」",
+        "搞笑": "Bangumi 标签 搞笑；简介「恋爱喜剧」",
+        "悬疑": "AniList 类型 Mystery；简介「悬疑」",
+        "推理": "Bangumi 标签 推理；AniList 标签 Detective"
       }
     },
     {
@@ -6769,10 +10422,36 @@
       ],
       "cover_url": "covers/214049.jpg",
       "genres": [
+        "搞笑",
         "恋爱",
-        "搞笑"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Yakuza",
+        "Heterosexual",
+        "Flash",
+        "Seinen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "J.C.STAFF",
+        "喜剧",
+        "恋爱",
+        "漫画改",
+        "2027",
+        "TV",
+        "日本",
+        "漫改",
+        "石田美由紀",
+        "搞笑"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "盘踞关东的黑道「鹫巢组」直属「黑鸟会」少主切谷，奉命照顾组长女儿理世。原本以为她只是个乖巧小鬼，没想到理世竟有看到强者变虚弱就会兴奋的特殊性癖——「恋弱癖」！向读者抛出「你的性癖是什么？」的灵魂提问，大小姐与少主的禁忌恋爱喜剧正式揭幕！",
       "summary_source": "bangumi",
       "summary_original": "関東一円を占めるヤクザ「鷲巣組」、その直系の「黒鳥会」若頭の切谷は組長の娘・理世の世話係を言い渡される。\r\n\r\n「大人しそうなガキだ。なんてことはねぇ」そう思っていた切谷。\r\nしかし、理世にはある特殊な性癖があって…\r\n\r\nそれは、「強い人が弱る姿に興奮する」という性癖「ヨワラー」（理世が命名）だった…！\r\n\r\n見る人全員の心へ己の“癖ヘキ”を問う、\r\nお嬢×若頭の禁断・特殊性癖ラブコメ開幕!!",
@@ -6846,11 +10525,44 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "切谷剛",
+          "voice": "小林親弘"
+        },
+        {
+          "character": "鷲巣理世",
+          "voice": "金元寿子"
+        },
+        {
+          "character": "瓦森正太",
+          "voice": "盆子原康"
+        },
+        {
+          "character": "藤吉田守",
+          "voice": "高梨謙吾"
+        },
+        {
+          "character": "鳩羽銀介",
+          "voice": "石毛翔弥"
+        },
+        {
+          "character": "マジカルぺんぺん草",
+          "voice": "井口裕香"
+        },
+        {
+          "character": "まつだえもん",
+          "voice": "日笠陽子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.85,
-        "搞笑": 0.8
+        "搞笑": 0.9,
+        "恋爱": 0.9
+      },
+      "tag_evidence": {
+        "搞笑": "Bangumi 标签：搞笑；AniList：Comedy",
+        "恋爱": "AniList：Romance；简介：禁忌恋爱喜剧"
       }
     },
     {
@@ -6892,9 +10604,32 @@
       ],
       "cover_url": "covers/214461.png",
       "genres": [
-        "奇幻"
+        "奇幻",
+        "冒险",
+        "恋爱",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "2027年1月",
+        "2027",
+        "小说改",
+        "TV",
+        "奇幻",
+        "轻小说改",
+        "TVA",
+        "八代拓",
+        "戸塚直樹",
+        "日本动画"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "「偽の聖女であるお前は、もう必要ない！」\r\n\r\n聖女エリアーヌは、婚約者である第一王子クロードから突然婚約破棄を言い渡され、\r\nまさかの国外追放に……。\r\nクロードのモラハラや浮気にうんざりしていたエリアーヌは、これを機に旅立つことを決意！\r\n\r\nそんな旅の途中で出会ったのは、隣国の王子・ナイジェル。\r\n窮地をすくったお礼に彼の城に住むことになったエリアーヌは、その真の力を隣国で発揮していき……\r\n\r\n追放された聖女の、幸せいっぱいリスタートファンタジー！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -6961,10 +10696,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "エリアーヌ",
+          "voice": "田澤茉純"
+        },
+        {
+          "character": "ナイジェル",
+          "voice": "八代拓"
+        },
+        {
+          "character": "レティシア",
+          "voice": "井澤詩織"
+        },
+        {
+          "character": "アビー",
+          "voice": "松井恵理子"
+        },
+        {
+          "character": "セシリー",
+          "voice": "小澤亜李"
+        },
+        {
+          "character": "ドグラス",
+          "voice": "小野大輔"
+        },
+        {
+          "character": "フィリップ",
+          "voice": "川井田夏海"
+        },
+        {
+          "character": "ロベール",
+          "voice": "岡本信彦"
+        },
+        {
+          "character": "ヴィンセント",
+          "voice": "森川智之"
+        },
+        {
+          "character": "クロード",
+          "voice": "大地葉"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.92
+        "奇幻": 0.95,
+        "冒险": 0.85,
+        "恋爱": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 标签 Fantasy；Bangumi 标签 奇幻",
+        "冒险": "AniList 标签 Adventure；简介「决定踏上旅途」",
+        "恋爱": "AniList 标签 Romance；简介「未婚夫第一王子」"
       }
     },
     {
@@ -6998,11 +10781,21 @@
       ],
       "cover_url": "covers/214973.png",
       "genres": [
-        "萌系",
         "搞笑",
-        "日常"
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Animals",
+        "Stop Motion",
+        "Cars"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "お洒落が好きなモルカー「チョコ」の誕生日。\nその特別な日は、思いもよらないハプニングから始まった——。\nニンジンをくわえたウサギを追いかけていたポテトは、工事現場の暗い穴の中へと真っ逆さま！\n豪華なケーキの陰から覗き込むポテト、そして印象的に舞うチョコの水色の花飾りが意味するものとは……？\nチョコを中心に繰り広げられる、予測不能な新たな大騒動が幕を開ける！",
       "summary_source": "official",
       "summary_original": "",
@@ -7021,12 +10814,13 @@
           ]
         }
       ],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "萌系": 0.85,
-        "搞笑": 0.8,
-        "日常": 0.65
+        "搞笑": 0.85
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 类型 Comedy；简介「全新大骚动」"
       }
     },
     {
@@ -7060,10 +10854,25 @@
       ],
       "cover_url": "covers/215695.png",
       "genres": [
-        "奇幻",
-        "萌系"
+        "搞笑",
+        "科幻",
+        "游戏改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Stop Motion",
+        "Aliens",
+        "Chibi"
+      ],
+      "bangumi_tags": [
+        "日本",
+        "游戏改"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "游戏改",
       "summary": "モフモフ、ただいま地球侵入中！\r\n宇宙のどこかにある不思議な惑星にすむ、\r\n個性的で好奇心旺盛なモフモフした存在、「モフモフ」。\r\n地球への侵入作戦を開始したモフモフたちがたどり着いたのは、\r\nヒトが暮らす大きなすみか。\r\nすべてのモノにワクワクでドキドキなモフモフたちによる、\r\n楽しくて、真剣で、小さな大冒険がはじまる。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7088,11 +10897,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "七瀬陸",
+          "voice": "小野賢章"
+        },
+        {
+          "character": "和泉一織",
+          "voice": "増田俊樹"
+        },
+        {
+          "character": "二階堂大和",
+          "voice": "白井悠介"
+        },
+        {
+          "character": "和泉三月",
+          "voice": "代永翼"
+        },
+        {
+          "character": "四葉環",
+          "voice": "KENN"
+        },
+        {
+          "character": "逢坂壮五",
+          "voice": "阿部敦"
+        },
+        {
+          "character": "六弥ナギ",
+          "voice": "江口拓也"
+        },
+        {
+          "character": "八乙女楽",
+          "voice": "羽多野渉"
+        },
+        {
+          "character": "九条天",
+          "voice": "斉藤壮馬"
+        },
+        {
+          "character": "十龍之介",
+          "voice": "佐藤拓也"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "萌系": 0.7
+        "搞笑": 0.85,
+        "科幻": 0.6
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 类型 Comedy",
+        "科幻": "简介：宇宙某处不可思议星球、入侵地球"
       }
     },
     {
@@ -7126,10 +10980,29 @@
       ],
       "cover_url": "covers/217070.jpg",
       "genres": [
+        "剧情",
         "奇幻",
-        "剧情"
+        "少女",
+        "历史",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Royal Affairs",
+        "Female Protagonist",
+        "Villainess",
+        "Ojou-sama",
+        "Ancient China",
+        "Historical"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "玲琳と慧月の活躍により、後宮での呪いの騒動は収束。\n入れ替わりを通じて、玲琳と慧月は互いの人柄を知り、二人の間には友情が芽生え始めていた。\n季節は移り変わり、初秋。\n皇太子と雛女が豊作を願う儀式〈豊穣祭〉の開催地が、朱家の治める南領に決まった。後見の妃が不在の中、慧月は豊穣祭の主催として重圧を感じながらも懸命に準備を進めていく。一方、玲琳はそんな慧月を全力で支えながら、はじめての外遊に心を躍らせていた。\nしかし到着して早々に、予期せぬ事件が発生し儀式は中断。取り乱した慧月の術が暴走し、玲琳と慧月は再び入れ替わってしまう。さらに、混乱のさなか、入れ替わり後の玲琳が謎の人物に攫われてしまい――⁉\n過保護な玲琳の二人の兄・黄 景行と黄 景彰も巻き込んで、事態は思わぬ方向へと進んでいく。\n慧月を陥れようと忍び寄る、新たな黒幕の正体とは……。\n正反対の少女が繰り広げる痛快“入れ替わり”逆転劇、第二幕「はじめての外遊」編、開幕！",
       "summary_source": "official",
       "summary_original": "",
@@ -7197,11 +11070,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "黄玲琳",
+          "voice": "石見舞菜香"
+        },
+        {
+          "character": "朱慧月",
+          "voice": "川井田夏海"
+        },
+        {
+          "character": "詠尭明",
+          "voice": "古川慎"
+        },
+        {
+          "character": "黄絹秀",
+          "voice": "五十嵐麗"
+        },
+        {
+          "character": "辰宇",
+          "voice": "梅原裕一郎"
+        },
+        {
+          "character": "莉莉",
+          "voice": "菱川花菜"
+        },
+        {
+          "character": "金清佳",
+          "voice": "中原麻衣"
+        },
+        {
+          "character": "黄冬雪",
+          "voice": "ニケライ ファラナーゼ"
+        },
+        {
+          "character": "玄歌吹",
+          "voice": "石川由依"
+        },
+        {
+          "character": "藍芳春",
+          "voice": "水瀬いのり"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
+        "剧情": 0.9,
         "奇幻": 0.85,
-        "剧情": 0.7
+        "少女": 0.8,
+        "历史": 0.7
+      },
+      "tag_evidence": {
+        "剧情": "AniList 类型 Drama；简介：诅咒骚动、身份互换、被掳走",
+        "奇幻": "AniList 类型 Fantasy；简介：术法失控",
+        "少女": "AniList 标签 Female Protagonist；简介：性格截然相反的少女们",
+        "历史": "AniList 标签 Ancient China, Historical"
       }
     },
     {
@@ -7230,11 +11152,25 @@
       "pv_bilibili_cn": [],
       "cover_url": "covers/219505.jpg",
       "genres": [
-        "日常",
         "搞笑",
-        "奇幻"
+        "科幻",
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Animals",
+        "Chibi"
+      ],
+      "bangumi_tags": [
+        "TV",
+        "日本"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "銀河の彼方に輝く星\r\n「ペロペロ★スパ～クル星」から\r\nめろ、きゅん、るぅのやんちゃな3人組が地球へ（追い出さ…）\r\n文化の調査にやってきた！\r\n\r\n未知の地球カルチャーに大興奮！\r\n魔法乱発でハチャメチャな3人組の、いつも前向きで元気いっぱいな非日常の日常を描いたドタバタ地球調査ライフ！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7283,12 +11219,28 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "めろ",
+          "voice": "榊原優希"
+        },
+        {
+          "character": "るぅ",
+          "voice": "ファイルーズあい"
+        },
+        {
+          "character": "きゅん",
+          "voice": "菅野真衣"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "日常": 0.85,
-        "搞笑": 0.8,
-        "奇幻": 0.6
+        "搞笑": 0.9,
+        "科幻": 0.75
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 标签 Comedy；简介「胡闹不断」",
+        "科幻": "AniList 标签 Sci-Fi；简介「银河彼方」"
       }
     },
     {
@@ -7318,10 +11270,23 @@
       "cover_url": "covers/220004.jpg",
       "genres": [
         "日常",
-        "治愈",
-        "萌系"
+        "搞笑",
+        "奇幻",
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Fantasy",
+        "Slice of Life"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "TV",
+        "日本"
+      ],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "――しろくてふわふわのちいさなぉいぬ「じょせまる」はおしごとして\r\nしっぱいして にどねして ドーナツたべて せいいっぱい⽣きています\r\nじょせまると ちいさな いのち たちが送る ちょっぴりリアルな じんせ のまいにち――",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7352,12 +11317,34 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "じょせまる",
+          "voice": "津田里穂"
+        },
+        {
+          "character": "いちごみるく",
+          "voice": "遠野ひかる"
+        },
+        {
+          "character": "ごまみるく",
+          "voice": "榎本奈々"
+        },
+        {
+          "character": "らて",
+          "voice": "伊瀬茉莉也"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "日常": 0.9,
-        "治愈": 0.75,
-        "萌系": 0.7
+        "搞笑": 0.85,
+        "奇幻": 0.6
+      },
+      "tag_evidence": {
+        "日常": "AniList 标签 Slice of Life；简介「略显真实的日常生活」",
+        "搞笑": "AniList 标签 Comedy；简介「工作失败后睡回笼觉」",
+        "奇幻": "AniList 标签 Fantasy；简介「小生命们」"
       }
     },
     {
@@ -7388,20 +11375,33 @@
       "genres": [
         "恐怖",
         "灵异",
-        "悬疑"
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "2027",
+        "TV",
+        "原创",
+        "日本"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "本系列是以纸芝居为形式的恐怖短篇动画。第一季于2013年7月播出后，取得了巨大反响，在后续又推出了许多新作和衍生作品。第十八季将于2027年1月10日放送，会讲述与“学”相关的都市传说。",
       "summary_source": "official",
       "summary_original": "",
       "summary_translated": "",
       "staff": [],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恐怖": 0.98,
-        "灵异": 0.85,
-        "悬疑": 0.6
+        "恐怖": 0.95,
+        "灵异": 0.85
+      },
+      "tag_evidence": {
+        "恐怖": "简介：以纸芝居为形式的恐怖短篇动画",
+        "灵异": "简介：讲述与“学”相关的都市传说"
       }
     },
     {
@@ -7435,11 +11435,48 @@
       ],
       "cover_url": "covers/187303.jpg",
       "genres": [
-        "奇幻",
         "搞笑",
-        "战斗"
+        "科幻",
+        "战斗",
+        "特摄",
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Ojou-sama",
+        "Female Protagonist",
+        "Tokusatsu",
+        "Kaiju",
+        "Aliens",
+        "Robots",
+        "Episodic",
+        "Surreal Comedy",
+        "Parody",
+        "Shounen"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "漫画改",
+        "2027",
+        "龙之子Production",
+        "博史池畠",
+        "搞笑",
+        "日本",
+        "日常",
+        "漫改",
+        "巨大娘"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "世界中の自動販売機とドリンクたち、その全てを支配する富士動財閥のご令嬢・富士動機子（ふじどうおりこ）はこう言った。「あの街がほしいでしゅわ‼」――と。\r\n４歳の誕生日プレゼントにもらった自分の街と住民を心から愛する機子は、執事兼研究者のDr.セバスチャンとともに街の成長に励んでいた。そして１０年と少しの時が経ち、大きくなった機子と街……に巨大な侵略者がやってきた⁉\r\nセバスに渡されたドリンクを口にする機子。しかしそれは、新開発の巨大化ドリンクだった！「おーっほっほっほ‼この機子みずから侵略者に手を下し、街を守って差し上げますわ‼」お得意の調子こきで、街ごと巻き込んだ巨大化バトルが始まる！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7521,12 +11558,50 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "富士動機子",
+          "voice": "芹澤優"
+        },
+        {
+          "character": "セバスチャン",
+          "voice": "榎木淳弥"
+        },
+        {
+          "character": "伊東マドカ",
+          "voice": "今柳りさ"
+        },
+        {
+          "character": "ステラ",
+          "voice": "川口莉奈"
+        },
+        {
+          "character": "ギムレット",
+          "voice": "置鮎龍太郎"
+        },
+        {
+          "character": "壽翠",
+          "voice": "島袋美由利"
+        },
+        {
+          "character": "富士動機人",
+          "voice": "東地宏樹"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "搞笑": 0.7,
-        "战斗": 0.62
+        "搞笑": 0.95,
+        "科幻": 0.85,
+        "战斗": 0.8,
+        "特摄": 0.7,
+        "少女": 0.65
+      },
+      "tag_evidence": {
+        "搞笑": "Bangumi 标签「搞笑」；AniList 标签 Surreal Comedy",
+        "科幻": "AniList 类型 Sci-Fi；简介「巨大化饮料」",
+        "战斗": "AniList 类型 Action；简介「巨大化战斗」",
+        "特摄": "AniList 标签 Tokusatsu；简介「侵略者」",
+        "少女": "AniList 标签 Female Protagonist；主角为大小姐"
       }
     },
     {
@@ -7561,12 +11636,30 @@
       "cover_url": "covers/169579.png",
       "genres": [
         "异世界",
-        "奇幻",
         "战斗",
-        "龙傲天",
-        "后宫"
+        "奇幻",
+        "后宫",
+        "剧情",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Assassins",
+        "Isekai",
+        "Male Protagonist",
+        "Female Harem"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "世界一の暗殺者が、暗殺貴族の長男に転生した。\n異世界で生まれ変わる条件として、\n彼が女神から請け負ったミッションは只一つ。\n【人類に厄災をもたらすと予言された《勇者》を殺すこと】\nそれこそが世界最高の暗殺者が、\n新たな人生で果たすべき使命であった。\n現代であらゆる暗殺を可能にした幅広い知識と経験、\nそして異世界最強と謳われた暗殺者一族の秘術と魔法。\nそのすべてが相乗効果をうみ、\n彼は史上並び立つものがいない暗殺者へと成長していく――。\n「面白い、まさか生まれ変わってもまた暗殺することになるとはね」\n転生した\"伝説の暗殺者\"が更なる高みへと駆け上がる!\n限界突破のアサシンズ・ファンタジー!!\n予言によると、勇者は魔王を倒した後に暴走して\n世界を滅ぼすと言う。\n無敵の勇者と戦って敵う戦士はいない。\n勇者を倒せるのは、戦わずに殺すプロフェッショナル――\n暗殺者だけだ。\n暗殺貴族ルーグ・トウアハーデとして転生した暗殺者は、\n５つのスキルと４つの魔法属性を手に入れると、\nそれに自らの暗殺技術と、\n生前の知識を加える事で、史上最高の暗殺者に成長していく。\n伯爵令嬢のディア。専属使用人のタルト。情報活動のマーハ。\n３人の美少女を従えて、勇者暗殺のミッションに挑む！",
       "summary_source": "official",
       "summary_original": "",
@@ -7646,14 +11739,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ルーグ・トウアハーデ",
+          "voice": "赤羽根健治"
+        },
+        {
+          "character": "タルト",
+          "voice": "高田憂希"
+        },
+        {
+          "character": "ディア",
+          "voice": "上田麗奈"
+        },
+        {
+          "character": "マーハ",
+          "voice": "下地紫野"
+        },
+        {
+          "character": "エスリ・トウアハーデ",
+          "voice": "たかはし智秋"
+        },
+        {
+          "character": "キアン・トウアハーデ",
+          "voice": "森川智之"
+        },
+        {
+          "character": "女神",
+          "voice": "田村ゆかり"
+        },
+        {
+          "character": "エポナ・リアンノン",
+          "voice": "上坂すみれ"
+        },
+        {
+          "character": "ノイシュ・ゲフィス",
+          "voice": "外崎友亮"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "异世界": 0.97,
-        "奇幻": 0.93,
-        "战斗": 0.88,
-        "龙傲天": 0.82,
-        "后宫": 0.72
+        "异世界": 0.95,
+        "战斗": 0.85,
+        "奇幻": 0.85,
+        "后宫": 0.8,
+        "剧情": 0.6
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；简介「转生异世界」",
+        "战斗": "简介「暗杀者」「暗杀勇者」",
+        "奇幻": "AniList 类型 Fantasy；简介「魔法」",
+        "后宫": "AniList 标签 Female Harem；简介「率领3名美少女」",
+        "剧情": "AniList 类型 Drama"
       }
     },
     {
@@ -7691,9 +11828,36 @@
         "奇幻",
         "龙傲天",
         "战斗",
-        "冒险"
+        "后宫",
+        "超能力",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Isekai",
+        "Male Protagonist",
+        "Super Power"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "轻小说改",
+        "奇幻",
+        "后宫",
+        "异世界",
+        "2027",
+        "穿越",
+        "小说改",
+        "龙傲天"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "伝説の創世竜・オーマや、ユティの中に潜む『邪』の化身・クロを仲間に迎え入れ『拳聖』を打ち破った優夜。\r\n新たに手に入れた『邪』の力を自分のものにするべく修行に明け暮れるその裏で、刻々と勢いを増す『邪』の勢力。\r\n一方、異世界のレガル国では、最強の聖『剣聖』と優夜の御前試合が執り行われることになっており……!?\r\n人生逆転ファンタジー第2章、堂々開演！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7765,14 +11929,64 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "天上優夜",
+          "voice": "松岡禎丞"
+        },
+        {
+          "character": "レクシア・フォン・アルセリア",
+          "voice": "前田佳織里"
+        },
+        {
+          "character": "風間楓",
+          "voice": "竹達彩奈"
+        },
+        {
+          "character": "ルナ",
+          "voice": "加隈亜衣"
+        },
+        {
+          "character": "美羽",
+          "voice": "千本木彩花"
+        },
+        {
+          "character": "宝城佳織",
+          "voice": "鬼頭明里"
+        },
+        {
+          "character": "ユティ",
+          "voice": "日高里菜"
+        },
+        {
+          "character": "神崎凛",
+          "voice": "中原麻衣"
+        },
+        {
+          "character": "氷堂雪音",
+          "voice": "石上静香"
+        },
+        {
+          "character": "五十嵐亮",
+          "voice": "岡本信彦"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "异世界": 0.95,
         "奇幻": 0.9,
         "龙傲天": 0.85,
-        "战斗": 0.75,
-        "冒险": 0.6
+        "战斗": 0.8,
+        "后宫": 0.7,
+        "超能力": 0.65
+      },
+      "tag_evidence": {
+        "异世界": "AniList 标签 Isekai；Bangumi 标签 异世界",
+        "奇幻": "AniList 类型 Fantasy；Bangumi 标签 奇幻",
+        "龙傲天": "Bangumi 标签 龙傲天；简介“人生逆转奇幻”",
+        "战斗": "简介“击败了‘拳圣’”“御前比试”",
+        "后宫": "Bangumi 标签 后宫",
+        "超能力": "AniList 标签 Super Power；简介“邪之力”"
       }
     },
     {
@@ -7807,11 +12021,32 @@
       "cover_url": "covers/181951.jpg",
       "genres": [
         "奇幻",
-        "恋爱",
         "冒险",
-        "剧情"
+        "恋爱",
+        "历史",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure",
+        "Fantasy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Economics",
+        "Medieval",
+        "Heterosexual",
+        "Interspecies",
+        "Male Protagonist",
+        "Politics",
+        "Historical",
+        "Work",
+        "Kemonomimi",
+        "Travel"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "北を目指す旅の途中、行商人クラフト・ロレンスと賢狼ホロは、商いの新たな機会を求めて港町へとたどり着く。\n荷馬車を降り、今度は船に乗り込む二人。\n未知の交易都市と、新たな人々との出会いが待っていた。\n時に駆け引きを交わし、時に信頼を試されながら、ロレンスは商人として、そしてホロとの絆を深める旅人として、\n次の一歩を踏み出していく。\n波間に揺れる商いと、心を揺らす想い。\n新しい街、新しい出会い、そして二人の新たな旅が始まる。",
       "summary_source": "official",
       "summary_original": "",
@@ -7887,13 +12122,32 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ホロ",
+          "voice": "小清水亜美"
+        },
+        {
+          "character": "クラフト・ロレンス",
+          "voice": "福山潤"
+        },
+        {
+          "character": "フルール・ボラン",
+          "voice": "朴璐美"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "奇幻": 0.95,
-        "恋爱": 0.75,
-        "冒险": 0.7,
-        "剧情": 0.65
+        "冒险": 0.9,
+        "恋爱": 0.85,
+        "历史": 0.7
+      },
+      "tag_evidence": {
+        "奇幻": "AniList 类型 Fantasy；贤狼赫萝",
+        "冒险": "AniList 类型 Adventure；前往北方的旅途",
+        "恋爱": "AniList 类型 Romance；加深羁绊",
+        "历史": "AniList 标签 Historical, Medieval"
       }
     },
     {
@@ -7930,9 +12184,33 @@
         "搞笑",
         "日常",
         "职场",
-        "群像"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Male Protagonist",
+        "Primarily Male Cast",
+        "Primarily Adult Cast",
+        "Work"
+      ],
+      "bangumi_tags": [
+        "泡面番",
+        "2027",
+        "2027年1月",
+        "漫画改",
+        "搞笑",
+        "日常",
+        "TV",
+        "ファンワークス",
+        "职场",
+        "日本",
+        "畠中祐"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "ようこそ、クラブ・ワンへ！\r\nここはアットホームなホストクラブ(^o^)\r\n弟系、色恋系、オラオラ系、いろんなホストが在籍中！\r\n自然体の接客で、アットホームなひと時をお約束します…★\r\n\r\n日常は一旦忘れて、クラブ・ワンに集合！\r\nあなたのご来店をお待ちしております♪\r\n\r\nこの看板が目印です★",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -7957,13 +12235,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "コーイチ",
+          "voice": "下野紘"
+        },
+        {
+          "character": "ハジメ",
+          "voice": "八代拓"
+        },
+        {
+          "character": "リョーイチ",
+          "voice": "畠中祐"
+        },
+        {
+          "character": "センイチ",
+          "voice": "岡本信彦"
+        },
+        {
+          "character": "シン",
+          "voice": "西山宏太朗"
+        },
+        {
+          "character": "ルイ",
+          "voice": "梅原裕一郎"
+        },
+        {
+          "character": "ミオ",
+          "voice": "天崎滉平"
+        },
+        {
+          "character": "おこのみ太郎",
+          "voice": "木内秀信"
+        },
+        {
+          "character": "紅ショウガ仁",
+          "voice": "堀江瞬"
+        },
+        {
+          "character": "ソース西岡",
+          "voice": "ソンド"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "搞笑": 0.85,
+        "搞笑": 0.9,
         "日常": 0.8,
-        "职场": 0.7,
-        "群像": 0.6
+        "职场": 0.75
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 类型 Comedy；Bangumi 标签 搞笑",
+        "日常": "Bangumi 标签 日常；简介 温馨的时光",
+        "职场": "AniList 标签 Work；Bangumi 标签 职场"
       }
     },
     {
@@ -7997,11 +12320,27 @@
       ],
       "cover_url": "covers/214872.jpg",
       "genres": [
-        "奇幻",
-        "冒险",
-        "悬疑"
+        "战斗",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "战斗",
+        "中国",
+        "原创",
+        "国产",
+        "TV",
+        "WEB",
+        "五行",
+        "动画",
+        "异能"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "《良药》讲述在百药皆禁的架空世界中，落城游侠-少侠、失忆药师-无名、热血捕卫-苏苏与御药师-徐长卿因追寻神秘怪物而结盟。他们逐渐揭开城市背后的黑暗真相。众人必须在信任与背叛、力量与代价之间抉择，试图在失衡的世界中拯救自己和他人。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8014,12 +12353,13 @@
           ]
         }
       ],
+      "cast": [],
       "country": "CN",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "冒险": 0.68,
-        "悬疑": 0.6
+        "战斗": 0.9
+      },
+      "tag_evidence": {
+        "战斗": "Bangumi 标签：战斗"
       }
     },
     {
@@ -8056,10 +12396,33 @@
         "机战",
         "科幻",
         "战斗",
-        "军事",
-        "剧情"
+        "剧情",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Drama",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "剧场版",
+        "高达",
+        "原创",
+        "机战",
+        "SUNRISE",
+        "科幻",
+        "2027",
+        "萝卜",
+        "日本",
+        "2027年1月",
+        "未定档"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "デュランダルが提唱した、遺伝子によって人の運命を定める「デスティニープラン」の崩壊後\r\n新たな平和秩序の実現に向けて、オーブ連合首長国代表・カガリを中心に、\r\n世界平和監視機構「コンパス」の創設が進められていた。\r\n\r\nC.E.74。大きな戦いを終えた世界で、シンは自らが進むべき道を見出せずにいた。\r\nそんな折、ザフトからオノゴロ島のコンパス暫定基地へ、かつての戦場を戦い抜いたモビルスーツが移送される。\r\nしかしその夜、「ストライクフリーダムガンダム」が何者かによって強奪されてしまう。\r\n\r\n事件の拡大を阻止し、奪われた機体を取り戻すため、そして守るべきもののため\r\nシンたちは再び戦いへと身を投じていく――。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8138,14 +12501,60 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "シン・アスカ",
+          "voice": "鈴村健一"
+        },
+        {
+          "character": "ルナマリア・ホーク",
+          "voice": "坂本真綾"
+        },
+        {
+          "character": "キラ・ヤマト",
+          "voice": "保志総一朗"
+        },
+        {
+          "character": "アスラン・ザラ",
+          "voice": "石田彰"
+        },
+        {
+          "character": "カガリ・ユラ・アスハ",
+          "voice": "森なな子"
+        },
+        {
+          "character": "ラクス・クライン",
+          "voice": "田中理恵"
+        },
+        {
+          "character": "ディアッカ・エルスマン",
+          "voice": "笹沼晃"
+        },
+        {
+          "character": "マリュー・ラミアス",
+          "voice": "三石琴乃"
+        },
+        {
+          "character": "イザーク・ジュール",
+          "voice": "関智一"
+        },
+        {
+          "character": "ムウ・ラ・フラガ",
+          "voice": "子安武人"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "机战": 0.98,
         "科幻": 0.95,
         "战斗": 0.9,
-        "军事": 0.75,
-        "剧情": 0.6
+        "剧情": 0.85
+      },
+      "tag_evidence": {
+        "机战": "Bangumi 标签「机战」；简介「机动战士」「强袭自由高达」",
+        "科幻": "AniList 标签 Sci-Fi；Bangumi 标签「科幻」",
+        "战斗": "AniList 标签 Action；简介「再次投身战斗」",
+        "剧情": "AniList 标签 Drama；简介「命运计划崩溃后」"
       }
     },
     {
@@ -8179,12 +12588,31 @@
       ],
       "cover_url": "covers/206874.png",
       "genres": [
-        "奇幻",
         "悬疑",
-        "暗黑",
-        "神魔"
+        "剧情",
+        "奇幻",
+        "异世界",
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Supernatural",
+        "Thriller"
+      ],
+      "anilist_tags": [
+        "Primarily Adult Cast",
+        "Male Protagonist",
+        "Amnesia",
+        "Foreign",
+        "Isekai"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "这里是万都之都、希望之地贝克兰德，也是猎人与猎物互相博弈的黑暗森林。\n罪恶和欲望隐匿在浓雾里伺机而动，不可直视的危机即将爆发。",
       "summary_source": "official",
       "summary_original": "",
@@ -8197,13 +12625,19 @@
           ]
         }
       ],
+      "cast": [],
       "country": "CN",
-      "source_type": "",
       "tag_confidence": {
+        "悬疑": 0.9,
+        "剧情": 0.85,
         "奇幻": 0.85,
-        "悬疑": 0.8,
-        "暗黑": 0.75,
-        "神魔": 0.6
+        "异世界": 0.6
+      },
+      "tag_evidence": {
+        "悬疑": "AniList 类型 Mystery；简介「猎人与猎物互相博弈」",
+        "剧情": "AniList 类型 Drama",
+        "奇幻": "AniList 类型 Fantasy",
+        "异世界": "AniList 标签 Isekai"
       }
     },
     {
@@ -8266,11 +12700,39 @@
       "cover_url": "covers/204363.jpg",
       "genres": [
         "战斗",
-        "热血",
         "搞笑",
-        "群像"
+        "日常",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Assassins",
+        "Primarily Male Cast",
+        "Male Protagonist",
+        "Shounen",
+        "Found Family",
+        "Guns",
+        "Gore"
+      ],
+      "bangumi_tags": [
+        "2027年1月",
+        "TV",
+        "战斗",
+        "TMS",
+        "日常",
+        "漫画改",
+        "2027",
+        "搞笑",
+        "日本",
+        "漫改",
+        "续作"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "彼は愛する家族との平和な日常を守る為、\r\n再び戦場へと足を踏み入れる！\r\n\r\n暗躍するＸ（スラー）の情報をゲットすべく、\r\n坂本は、シンと共にJCCへの潜入捜査をスタート。\r\n\r\n一方、京都任務に向かうORDERの南雲、神々廻、大佛は、\r\nそこで想定外の刺客に襲撃される……！\r\n\r\n様々な謀略が渦巻く中、\r\n若き日の坂本、南雲、リオン、そしてＸ（スラー）の因縁が今、明かされる――。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8343,13 +12805,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "坂本太郎",
+          "voice": "杉田智和"
+        },
+        {
+          "character": "朝倉シン",
+          "voice": "島﨑信長"
+        },
+        {
+          "character": "赤尾晶",
+          "voice": "市道真央"
+        },
+        {
+          "character": "南雲",
+          "voice": "花江夏樹"
+        },
+        {
+          "character": "神々廻",
+          "voice": "八代拓"
+        },
+        {
+          "character": "勢羽夏生",
+          "voice": "岡本信彦"
+        },
+        {
+          "character": "ルー・シャオタン",
+          "voice": "佐倉綾音"
+        },
+        {
+          "character": "坂本葵",
+          "voice": "東山奈央"
+        },
+        {
+          "character": "眞霜平助",
+          "voice": "鈴木崚汰"
+        },
+        {
+          "character": "大佛",
+          "voice": "早見沙織"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "战斗": 0.95,
-        "热血": 0.8,
-        "搞笑": 0.7,
-        "群像": 0.6
+        "搞笑": 0.85,
+        "日常": 0.6
+      },
+      "tag_evidence": {
+        "战斗": "AniList 标签 Action；Bangumi 标签 战斗",
+        "搞笑": "AniList 标签 Comedy；Bangumi 标签 搞笑",
+        "日常": "Bangumi 标签 日常；简介“守护与心爱家人的平静日常”"
       }
     },
     {
@@ -8394,9 +12901,29 @@
         "偶像",
         "音乐",
         "少女",
-        "青春"
+        "游戏改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Music"
+      ],
+      "anilist_tags": [
+        "Idol",
+        "Female Protagonist",
+        "Primarily Female Cast"
+      ],
+      "bangumi_tags": [
+        "2027",
+        "剧场版",
+        "佐藤照雄",
+        "原创",
+        "SUNRISE",
+        "偶像活动",
+        "日本",
+        "2027年剧场版"
+      ],
+      "anilist_source": "VIDEO_GAME",
+      "source_type": "游戏改",
       "summary": "卒業まであとわずか。\r\nゆめたちのもとに、ネオヴィーナスアークのエルザからの出演依頼が届く。\r\n舞台は、世界中のトップアイドルが集うライブイベント「Venus Jamboree」！\r\nそして、ゆめたちの前に現れたのは、謎の客船「プチヴィーナスアーク」！？\r\n忙しい日々を駆け抜けながら、それぞれが夢や進路に向き合い、仲間とともにアイカツ！を続けていく。\r\n最高のステージの先で、ゆめたちが見つける新たな輝きとは――。\r\n虹色の夢は、まだまだ終わらない！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8421,13 +12948,58 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "虹野ゆめ",
+          "voice": "富田美憂"
+        },
+        {
+          "character": "桜庭ローラ",
+          "voice": "朝井彩加"
+        },
+        {
+          "character": "香澄真昼",
+          "voice": "宮本侑芽"
+        },
+        {
+          "character": "白鳥ひめ",
+          "voice": "津田美波"
+        },
+        {
+          "character": "七倉小春",
+          "voice": "山口愛"
+        },
+        {
+          "character": "早乙女あこ",
+          "voice": "村上奈津実"
+        },
+        {
+          "character": "白銀リリィ",
+          "voice": "上田麗奈"
+        },
+        {
+          "character": "二階堂ゆず",
+          "voice": "田所あずさ"
+        },
+        {
+          "character": "エルザフォルテ",
+          "voice": "日笠陽子"
+        },
+        {
+          "character": "花園きらら",
+          "voice": "江口菜子"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "偶像": 0.98,
+        "偶像": 0.95,
         "音乐": 0.85,
-        "少女": 0.8,
-        "青春": 0.7
+        "少女": 0.8
+      },
+      "tag_evidence": {
+        "偶像": "AniList 标签 Idol；简介「继续着偶像活动」",
+        "音乐": "AniList 类型 Music",
+        "少女": "AniList 标签 Female Protagonist、Primarily Female Cast"
       }
     },
     {
@@ -8451,11 +13023,17 @@
       "pv_bilibili_cn": [],
       "cover_url": "covers/219063.png",
       "genres": [
-        "日常",
         "搞笑",
-        "萌系"
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "Mini episodes for the Girls und Panzer: Motto Love Love Sakusen desu! series bundled with the Blu-ray release. \n\nNote: The first two episodes were initially shown alongside the theatrical pre-screening of Girls und Panzer: Motto Love Love Sakusen desu! movies 1 and 3.",
       "summary_source": "anilist",
       "summary_original": "",
@@ -8468,12 +13046,13 @@
           ]
         }
       ],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "日常": 0.72,
-        "搞笑": 0.68,
-        "萌系": 0.62
+        "搞笑": 0.85
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 英文类型 Comedy"
       }
     },
     {
@@ -8508,9 +13087,28 @@
       "cover_url": "covers/219237.png",
       "genres": [
         "运动",
-        "青春"
+        "少女",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Sports"
+      ],
+      "anilist_tags": [
+        "Primarily Female Cast",
+        "Dancing"
+      ],
+      "bangumi_tags": [
+        "2027",
+        "剧场版",
+        "2027年1月",
+        "原创",
+        "TV",
+        "日本",
+        "江副仁美"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "ポールダンスジャパンカップでの熱戦を終え、より一層ポールダンスへのめり込むギャラクシープリンセスの4人。それぞれが活躍の場を広げ、さらに初めて見るポール「ライラポール」にも挑戦しようとしていた。そんなある日、絶対王者・エルダンジュの御子白ユカリから突然の電話が。なんと、エルダンジュ主催のステージへのゲスト出演のオファーだった！喜んで引き受けるギャラクシープリンセス。エルダンジュとの特別な場所で夢のような交流が深まる中、アズミスタジオには突然見知らぬ少女が訪れて…！？",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8547,11 +13145,52 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "星北ヒナノ",
+          "voice": "土屋李央"
+        },
+        {
+          "character": "御子白ユカリ",
+          "voice": "南條愛乃"
+        },
+        {
+          "character": "芯央アズミ",
+          "voice": "釘宮理恵"
+        },
+        {
+          "character": "姫織ルチカ",
+          "voice": "野口瑠璃子"
+        },
+        {
+          "character": "東坂ミオ",
+          "voice": "小倉唯"
+        },
+        {
+          "character": "西条リリア",
+          "voice": "鈴木杏奈"
+        },
+        {
+          "character": "南曜スバル",
+          "voice": "日向未南"
+        },
+        {
+          "character": "紫藤サナ",
+          "voice": "日高里菜"
+        },
+        {
+          "character": "蒼唯ノア",
+          "voice": "早見沙織"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "运动": 0.85,
-        "青春": 0.6
+        "运动": 0.9,
+        "少女": 0.85
+      },
+      "tag_evidence": {
+        "运动": "AniList 类型 Sports；简介「钢管舞日本杯」",
+        "少女": "AniList 标签 Primarily Female Cast；简介「银河公主队的四人」"
       }
     },
     {
@@ -8576,19 +13215,28 @@
       "cover_url": "covers/217129.png",
       "genres": [
         "搞笑",
-        "校园"
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "昔々あるところに、数々の名作キャラを輩出する学校がありました。\n 扱う作品は、桃太郎やシンデレラなどの不朽の名作に加え、\n ゲームやHIPHOPのような現代の名作まで様々。\n そこに転校してきた名作オタクの「松田名作」。\n 濃いクラスメイトたちに囲まれた名作くんは、\n 立派な名作キャラとして卒業できるのでしょうか？",
       "summary_source": "official",
       "summary_original": "",
       "summary_translated": "从前从前，有个地方有一所学校，培养出了许多著名角色。\n 所涉及的作品，除了桃太郎、灰姑娘等不朽名作之外，\n 还有游戏、HIPHOP等现代名作，种类繁多。\n 转学到那里的名作宅“松田名作”。\n 被个性浓厚的同学们包围的名作君，\n 能否作为出色的名作角色顺利毕业呢？",
       "staff": [],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "搞笑": 0.85,
-        "校园": 0.8
+        "搞笑": 0.85
+      },
+      "tag_evidence": {
+        "搞笑": "AniList 英文类型 Comedy"
       }
     },
     {
@@ -8627,12 +13275,42 @@
       "cover_url": "covers/171630.jpg",
       "genres": [
         "冒险",
-        "热血",
-        "奇幻",
         "战斗",
-        "群像"
+        "超能力",
+        "群像",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure"
+      ],
+      "anilist_tags": [
+        "Travel",
+        "Pirates",
+        "Shounen",
+        "Ensemble Cast",
+        "Found Family",
+        "Super Power",
+        "Politics",
+        "Ships",
+        "Male Protagonist",
+        "Anti-Hero"
+      ],
+      "bangumi_tags": [
+        "WITSTUDIO",
+        "漫画改",
+        "海贼王",
+        "TV",
+        "战斗",
+        "2027",
+        "重置版",
+        "ONEPIECE",
+        "2027年1月",
+        "冒险",
+        "漫改"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "待ちきれない、冒険のはじまり。\r\n\r\n「おれの財宝か？ 欲しけりゃくれてやるぜ……。\r\n探してみろ。この世の全てをそこに置いてきた。」\r\n\r\n〝海賊王〟ゴールド・ロジャーが死に際に放ったその言葉は、\r\n全世界の人々を海へ駆り立てた。彼が遺した、世界のどこかに眠る\r\n〝ひとつなぎの大秘宝（ワンピース）〟を追い求め、世は大海賊時代を迎える。\r\n\r\nフーシャ村に暮らす少年、モンキー・Ｄ・ルフィ。\r\n海賊に憧れる彼はある日、赤髪海賊団のシャンクスたちが持ち帰った\r\n〝悪魔の実〟を口にしたことで、全身ゴム人間となり、一生泳げない体になってしまう。\r\nとある事件がきっかけとなり、少年の憧れは偉大な男への誓いに変わった。\r\n\r\n10年後、大きな目標と揺るがぬ信念を胸に、\r\nルフィは小さな船で大海原へと漕ぎ出す。\r\n「海賊王に、おれはなる!!!!」\r\n\r\n航海の先で待ち受ける、数々の出会いと別れ。\r\n〝麦わらの一味〟の冒険がここから始まる!!\r\n\r\n1997年の連載開始以来、世界中で愛され、【シリーズ累計発行部数6億部】を突破した\r\n尾田栄一郎による世界的人気コミック『ONE PIECE』。\r\n\r\nその壮大な物語をはじまりの場所から、新たなアニメーションで鮮やかに描き出す。\r\n\r\nまだ見ぬ海へ。まだ見ぬ仲間と。\r\n今、新たな冒険が幕を開ける。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8709,14 +13387,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "モンキー・D・ルフィ",
+          "voice": "田中真弓"
+        },
+        {
+          "character": "ロロノア・ゾロ",
+          "voice": "中井和哉"
+        },
+        {
+          "character": "サンジ",
+          "voice": "平田広明"
+        },
+        {
+          "character": "ナミ",
+          "voice": "岡村明美"
+        },
+        {
+          "character": "ウソップ",
+          "voice": "山口勝平"
+        },
+        {
+          "character": "バギー",
+          "voice": "千葉繁"
+        },
+        {
+          "character": "シャンクス",
+          "voice": "池田秀一"
+        },
+        {
+          "character": "コビー",
+          "voice": "土井美加"
+        },
+        {
+          "character": "モーガン",
+          "voice": "銀河万丈"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "冒险": 0.98,
-        "热血": 0.95,
-        "奇幻": 0.85,
-        "战斗": 0.8,
+        "战斗": 0.85,
+        "超能力": 0.75,
         "群像": 0.7
+      },
+      "tag_evidence": {
+        "冒险": "AniList 标签 Adventure；Bangumi 标签 冒险",
+        "战斗": "Bangumi 标签 战斗",
+        "超能力": "AniList 标签 Super Power；简介「恶魔果实」",
+        "群像": "AniList 标签 Ensemble Cast；简介「草帽一伙」"
       }
     },
     {
@@ -8761,10 +13481,26 @@
         "偶像",
         "音乐",
         "校园",
-        "青春",
-        "群像"
+        "群像",
+        "少女",
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Music",
+        "Slice of Life"
+      ],
+      "anilist_tags": [
+        "Idol",
+        "Dancing",
+        "Primarily Teen Cast",
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Ensemble Cast"
+      ],
+      "bangumi_tags": [],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "スクールアイドルGPX（グランプリ）はいよいよファイナルラウンドへ！\n 沖縄・京阪神での活動を通して東京に戻ってきた彼女たちは、それぞれの想いを胸にステージで躍動する。そして、今を全力でやりきろうと輝くスクールアイドルたちの姿に、侑の応援はますます熱を増していく！\n かけがえのない一瞬一瞬のときめきを重ねて、少しずつ成長してきたメンバーたち。\n 虹ヶ咲学園スクールアイドル同好会、最後のステージがいま始まる。\n グランプリの熱気が高まる中、3年生の卒業が近づいていた。\n 今の仲間たちと過ごせる時間が残りわずかと実感し、寂しさを募らせるかすみ。そんなかすみに対し、果林は厳しい言葉を投げかける。卒業を前にした二人の想いは、思わぬ形ですれ違ってしまう。\n 一方、侑は夢に向かって進んでいく中で、自分自身の将来に悩んでいた。\n ”スクールアイドル”を通して、彼女たちが見つけたものとは――。\n 13人が描く、虹の未さ来きへ。",
       "summary_source": "official",
       "summary_original": "",
@@ -8838,14 +13574,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "高咲侑",
+          "voice": "矢野妃菜喜"
+        },
+        {
+          "character": "上原歩夢",
+          "voice": "大西亜玖璃"
+        },
+        {
+          "character": "優木せつ菜",
+          "voice": "林鼓子"
+        },
+        {
+          "character": "中須かすみ",
+          "voice": "相良茉優"
+        },
+        {
+          "character": "宮下愛",
+          "voice": "村上奈津実"
+        },
+        {
+          "character": "朝香果林",
+          "voice": "久保田未夢"
+        },
+        {
+          "character": "天王寺璃奈",
+          "voice": "田中ちえ美"
+        },
+        {
+          "character": "近江彼方",
+          "voice": "鬼頭明里"
+        },
+        {
+          "character": "エマ・ヴェルデ",
+          "voice": "指出毬亜"
+        },
+        {
+          "character": "三船栞子",
+          "voice": "小泉萌香"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "偶像": 0.98,
-        "音乐": 0.9,
+        "音乐": 0.95,
         "校园": 0.85,
-        "青春": 0.8,
-        "群像": 0.7
+        "群像": 0.85,
+        "少女": 0.75
+      },
+      "tag_evidence": {
+        "偶像": "AniList 标签 Idol；简介「学园偶像GPX」",
+        "音乐": "AniList 类型 Music；简介「在舞台上跃动」",
+        "校园": "标题「虹ヶ咲学園」；简介「三年级生的毕业临近」",
+        "群像": "AniList 标签 Ensemble Cast；简介「13人共同描绘」",
+        "少女": "AniList 标签 Primarily Female Cast、Female Protagonist"
       }
     },
     {
@@ -8889,9 +13673,32 @@
       "cover_url": "covers/194213.jpg",
       "genres": [
         "科幻",
-        "剧情"
+        "少女",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Supernatural"
+      ],
+      "anilist_tags": [
+        "Female Protagonist",
+        "Denpa"
+      ],
+      "bangumi_tags": [
+        "剧场版",
+        "MADHouse",
+        "夏目真悟",
+        "原创",
+        "2027",
+        "福士裕一郎",
+        "日本",
+        "久贝典史",
+        "铃木智寻",
+        "日本动画",
+        "科幻"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "在一个不再需要劳动的近未来。一个只有优秀之人才有资格工作、推动世界运转的时代。\r\n每逢18岁，所有人都会面临一次「筛选」，以此来判定你究竟是这个世界不可或缺之人或是不被需要之人。\r\n生活在这个高度成熟却又荒谬的世界里的妮可（ニケ），是一名早在15岁时便已通过「筛选」、拥有特权的优秀少女。\r\n尽管她对这个社会心怀焦躁，但她依然坚信一定存在最适合自己的容身之处，并不断寻找着属于自己的归宿。\r\n呈现在眼前的是绝望，是挣扎——。随后，她与背负着深沉丧失感的马斯（マス）相遇。\r\n最后，妮可（ニケ）所做出的、任何人都无法想象的那项「决断」究竟会是——\r\n\r\n持续创作出「Sonny Boy」、『四叠半时光机布鲁斯』等极具独创性与深刻寓意作品的当今最受瞩目的动画监督・夏目真悟，其首部原创动画电影终于制作完成！\r\n潜藏在每个人心中的「Ghost」。那是无法言说、却又真真切切存在于此的真实情感。夏目监督将自己的心思细腻地倾注其中、创作而成的瑰宝之作，就此诞生。\r\n才华横溢的创作阵容也集结于此！角色原案由人气漫画家・小野夏芽担纲。动画制作方面，由曾不断向世人推出今敏监督的『红辣椒』、细田守监督的『夏日大作战』等多数热门佳作，并制作「葬送的芙莉莲」、「关于地球的运动」等人气作品的MADHOUSE负责。\r\n为电影全新创作了包括主题曲与插曲共计6首歌曲，将观影后的余韵推至极致的是不仅在日本国内，在海外也备受瞩目的另类摇滚乐队・羊文学。\r\n此外，凭借独特的世界观与卓绝的音乐才情而广受拥戴的音乐家・君岛大空，其创作的梦幻般的配乐，也为整个故事增添了凝练的质感。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -8938,11 +13745,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ニケ",
+          "voice": "堀田真由"
+        },
+        {
+          "character": "マス",
+          "voice": "高橋一生"
+        },
+        {
+          "character": "モビィ・ディック",
+          "voice": "津田健次郎"
+        },
+        {
+          "character": "カラテ",
+          "voice": "安元洋貴"
+        },
+        {
+          "character": "イトウ",
+          "voice": "神谷浩史"
+        },
+        {
+          "character": "ボラ",
+          "voice": "大塚剛央"
+        },
+        {
+          "character": "ミケ",
+          "voice": "羊宮妃那"
+        },
+        {
+          "character": "マスの息子",
+          "voice": "種﨑敦美"
+        },
+        {
+          "character": "エイハブ",
+          "voice": "山路和弘"
+        },
+        {
+          "character": "ストラクチャー",
+          "voice": "新祐樹"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "科幻": 0.82,
-        "剧情": 0.78
+        "科幻": 0.85,
+        "少女": 0.8
+      },
+      "tag_evidence": {
+        "科幻": "Bangumi 标签 科幻；简介「不再需要劳动的近未来」",
+        "少女": "AniList 标签 Female Protagonist；简介「优秀少女」"
       }
     },
     {
@@ -8986,11 +13838,41 @@
       "cover_url": "covers/206298.png",
       "genres": [
         "运动",
+        "剧情",
         "热血",
         "青春",
-        "剧情"
+        "少女",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Drama",
+        "Psychological",
+        "Sports"
+      ],
+      "anilist_tags": [
+        "Ice Sports",
+        "Female Protagonist",
+        "Male Protagonist",
+        "Coming of Age",
+        "Seinen",
+        "Athletics"
+      ],
+      "bangumi_tags": [
+        "剧场版",
+        "2027",
+        "漫画改",
+        "Engi",
+        "运动",
+        "竞技",
+        "日本",
+        "漫改",
+        "金牌得主",
+        "热血",
+        "2027年"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "フィギュアスケートへの強い情熱を持ちながら、\r\n夢に挑むチャンスを掴めずにいた結束いのりは、\r\n似た境遇を持つ明浦路司と出会い、選手とコーチとしてタッグを組む。\r\n\r\n次第に頭角を現してきた二人は、遂に中部ブロック大会で優勝を果たし、\r\n全日本ノービス大会への出場権を獲得する。\r\nそれは、いのりにとっては目標にして最大のライバルである狼嵜光と、\r\n司にとっては光の専属コーチである夜鷹純と、初めて直接戦えることを意味していた。\r\n\r\n迎えた全日本ノービス大会の当日。\r\nいのりは公式練習で4回転への挑戦が噂され、多くの視線を集める。\r\n熱い絆を武器にして、頂上決戦に挑むいのりと司。\r\n氷上の大舞台で、どんな演技を見せるのか――!?",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -9064,13 +13946,62 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "結束いのり",
+          "voice": "春瀬なつみ"
+        },
+        {
+          "character": "明浦路司",
+          "voice": "大塚剛央"
+        },
+        {
+          "character": "狼嵜光",
+          "voice": "市ノ瀬加那"
+        },
+        {
+          "character": "夜鷹純",
+          "voice": "内田雄馬"
+        },
+        {
+          "character": "鹿本すず",
+          "voice": "伊藤彩沙"
+        },
+        {
+          "character": "亜昼美玖",
+          "voice": "稲垣好"
+        },
+        {
+          "character": "鴗鳥理凰",
+          "voice": "小市眞琴"
+        },
+        {
+          "character": "鴗鳥慎一郎",
+          "voice": "坂泰斗"
+        },
+        {
+          "character": "高峰瞳",
+          "voice": "加藤英美里"
+        },
+        {
+          "character": "結束のぞみ",
+          "voice": "小清水亜美"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "运动": 0.98,
-        "热血": 0.85,
-        "青春": 0.75,
-        "剧情": 0.7
+        "剧情": 0.85,
+        "热血": 0.8,
+        "青春": 0.7,
+        "少女": 0.65
+      },
+      "tag_evidence": {
+        "运动": "AniList 标签 Ice Sports；Bangumi 标签 运动",
+        "剧情": "AniList 类型 Drama；简介“挑战巅峰对决”",
+        "热血": "Bangumi 标签 热血；简介“炽热的羁绊”",
+        "青春": "AniList 标签 Coming of Age",
+        "少女": "AniList 标签 Female Protagonist；简介“结束祈”"
       }
     },
     {
@@ -9133,11 +14064,30 @@
       ],
       "cover_url": "covers/212653.jpg",
       "genres": [
-        "科幻",
         "机战",
-        "职场"
+        "科幻",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Mecha"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [
+        "J.C.STAFF",
+        "2027",
+        "剧场版",
+        "机动警察",
+        "出渊裕",
+        "原创",
+        "科幻",
+        "日本",
+        "萝卜",
+        "OVA",
+        "机战"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "1990年代末、テクノロジーの急速な発展とともに、あらゆる分野に進出した汎用人間型作業機械〈レイバー〉。\r\nしかしそれは、レイバー犯罪と呼ばれる新たな社会的脅威をも生み出すことになった。続発するレイバー犯罪に、警視庁は本庁警備部内に特殊車両二課を創設してこれに対抗した。通称、特車二課パトロールレイバー中隊「パトレイバー」の誕生である。\r\n\r\nそして、時は流れ──。\r\n\r\n労働人口減少の一途を辿る2030年代の日本は、AI技術による自動化が進んでいた。\r\nかつて最先端技術だった〈レイバー〉は、社会基盤を支える一部として定着。\r\n人が搭乗するスタンドアローン型の〈レイバー〉は、自立型ロボットへの代替が進み、もはや時代遅れとなりつつあった。\r\n\r\nだが時代が変わろうとも、特車二課の仕事は変わらない。人と街を守ること。\r\n第二小隊は旧式98式AVイングラムをチューンナップした”AV-98Plus イングラム“とともに、知恵と勇気で新たなテクノロジー犯罪に立ち向かう。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -9162,12 +14112,56 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "久我十和",
+          "voice": "上坂すみれ"
+        },
+        {
+          "character": "天鳥桔平",
+          "voice": "戸谷菊之介"
+        },
+        {
+          "character": "斯波繁夫",
+          "voice": "千葉繁"
+        },
+        {
+          "character": "平田紗季",
+          "voice": "小清水亜美"
+        },
+        {
+          "character": "間昭彦",
+          "voice": "小林親弘"
+        },
+        {
+          "character": "柳井雄太",
+          "voice": "佐藤せつじ"
+        },
+        {
+          "character": "柚木八久万",
+          "voice": "松村柚芽"
+        },
+        {
+          "character": "佐伯貴美香",
+          "voice": "林原めぐみ"
+        },
+        {
+          "character": "御手洗薫",
+          "voice": "名塚佳織"
+        },
+        {
+          "character": "新納拓哉",
+          "voice": "八代拓"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "科幻": 0.95,
-        "机战": 0.9,
-        "职场": 0.65
+        "机战": 0.95,
+        "科幻": 0.9
+      },
+      "tag_evidence": {
+        "机战": "Bangumi标签：机战、萝卜；简介：迎战新型技术犯罪",
+        "科幻": "Bangumi标签：科幻；简介：2030年代日本，AI技术"
       }
     },
     {
@@ -9202,9 +14196,39 @@
       "cover_url": "covers/210309.jpg",
       "genres": [
         "恋爱",
-        "剧情"
+        "搞笑",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "anilist_tags": [
+        "Drawing",
+        "Heterosexual",
+        "Male Protagonist",
+        "Female Protagonist",
+        "Primarily Adult Cast",
+        "Rotoscoping",
+        "Achromatic",
+        "Mixed Media"
+      ],
+      "bangumi_tags": [
+        "剧场版",
+        "原创",
+        "2027",
+        "川尻将由",
+        "日本",
+        "喜剧",
+        "恋爱",
+        "未定档",
+        "电影或剧场版",
+        "东映录像",
+        "未确定"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "女性との交際経験がなく、創作に悩みくすぶる成人向け漫画家の遼。\r\n現実の男性に好印象を持っておらず、プロのイラストレーターになる夢を諦めた腐女子の亜美。\r\nそんなふたりが偶然出会い、他者と関わることの“苦しさ”と“愛おしさ”に戸惑うさまを、現代のサブカルチャーを通して描く普遍的なラブストーリー。",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -9250,11 +14274,24 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "Ryou",
+          "voice": "大門嵩"
+        },
+        {
+          "character": "Ami",
+          "voice": "清瀬やえこ"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "恋爱": 0.9,
-        "剧情": 0.75
+        "恋爱": 0.95,
+        "搞笑": 0.7
+      },
+      "tag_evidence": {
+        "恋爱": "AniList 标签 Romance；简介「普遍性的爱情故事」",
+        "搞笑": "AniList 标签 Comedy；Bangumi 标签 喜剧"
       }
     },
     {
@@ -9288,13 +14325,45 @@
       ],
       "cover_url": "covers/190244.png",
       "genres": [
-        "奇幻",
         "恋爱",
         "后宫",
         "战斗",
-        "超能力"
+        "奇幻",
+        "科幻",
+        "搞笑",
+        "轻小说改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Comedy",
+        "Ecchi",
+        "Fantasy",
+        "Mecha",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [
+        "Female Harem",
+        "Primarily Female Cast",
+        "Love Triangle",
+        "Male Protagonist"
+      ],
+      "bangumi_tags": [
+        "后宫",
+        "约会大作战",
+        "轻小说改",
+        "恋爱",
+        "剧场版",
+        "TV",
+        "轻改",
+        "2027",
+        "战斗",
+        "日本",
+        "小说改"
+      ],
+      "anilist_source": "LIGHT_NOVEL",
+      "source_type": "轻小说改",
       "summary": "人類に脅威をもたらす精霊の少女たちを『デートして、デレさせる』！強大すぎる精霊たちの霊力を『キスして封印』！その斬新すぎる精霊と人類の物語──『デート・ア・ライブ』は、5度のアニメ化、劇場化など、15年にもわたる長期プロジェクトとなっていった。数々の媒体から生み出され発信されるエピソードは、多くのファンの心を捉えて離さない壮大な作品群となり、未だなお広がりを見せている。その原点たる本編の、完全新作アニメーション制作が決定！本作品を通じて解き明かされ続けてきた数え切れないほどの歴史や謎。空間震、隣界、DEM、崇宮真士と五河士道──そして精霊。数多の真実が白昼の下につまびらかにされ、士道たちの世界は明確な輪郭を持つに到った。そして……世界に残された、たったひとつのピースを埋めるが如く、五河士道たちの戦いは最終局面へ──！『さあ──私たちの最後の戦争（デート）を始めましょう』",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -9331,14 +14400,123 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "夜刀神十香",
+          "voice": "井上麻里奈"
+        },
+        {
+          "character": "五河士道",
+          "voice": "島﨑信長"
+        },
+        {
+          "character": "鳶一折紙",
+          "voice": "富樫美鈴"
+        },
+        {
+          "character": "五河琴里",
+          "voice": "竹達彩奈"
+        },
+        {
+          "character": "時崎狂三",
+          "voice": "真田アサミ"
+        },
+        {
+          "character": "四糸乃",
+          "voice": "野水伊織"
+        },
+        {
+          "character": "誘宵美九",
+          "voice": "茅原実里"
+        },
+        {
+          "character": "八舞耶倶矢",
+          "voice": "内田真礼"
+        },
+        {
+          "character": "八舞夕弦",
+          "voice": "ブリドカット・セーラ・恵美"
+        },
+        {
+          "character": "七罪",
+          "voice": "真野あゆみ"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.85,
-        "恋爱": 0.8,
-        "后宫": 0.75,
+        "恋爱": 0.95,
+        "后宫": 0.95,
+        "战斗": 0.9,
+        "奇幻": 0.8,
+        "科幻": 0.7,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "恋爱": "Bangumi 标签「恋爱」；简介「约会、并让她娇羞」",
+        "后宫": "AniList 标签 Female Harem；Bangumi 标签「后宫」",
+        "战斗": "Bangumi 标签「战斗」；AniList 类型 Action",
+        "奇幻": "AniList 类型 Fantasy；简介「精灵少女们」",
+        "科幻": "AniList 类型 Sci-Fi；简介「空间震、邻界、DEM」",
+        "搞笑": "AniList 类型 Comedy"
+      }
+    },
+    {
+      "id": 221732,
+      "title": "PSYREN -サイレン-  影虎奪還編",
+      "title_cn": "",
+      "title_romaji": "PSYЯEN: Kagetora Dakkan-hen",
+      "title_english": null,
+      "start_date": "2027-03-28",
+      "start_precision": "day",
+      "status": "NOT_YET_RELEASED",
+      "episodes": 3,
+      "format": "TV",
+      "popularity": 0,
+      "average_score": null,
+      "studio": "未知",
+      "site_url": "https://anilist.co/anime/221732",
+      "official_site": "https://psyren-anime.com/",
+      "pv_official": [
+        {
+          "label": "正式PV",
+          "url": "https://www.youtube.com/watch?v=fmUpSXFbSK0"
+        }
+      ],
+      "pv_bilibili": [],
+      "pv_bilibili_cn": [],
+      "cover_url": "covers/221732.jpg",
+      "genres": [
+        "冒险",
+        "战斗",
+        "科幻",
+        "漫画改"
+      ],
+      "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
+      "summary": "高校一年生・夜科アゲハは、ある日、公衆電話に放置されていた“赤いテレホンカード”を拾う。数日後、同じテレホンカードを持っていた幼馴染みの同級生・雨宮桜子が姿を消す。アゲハは彼女を捜すため、全国規模で起こっている連続“神隠し”失踪事件の黒幕と噂される「秘密結社サイレン」へとアクセスする。そして、命を懸けたゲームが始まってしまった─",
+      "summary_source": "official",
+      "summary_original": "",
+      "summary_translated": "高中一年级学生夜科扬羽某天捡到了一张被遗落在公用电话上的“红色电话卡”。几天后，持有同一张电话卡的青梅竹马兼同班同学雨宫樱子消失了。为了寻找她，扬羽访问了被传言为全国范围内接连发生的“神隐”失踪事件幕后黑手的“秘密结社塞壬”。于是，一场赌上性命的游戏开始了——",
+      "staff": [],
+      "cast": [],
+      "country": "JP",
+      "tag_confidence": {
+        "冒险": 0.85,
         "战斗": 0.7,
-        "超能力": 0.65
+        "科幻": 0.75
+      },
+      "tag_evidence": {
+        "冒险": "AniList 标签 Adventure",
+        "战斗": "简介：赌上性命的游戏开始了",
+        "科幻": "AniList 标签 Sci-Fi"
       }
     },
     {
@@ -9362,10 +14540,17 @@
       "pv_bilibili_cn": [],
       "cover_url": "covers/221646.jpg",
       "genres": [
-        "奇幻",
-        "冒险"
+        "冒险",
+        "其他"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Adventure"
+      ],
+      "anilist_tags": [],
+      "bangumi_tags": [],
+      "anilist_source": "OTHER",
+      "source_type": "其他",
       "summary": "知育アニメ『地球のラテール』\nNHK Eテレ 2025年秋放送\n地球の妖精ラテールと出会い、ラテールの力で生きものに変身した子どもが、世界中の生態系を冒険し、生きもの達と友達になる。\nしかし、実は彼らは絶滅危惧種。友達になった生きもの達を救いたいという想いで、子どもはEarth Saverになることを決意する、というストーリー。",
       "summary_source": "official",
       "summary_original": "",
@@ -9396,11 +14581,22 @@
           ]
         }
       ],
+      "cast": [
+        {
+          "character": "ラテール",
+          "voice": "田村ゆかり"
+        },
+        {
+          "character": "カナデ",
+          "voice": "谷江玲音"
+        }
+      ],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "奇幻": 0.72,
-        "冒险": 0.7
+        "冒险": 0.85
+      },
+      "tag_evidence": {
+        "冒险": "AniList 标签 Adventure；简介「在世界各地的生态系统中冒险」"
       }
     },
     {
@@ -9425,9 +14621,33 @@
       "cover_url": "covers/220286.jpg",
       "genres": [
         "魔法少女",
-        "奇幻"
+        "少女",
+        "原创"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Mahou Shoujo"
+      ],
+      "anilist_tags": [
+        "Henshin",
+        "Kids",
+        "Female Protagonist"
+      ],
+      "bangumi_tags": [
+        "2027",
+        "TV",
+        "光之美少女",
+        "原创",
+        "子供向",
+        "東映アニメーション",
+        "プリキュア",
+        "东映",
+        "冬季",
+        "东映动画",
+        "长篇"
+      ],
+      "anilist_source": "ORIGINAL",
+      "source_type": "原创",
       "summary": "The 24th entry in the long-running Precure series.\n\nShine! Everyone's smiles!\n\nWelcome to the FUNtasic Party!",
       "summary_source": "anilist",
       "summary_original": "",
@@ -9440,11 +14660,15 @@
           ]
         }
       ],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
-        "魔法少女": 0.98,
-        "奇幻": 0.6
+        "魔法少女": 0.95,
+        "少女": 0.8
+      },
+      "tag_evidence": {
+        "魔法少女": "AniList 类型 Mahou Shoujo",
+        "少女": "AniList 标签 Female Protagonist"
       }
     },
     {
@@ -9476,11 +14700,40 @@
         "冒险",
         "战斗",
         "历史",
-        "悬疑",
-        "群像",
-        "军事"
+        "军事",
+        "搞笑",
+        "漫画改"
       ],
       "tags": [],
+      "anilist_genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "anilist_tags": [
+        "Military",
+        "Historical",
+        "Seinen",
+        "Trains",
+        "Male Protagonist",
+        "Female Protagonist",
+        "Guns"
+      ],
+      "bangumi_tags": [
+        "BrainsBase",
+        "剧场版",
+        "漫画改",
+        "战斗",
+        "冒险",
+        "2026",
+        "日本",
+        "2026年10月",
+        "历史",
+        "高木登",
+        "黃金神威"
+      ],
+      "anilist_source": "MANGA",
+      "source_type": "漫画改",
       "summary": "杉元とアシリパの旅はいよいよ終着駅へ!\r\nアイヌから奪われた金塊を巡る生存競争サバイバル、ついに完結ツツ!!!\r\n\r\n「不死身の杉元」こと杉元佐一とアイヌの少女・アシリパの一行は、\r\n脱獄囚を追って訪れた札幌で新撰組「鬼の副長」土方歳三の一味と遭遇。\r\n両障営は鶴見中尉率いる第七師団に金塊が渡ることを阻止すべく、協力の道を選ぶ。\r\nその後、図らずも杉元たちと鶴見中尉がほぼ同時に剌骨の暗号解読に成功し、\r\n金塊の在り処が函館の五稜郭であることが明らかに。\r\nそこで北海道の土地の権利書と金塊を発見した杉元たちだが、\r\n第七師団の攻勢を受け、金塊を井戸に残したまま土地の権利書を持って脱出。\r\nそのまま函館駅行きの列車に乗り込むも、\r\n車内で第七師団の第二陣と鉢合わせるという新たな危機に直面してしまう。\r\nさらに鶴見中尉たちや尾形百之助までもが姿を見せ、\r\n北の大地をノンストップで走る暴走列車を舞台に最終決戦の幕が開く!\r\nいよいよ大詰めを迎えた一攫千金サバイバルの結末を、刮目して見届けよ!！",
       "summary_source": "bangumi",
       "summary_original": "",
@@ -9493,15 +14746,21 @@
           ]
         }
       ],
+      "cast": [],
       "country": "JP",
-      "source_type": "",
       "tag_confidence": {
         "冒险": 0.95,
         "战斗": 0.9,
         "历史": 0.85,
-        "悬疑": 0.8,
-        "群像": 0.7,
-        "军事": 0.65
+        "军事": 0.8,
+        "搞笑": 0.6
+      },
+      "tag_evidence": {
+        "冒险": "AniList 标签 Adventure；Bangumi 标签 冒险",
+        "战斗": "Bangumi 标签 战斗；AniList 标签 Action",
+        "历史": "AniList 标签 Historical；Bangumi 标签 历史",
+        "军事": "AniList 标签 Military；简介“第七师团”",
+        "搞笑": "AniList 标签 Comedy"
       }
     }
   ]
