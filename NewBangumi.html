@@ -555,6 +555,7 @@
   .info-table dt { color: var(--muted); }
   .info-table dd { color: var(--text); overflow-wrap: anywhere; }
   .info-table.pv-table { grid-template-columns: 128px 1fr; }
+  .info-table.cast-table { grid-template-columns: 128px 1fr; }
 
   .pv-item { line-height: 1.6; }
   .pv-item + .pv-item { margin-top: 2px; }
@@ -722,6 +723,10 @@
       <div class="chip-list" id="genreChips"></div>
     </div>
     <div class="filter-group">
+      <h4>原作</h4>
+      <div class="chip-list" id="sourceChips"></div>
+    </div>
+    <div class="filter-group">
       <h4>制作公司</h4>
       <div class="chip-list studio-chips" id="studioChips"></div>
     </div>
@@ -798,7 +803,8 @@
     "日常/氛围": ["日常", "搞笑", "治愈", "群像", "剧情", "萌系", "暗黑"],
     "职业/题材": ["音乐", "偶像", "运动", "美食", "职场", "历史", "军事"],
     "设定/主角": ["时间循环", "末世", "赛博朋克", "网游", "灵异", "龙傲天", "反派主角"],
-    "原作": ["原创", "漫画改", "轻小说改", "小说改", "游戏改", "其他"]
+    "原作": ["原创", "漫画改", "轻小说改", "小说改", "游戏改", "其他"],
+    "地区": ["国漫"]
   };
   const TAG_GROUP_OF = {};
   Object.entries(TAG_GROUPS).forEach(([group, list]) => {
@@ -811,6 +817,8 @@
     "小说改": ["轻小说改", "轻改"],
     "游戏改": ["游改"]
   };
+
+  const SOURCE_LABELS = new Set(TAG_GROUPS["原作"]);
 
   // 卡片展示 3 个：跨组优先，同组只取第一个
   function pickCardGenres(genres, limit = 3) {
@@ -838,6 +846,7 @@
     months: new Set(),
     genres: new Set(),
     studios: new Set(),
+    sources: new Set(),
     sort: "date",
     view: "grid"
   };
@@ -920,9 +929,10 @@
     const genreNames = genres.map(genreCn);
     const aliasTerms = genres.flatMap(g => SEARCH_ALIASES[g] || []);
     const staffAll = (it.staff || []).flatMap(s => s.names || []);
+    const castAll = (it.cast || []).flatMap(c => [c.character, c.voice]).filter(Boolean);
     const hay = [
       cn, native, it.title_romaji, it.title_english,
-      it.studio, ...genres, ...genreNames, ...aliasTerms, ...staffAll
+      it.studio, ...genres, ...genreNames, ...aliasTerms, ...staffAll, ...castAll
     ].filter(Boolean).join(" ").toLowerCase();
 
     const directors = [];
@@ -1009,11 +1019,21 @@
     }));
     els.monthChips = buildChips("monthChips", monthOpts, state.months);
 
-    const genreCounts = countBy(it => it.genres || []);
+    const genreCounts = countBy(it => (it.genres || []).filter(g => !SOURCE_LABELS.has(g)));
     const genreOpts = [...genreCounts.keys()]
       .sort((a, b) => (genreCounts.get(b) - genreCounts.get(a)) || a.localeCompare(b))
       .map(v => ({ value: v, label: genreCn(v) }));
     els.genreChips = buildChips("genreChips", genreOpts, state.genres);
+
+    const srcCounts = countBy(it => (it.source_type ? [it.source_type] : []));
+    const SOURCE_ORDER = ["原创", "漫画改", "轻小说改", "小说改", "游戏改", "其他"];
+    const srcOpts = [...srcCounts.keys()]
+      .sort((a, b) => {
+        const ia = SOURCE_ORDER.indexOf(a), ib = SOURCE_ORDER.indexOf(b);
+        return (ia === -1 ? 99 : ia) - (ib === -1 ? 99 : ib) || a.localeCompare(b);
+      })
+      .map(v => ({ value: v, label: v }));
+    els.sourceChips = buildChips("sourceChips", srcOpts, state.sources);
 
     const studioCounts = countBy(it => it._d.studios);
     const studioOpts = [...studioCounts.keys()]
@@ -1105,6 +1125,7 @@
       if (state.formats.size && !state.formats.has(it.format)) return false;
       if (state.months.size && !state.months.has(it._d.month)) return false;
       if (state.genres.size && !(it.genres || []).some(g => state.genres.has(g))) return false;
+      if (state.sources.size && !state.sources.has(it.source_type)) return false;
       if (state.studios.size && !it._d.studios.some(s => state.studios.has(s))) return false;
       if (q && !it._d.hay.includes(q)) return false;
       return true;
@@ -1113,7 +1134,7 @@
     sortItems(list);
     renderCards(list);
 
-    const active = state.formats.size + state.months.size + state.genres.size + state.studios.size + (q ? 1 : 0);
+    const active = state.formats.size + state.months.size + state.genres.size+ state.sources.size + state.studios.size + (q ? 1 : 0);
     els.resultInfo.textContent = active
       ? `显示 ${list.length} / ${DATA.items.length} 部（已应用 ${active} 项筛选条件）`
       : `显示 ${list.length} / ${DATA.items.length} 部`;
@@ -1123,6 +1144,7 @@
     syncChips(els.monthChips, state.months);
     syncChips(els.genreChips, state.genres);
     syncChips(els.studioChips, state.studios);
+    syncChips(els.sourceChips, state.sources);
   }
 
   /* ---------- 详情抽屉 ---------- */
@@ -1224,6 +1246,7 @@
     const infoRows = [
       ["开播", esc(formatDate(it))],
       ["形式", esc(FORMAT_CN[it.format] || it.format || "未知")],
+      ["原作", esc(it.source_type || "—")],
       ["集数", it.episodes ? `${esc(it.episodes)} 话` : "未定"],
       ["制作", esc(it.studio || "未知")],
       ["官网", linkOrSlash(it.official_site, "动画官网")],
@@ -1253,6 +1276,13 @@
       ? `<dl class="info-table">${staffRows}</dl>`
       : `<p class="synopsis muted">暂无 Staff 信息</p>`;
 
+    const castRows = (it.cast || []).map(c =>
+      `<dt>${esc(c.character || "")}</dt><dd>${esc(c.voice || "")}</dd>`
+    ).join("");
+    const castHtml = castRows
+      ? `<dl class="info-table cast-table">${castRows}</dl>`
+      : `<p class="synopsis muted">暂无声优信息</p>`;
+
     const genreTags = (it.genres || []).map(g => `<span class="tag">${esc(genreCn(g))}</span>`).join("");
     let tagsSection = "";
     if (genreTags) {
@@ -1279,6 +1309,10 @@
       <section>
         <div class="section-title">制作阵容</div>
         ${staffHtml}
+      </section>
+      <section>
+        <div class="section-title">主要声优</div>
+        ${castHtml}
       </section>
       ${tagsSection}`;
   }
@@ -1400,7 +1434,7 @@
     els.resetBtn.addEventListener("click", () => {
       state.search = "";
       els.search.value = "";
-      [state.formats, state.months, state.genres, state.studios].forEach(s => s.clear());
+      [state.formats, state.months, state.genres, state.sources, state.studios].forEach(s => s.clear());
       applyFilters();
     });
 
