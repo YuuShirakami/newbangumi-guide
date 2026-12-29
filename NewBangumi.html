@@ -1116,10 +1116,9 @@
 </aside>
 
 <div class="load-error" id="loadError" hidden>
-  <h2>无法加载番剧数据</h2>
-  <p>没有找到 <code>anime_winter_2027.js</code> 或 <code>anime_winter_2027.json</code>。</p>
-  <p>请先运行 <code>BangumiFuture.py</code>（会同时生成这两个文件），然后刷新本页。</p>
-  <p>或者在本目录启动本地服务器：<code>python -m http.server</code>，再访问 <code>http://localhost:8000/NewBangumi.html</code>。</p>
+  <h2>暂时无法加载番剧数据</h2>
+  <p>请检查网络连接后重试。</p>
+  <button type="button" class="primary-btn" id="loadRetryBtn">重试</button>
 </div>
 
 <!-- 数据文件：由 BangumiFuture.py 的 write_output 生成；file:// 下走这份 JS -->
@@ -2989,53 +2988,171 @@
   }
 
   /* ---------- 数据加载 ---------- */
+  /* ---------- 数据加载 ---------- */
+  const DATA_CACHE_KEY = "bgm_anime_data_cache_v1";
+  let appBooted = false;
+  let appStarting = false;
+
+  function readCachedData() {
+    try {
+      const raw = localStorage.getItem(DATA_CACHE_KEY);
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (data && Array.isArray(data.items)) return data;
+    } catch (e) { /* ignore */ }
+    return null;
+  }
+
+  function writeCachedData(data) {
+    try {
+      localStorage.setItem(DATA_CACHE_KEY, JSON.stringify(data));
+    } catch (e) { /* 超出配额时忽略 */ }
+  }
+
+  function sleep(ms) {
+    return new Promise(resolve => setTimeout(resolve, ms));
+  }
+
+  async function fetchJsonWithRetry(url, retries = 3) {
+    let lastError = null;
+    for (let i = 0; i < retries; i++) {
+      try {
+        const resp = await fetch(url, { cache: "no-cache" });
+        if (!resp.ok) throw new Error(`HTTP ${resp.status}`);
+        const data = await resp.json();
+        if (!data || !Array.isArray(data.items)) throw new Error("数据格式不正确");
+        return data;
+      } catch (e) {
+        lastError = e;
+        if (i < retries - 1) await sleep(800 * (i + 1));
+      }
+    }
+    throw lastError || new Error("加载失败");
+  }
+
+  function loadDataFromScript() {
+    return new Promise(resolve => {
+      if (window.ANIME_DATA && Array.isArray(window.ANIME_DATA.items)) {
+        resolve(window.ANIME_DATA);
+        return;
+      }
+      const script = document.createElement("script");
+      script.src = "anime_winter_2027.js";
+      script.onload = () => resolve(
+        window.ANIME_DATA && Array.isArray(window.ANIME_DATA.items)
+          ? window.ANIME_DATA
+          : null
+      );
+      script.onerror = () => resolve(null);
+      document.head.appendChild(script);
+    });
+  }
+
   async function loadData() {
-    // 在线部署：优先 fetch JSON（no-store + 时间戳，避免缓存旧数据）
+    // 在线部署：优先 fetch JSON（先拿最新数据）
     if (location.protocol !== "file:") {
       try {
-        const resp = await fetch("anime_winter_2027.json", { cache: "no-cache" });
-        if (resp.ok) return await resp.json();
-      } catch (e) { /* 落到内嵌数据 */ }
+        const data = await fetchJsonWithRetry("anime_winter_2027.json", 3);
+        writeCachedData(data);
+        return data;
+      } catch (e) {
+        console.warn("加载 anime_winter_2027.json 失败，开始回退", e);
+      }
+
+      // 回退 1：浏览器 HTTP 缓存里的 JSON
+      try {
+        const resp = await fetch("anime_winter_2027.json", { cache: "force-cache" });
+        if (resp.ok) {
+          const data = await resp.json();
+          if (data && Array.isArray(data.items)) {
+            writeCachedData(data);
+            return data;
+          }
+        }
+      } catch (e) { /* ignore */ }
+
+      // 回退 2：上次成功加载后保存在本地的数据
+      const cached = readCachedData();
+      if (cached) {
+        console.warn("使用本地缓存的番剧数据");
+        return cached;
+      }
+
+      // 回退 3：同目录的 JS 数据文件
+      const jsData = await loadDataFromScript();
+      if (jsData) {
+        writeCachedData(jsData);
+        return jsData;
+      }
     }
+
     // file:// / 单文件分享版：走内嵌的 window.ANIME_DATA
     if (window.ANIME_DATA && Array.isArray(window.ANIME_DATA.items)) {
       return window.ANIME_DATA;
     }
-    return null;
+
+    return readCachedData();
   }
 
-  (async function init() {
-    cacheEls();
+  async function init() {
+    if (appStarting || appBooted) return;
+    appStarting = true;
+    try {
+      cacheEls();
 
-    const data = await loadData();
-    if (!data || !Array.isArray(data.items)) {
+      const data = await loadData();
+      if (!data || !Array.isArray(data.items)) {
+        document.getElementById("loadError").hidden = false;
+        return;
+      }
+
+      document.getElementById("loadError").hidden = true;
+
+      applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
+
+      DATA = data;
+      DATA.byId = new Map(DATA.items.map(it => [Number(it.id), it]));
+      DATA.items.forEach(prepareItem);
+
+      initSupabase();
+      renderHeader();
+      buildFilterUI();
+      bindEvents();
+      observeTopbarHeight();
+
+      await refreshSiteRatings();
+
+      await initAuth();
+      APP_READY = true;
+      renderUserButton();
+      if (els.appDownloadBtn) els.appDownloadBtn.hidden = isNativeApp();
+      syncRecommendSortVisibility();
+      initNotificationTap();
+
+      applyFilters();
+      appBooted = true;
+    } catch (e) {
+      console.error("初始化失败", e);
       document.getElementById("loadError").hidden = false;
-      return;
+    } finally {
+      appStarting = false;
     }
+  }
 
-    applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
+  const loadRetryBtn = document.getElementById("loadRetryBtn");
+  if (loadRetryBtn) {
+    loadRetryBtn.addEventListener("click", () => {
+      document.getElementById("loadError").hidden = true;
+      init();
+    });
+  }
 
-    DATA = data;
-    DATA.byId = new Map(DATA.items.map(it => [Number(it.id), it]));
-    DATA.items.forEach(prepareItem);
+  window.addEventListener("online", () => {
+    const err = document.getElementById("loadError");
+    if (err && !err.hidden) init();
+  });
 
-    initSupabase();
-    renderHeader();
-    buildFilterUI();
-    bindEvents();
-    observeTopbarHeight();
-
-    await refreshSiteRatings();
-
-    await initAuth();
-    APP_READY = true;
-    renderUserButton();
-    if (els.appDownloadBtn) els.appDownloadBtn.hidden = isNativeApp();
-    syncRecommendSortVisibility();
-    initNotificationTap();
-
-    applyFilters();
-  })();
+  init();
 </script>
 </body>
 </html>
