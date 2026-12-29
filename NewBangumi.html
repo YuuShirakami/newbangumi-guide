@@ -606,24 +606,40 @@
       left: 0;
       bottom: 0;
       width: min(320px, 82vw);
+      height: 100vh;
+      height: 100dvh;
       max-height: none;
-      /* 顶部避开状态栏，底部避开手势条 */
-      padding: calc(16px + env(safe-area-inset-top, 0px)) 16px calc(40px + env(safe-area-inset-bottom, 0px));
+      padding: 0;
       background: var(--panel);
       border-right: 1px solid var(--border);
       transform: translateX(-105%);
       transition: transform 0.25s ease;
       z-index: 60;
-      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
     }
     .filters.open { transform: translateX(0); box-shadow: 0 0 40px rgba(0, 0, 0, 0.35); }
+
     .filter-head {
+      flex: 0 0 auto;
       display: flex;
       align-items: center;
       justify-content: space-between;
       font-size: 14px;
       font-weight: 600;
       margin-bottom: 12px;
+      padding: calc(16px + env(safe-area-inset-top, 0px)) 16px 0;
+    }
+
+    .filter-scroll {
+      flex: 1 1 auto;
+      min-height: 0;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior: contain;
+      touch-action: pan-y;
+      padding: 0 16px calc(40px + env(safe-area-inset-bottom, 0px));
     }
     .filter-close {
       width: 30px; height: 30px; border-radius: 50%;
@@ -843,6 +859,20 @@
     cursor: pointer;
   }
   body.detail-open { overflow: hidden; }
+
+  html.filters-open,
+  html.filters-open body {
+    overflow: hidden;
+    overscroll-behavior: none;
+  }
+  .studio-chips {
+    max-height: 210px;
+    overflow-y: auto;
+    padding-right: 4px;
+    -webkit-overflow-scrolling: touch;
+    overscroll-behavior: contain;
+  }
+
   .detail-top { display: flex; gap: 24px; align-items: flex-start; }
   .detail-cover-wrap {
     flex: 0 0 220px; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden;
@@ -1054,28 +1084,30 @@
       <span>筛选</span>
       <button type="button" class="filter-close" id="filterClose" aria-label="关闭筛选">×</button>
     </div>
-    <div class="filter-group">
-      <h4>作品形式</h4>
-      <div class="chip-list" id="formatChips"></div>
+    <div class="filter-scroll" id="filterScroll">
+      <div class="filter-group">
+        <h4>作品形式</h4>
+        <div class="chip-list" id="formatChips"></div>
+      </div>
+      <div class="filter-group">
+        <h4>开播月份</h4>
+        <div class="chip-list" id="monthChips"></div>
+      </div>
+      <div class="filter-group">
+        <h4>类型</h4>
+        <div class="chip-list" id="genreChips"></div>
+      </div>
+      <div class="filter-group">
+        <h4>原作</h4>
+        <div class="chip-list" id="sourceChips"></div>
+      </div>
+      <div class="filter-group">
+        <h4>制作公司</h4>
+        <div class="chip-list studio-chips" id="studioChips"></div>
+      </div>
+      <button type="button" class="reset-btn" id="resetBtn" disabled>重置筛选</button>
+      <button type="button" class="filter-ok" id="filterOk">确定</button>
     </div>
-    <div class="filter-group">
-      <h4>开播月份</h4>
-      <div class="chip-list" id="monthChips"></div>
-    </div>
-    <div class="filter-group">
-      <h4>类型</h4>
-      <div class="chip-list" id="genreChips"></div>
-    </div>
-    <div class="filter-group">
-      <h4>原作</h4>
-      <div class="chip-list" id="sourceChips"></div>
-    </div>
-    <div class="filter-group">
-      <h4>制作公司</h4>
-      <div class="chip-list studio-chips" id="studioChips"></div>
-    </div>
-    <button type="button" class="reset-btn" id="resetBtn" disabled>重置筛选</button>
-    <button type="button" class="filter-ok" id="filterOk">确定</button>
   </aside>
 
   <main class="main">
@@ -2887,11 +2919,13 @@
   function openFilters() {
     els.filters.classList.add("open");
     els.filterMask.classList.add("open");
+    document.documentElement.classList.add("filters-open");
   }
 
   function closeFilters() {
     els.filters.classList.remove("open");
     els.filterMask.classList.remove("open");
+    document.documentElement.classList.remove("filters-open");
   }
 
   function cacheEls() {
