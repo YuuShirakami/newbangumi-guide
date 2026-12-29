@@ -452,9 +452,9 @@
 
   .drawer {
     position: fixed;
-    top: env(safe-area-inset-top, 0px);
+    top: 0;
     right: 0;
-    height: calc(100vh - env(safe-area-inset-top, 0px));
+    height: 100vh;
     width: min(560px, 100vw);
     background: var(--panel);
     border-left: 1px solid var(--border);
@@ -602,7 +602,7 @@
     .layout { grid-template-columns: 1fr; padding: 16px; }
     .filters {
       position: fixed;
-      top: env(safe-area-inset-top, 0px);
+      top: var(--topbar-h, 61px);
       left: 0;
       bottom: 0;
       width: min(320px, 82vw);
@@ -643,6 +643,7 @@
       flex: 0 0 auto;
     }
     .filter-mask {
+      top: var(--topbar-h, 61px);
       display: block;
       position: fixed;
       inset: 0;
@@ -1021,6 +1022,15 @@
   .detail-page .detail-col-left .synopsis {
     font-size: 14px;
     line-height: 1.8;
+  }
+
+  #userDrawer .drawer-hero {
+    height: calc(200px + env(safe-area-inset-top, 0px));
+    padding-top: calc(18px + env(safe-area-inset-top, 0px));
+  }
+
+  #userDrawer .drawer-close {
+    top: calc(14px + env(safe-area-inset-top, 0px));
   }
 </style>
 </head>
