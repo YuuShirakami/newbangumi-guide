@@ -690,6 +690,285 @@
     .tag-row, .meta-line, .staff-line, .card-footer { display: none; }
     .badge { top: 4px; left: 4px; font-size: 9px; padding: 1px 5px; }
   }
+
+  /* ---------- 用户系统 / 详情页 ---------- */
+  [hidden] { display: none !important; }
+  a.card { color: var(--text); text-decoration: none; }
+  a.card:hover { text-decoration: none; }
+
+  .user-toggle {
+    height: 32px;
+    max-width: 160px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--text);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    flex: 0 0 auto;
+  }
+  .user-toggle:hover { border-color: var(--primary); }
+
+  .user-profile-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+  }
+  .user-avatar {
+    width: 40px; height: 40px; flex: 0 0 40px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--primary-soft); color: var(--primary);
+    font-weight: 700;
+  }
+  .user-profile-main { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+  .user-profile-main b { font-size: 14px; }
+  .user-profile-main span {
+    font-size: 12px; color: var(--muted);
+    overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  }
+  .mini-btn {
+    border: 1px solid var(--border); background: var(--panel);
+    color: var(--muted); border-radius: 8px; padding: 4px 9px;
+    font-family: inherit; font-size: 12px; cursor: pointer;
+  }
+  .mini-btn:hover { border-color: var(--primary); color: var(--text); }
+
+  .user-stats { margin: 12px 0; color: var(--muted); font-size: 12px; }
+  .user-tabs { display: flex; flex-wrap: wrap; gap: 4px; border-bottom: 1px solid var(--border); margin-bottom: 14px; }
+  .user-tab {
+    border: none; background: transparent; color: var(--muted);
+    padding: 8px 10px; cursor: pointer; font-family: inherit; font-size: 13px;
+    border-bottom: 2px solid transparent;
+  }
+  .user-tab.active { color: var(--primary); border-bottom-color: var(--primary); font-weight: 600; }
+  .user-tab-content { display: flex; flex-direction: column; gap: 8px; }
+  .user-item {
+    display: flex; align-items: center; gap: 10px;
+    padding: 8px; border: 1px solid var(--border); border-radius: 10px;
+    background: var(--card); color: inherit; text-decoration: none;
+  }
+  .user-item:hover { border-color: var(--primary); text-decoration: none; }
+  .user-item-cover {
+    display: block; width: 42px; height: 56px; flex: 0 0 42px;
+    border-radius: 6px; overflow: hidden; background: var(--cover-bg);
+  }
+  .user-item-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .user-item-main { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+  .user-item-main b { font-size: 13px; }
+  .user-item-main > span { font-size: 12px; color: var(--muted); }
+
+  .auth-tabs { display: flex; gap: 8px; margin-bottom: 14px; }
+  .auth-tabs button {
+    flex: 1; padding: 9px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--panel); color: var(--muted); font-family: inherit; cursor: pointer;
+  }
+  .auth-tabs button.active { color: var(--primary); border-color: var(--primary); background: var(--primary-soft); font-weight: 600; }
+  .auth-form { display: flex; flex-direction: column; gap: 12px; }
+  .auth-form label { display: flex; flex-direction: column; gap: 5px; color: var(--muted); font-size: 12px; }
+  .auth-form input {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 8px;
+    padding: 9px 10px; color: var(--text); font-family: inherit; font-size: 13px;
+  }
+  .auth-message { min-height: 18px; margin: 0; color: var(--muted); font-size: 12px; }
+  .primary-btn {
+    border: none; border-radius: 8px; background: var(--primary); color: #fff;
+    padding: 8px 16px; font-family: inherit; font-size: 13px; cursor: pointer;
+  }
+  .primary-btn:disabled { opacity: 0.5; cursor: default; }
+
+  .detail-page { max-width: 1100px; margin: 0 auto; padding: 24px 28px 80px; }
+  .detail-back { display: inline-block; margin-bottom: 14px; font-size: 13px; }
+  .detail-top { display: flex; gap: 24px; align-items: flex-start; }
+  .detail-cover-wrap {
+    flex: 0 0 220px; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden;
+    background: var(--cover-bg); border: 1px solid var(--border);
+  }
+  .detail-cover-wrap img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .detail-head { flex: 1; min-width: 0; }
+  .detail-head h1 { font-size: 28px; line-height: 1.3; }
+  .detail-title-alt { margin-top: 6px; color: var(--muted); font-size: 13px; }
+  .detail-sub { margin-top: 10px; color: var(--muted); font-size: 13px; line-height: 1.7; }
+  .detail-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-top: 16px; }
+  .action-btn {
+    border: 1px solid var(--border); background: var(--panel); color: var(--text);
+    border-radius: 999px; padding: 7px 14px; font-family: inherit; font-size: 13px; cursor: pointer;
+  }
+  .action-btn:hover { border-color: var(--primary); }
+  .action-btn.active { border-color: var(--primary); color: var(--primary); background: var(--primary-soft); }
+  .action-note { color: var(--muted); font-size: 12px; }
+  .rating-box { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); font-size: 12px; }
+  .rating-stars { display: inline-flex; }
+  .rating-star {
+    border: none; background: transparent; color: var(--muted); cursor: pointer;
+    font-size: 21px; line-height: 1; padding: 0 1px;
+  }
+  .rating-star.on { color: var(--amber); }
+  .site-stars {
+    position: relative;
+    display: inline-block;
+    color: var(--border);
+    font-size: 21px;
+    line-height: 1;
+    white-space: nowrap;
+  }
+  .site-stars-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    overflow: hidden;
+    white-space: nowrap;
+    color: var(--amber);
+  }
+  .detail-body { display: flex; flex-direction: column; gap: 28px; margin-top: 28px; }
+  .detail-body > section { margin-top: 0; }
+
+  .comment-form { display: flex; flex-direction: column; gap: 8px; margin: 14px 0 18px; }
+  .comment-form textarea {
+    min-height: 82px; resize: vertical; padding: 10px 12px;
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    color: var(--text); font-family: inherit; font-size: 13px;
+  }
+  .comment-form-row { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 12px; }
+  .reply-banner { color: var(--cyan); font-size: 12px; }
+  .reply-banner button { border: none; background: transparent; color: var(--muted); cursor: pointer; text-decoration: underline; }
+  .comment-login-tip { padding: 8px 0 16px; }
+  .hot-comments {
+    display: flex; flex-direction: column; gap: 8px; padding: 12px 14px;
+    background: var(--card); border: 1px solid var(--border); border-radius: 12px;
+  }
+  .hot-title { color: var(--muted); font-size: 12px; font-weight: 600; }
+  .hot-comment p { color: var(--synopsis-text); font-size: 13px; white-space: pre-wrap; }
+  .hot-comment span { color: var(--muted); font-size: 12px; }
+  .comment-list { display: flex; flex-direction: column; gap: 14px; }
+  .comment-block { padding-top: 12px; border-top: 1px solid var(--border); }
+  .comment-replies { display: flex; flex-direction: column; gap: 12px; margin: 8px 0 0 24px; padding-left: 14px; border-left: 2px solid var(--border); }
+  .comment-item { font-size: 13px; }
+  .comment-head { display: flex; align-items: baseline; gap: 8px; }
+  .comment-head b { color: var(--text); }
+  .comment-head span { color: var(--muted); font-size: 12px; }
+  .comment-content { margin: 6px 0; color: var(--synopsis-text); white-space: pre-wrap; }
+  .comment-actions { display: flex; gap: 12px; }
+  .comment-action {
+    border: none; background: transparent; color: var(--muted);
+    padding: 0; cursor: pointer; font-family: inherit; font-size: 12px;
+  }
+  .comment-action:hover { color: var(--text); }
+  .comment-action.active { color: var(--primary); }
+
+  /* ---------- 详情页双栏 ---------- */
+  .detail-columns {
+    display: grid;
+    grid-template-columns: 50% 64px minmax(0, 1fr) 40px minmax(0, 1fr);
+    align-items: start;
+  }
+  .detail-col-left { grid-column: 1; }
+  .detail-col-mid { grid-column: 3; }
+  .detail-col-right { grid-column: 5; }
+  .detail-col-left,
+  .detail-col-mid,
+  .detail-col-right {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  /* ---------- 用户头像 ---------- */
+  .user-avatar { overflow: hidden; }
+  .user-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .user-profile-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .comment-row {
+    display: flex;
+    gap: 8px;
+    align-items: flex-start;
+  }
+  .comment-avatar {
+    width: 28px;
+    height: 28px;
+    flex: 0 0 28px;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 600;
+  }
+  .comment-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .comment-main { flex: 1; min-width: 0; }
+
+  @media (max-width: 900px) {
+    .detail-columns {
+      grid-template-columns: 1fr;
+      row-gap: 40px;
+    }
+    .detail-col-left,
+    .detail-col-mid,
+    .detail-col-right {
+      grid-column: auto;
+    }
+  }
+
+  @media (max-width: 700px) {
+    .detail-page { padding: 16px 14px 60px; }
+    .detail-top { flex-direction: column; }
+    .detail-cover-wrap { flex: none; width: 150px; }
+    .detail-head h1 { font-size: 22px; }
+  }
+
+  .app-download-btn {
+    height: 32px;
+    padding: 0 12px;
+    border-radius: 999px;
+    border: 1px solid var(--primary);
+    background: var(--primary-soft);
+    color: var(--primary);
+    font-family: inherit;
+    font-size: 12px;
+    cursor: pointer;
+    white-space: nowrap;
+    flex: 0 0 auto;
+  }
+  .app-download-btn:hover { border-color: var(--cyan); }
+
+    /* 详情页字号加强 */
+  .detail-page .detail-col-left .section-title,
+  .detail-page .detail-comments .section-title {
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    margin-bottom: 12px;
+  }
+
+  .detail-page .detail-col-left .synopsis {
+    font-size: 14px;
+    line-height: 1.8;
+  }
 </style>
 </head>
 <body>
@@ -700,6 +979,8 @@
   <div class="season-chip" id="seasonLabel">—</div>
   <div class="topbar-spacer"></div>
   <div class="data-meta" id="dataMeta"></div>
+  <button type="button" class="app-download-btn" id="appDownloadBtn" aria-label="下载APP">APP下载</button>
+  <button type="button" class="user-toggle" id="userToggle" aria-label="用户中心">👤 登录</button>
   <button type="button" class="theme-toggle" id="themeToggle" aria-label="切换深浅主题" title="切换深浅主题">☀️</button>
 </header>
 
@@ -743,8 +1024,9 @@
 
       <div class="sort-group">
         <button type="button" data-sort="date" class="active">开播时间 ↑</button>
-        <button type="button" data-sort="popularity">热度 ↓</button>
+        <button type="button" data-sort="wish">热度 ↓</button>
         <button type="button" data-sort="score">评分 ↓</button>
+        <button type="button" data-sort="recommend" id="recommendSortBtn" hidden>推荐</button>
       </div>
 
       <div class="view-switch">
@@ -759,13 +1041,15 @@
 </div>
 
 <div class="filter-mask" id="filterMask"></div>
-<div class="drawer-mask" id="mask"></div>
-<aside class="drawer" id="drawer">
-  <div class="drawer-hero" id="drawerHero">
-    <button type="button" class="drawer-close" id="drawerClose" aria-label="关闭">×</button>
-    <h2 id="drawerTitle"></h2>
+<section class="detail-page" id="detailPage" hidden></section>
+
+<div class="drawer-mask" id="userMask"></div>
+<aside class="drawer" id="userDrawer">
+  <div class="drawer-hero user-hero">
+    <button type="button" class="drawer-close" id="userDrawerClose" aria-label="关闭">×</button>
+    <h2 id="userDrawerTitle">我的</h2>
   </div>
-  <div class="drawer-content" id="drawerContent"></div>
+  <div class="drawer-content" id="userDrawerContent"></div>
 </aside>
 
 <div class="load-error" id="loadError" hidden>
@@ -781,6 +1065,10 @@
     document.write('<script src="anime_winter_2027.js"><\/script>');
   }
 </script>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js"></script>
+
 <script>
   const GENRE_CN = {
     "Action": "动作", "Adventure": "冒险", "Comedy": "喜剧", "Drama": "剧情",
@@ -815,7 +1103,8 @@
     "漫画改": ["漫改"],
     "轻小说改": ["轻改", "小说改"],
     "小说改": ["轻小说改", "轻改"],
-    "游戏改": ["游改"]
+    "游戏改": ["游改"],
+    "国漫": ["国创", "国产动画"]
   };
 
   const SOURCE_LABELS = new Set(TAG_GROUPS["原作"]);
@@ -854,6 +1143,1185 @@
 
   let DATA = null;
   const els = {};
+
+    /* ============================================================
+   * 用户系统 / 详情页 / 评论 / 推荐 / App 提醒
+   * ============================================================ */
+  let sb = null;
+  let APP_READY = false;
+  let AUTH = { user: null, profile: null };
+  let USER = emptyUser();
+  let SITE_RATINGS = new Map();
+  let REC_SCORES = new Map();
+  let REC_HAS_SIGNAL = false;
+  let USER_LOAD_ERROR = "";
+  let DETAIL_ID = null;
+  let COMMENTS = [];
+  let COMMENT_LIKES = new Set();
+  let COMMENTS_FOR = null;
+  let REPLY_TARGET = null;
+  let AUTH_TAB = "login";
+  let AUTH_MESSAGE = "";
+  let USER_DRAWER_TAB = "recommend";
+  let _localNotificationsPromise = null;
+  const PREF_ROLES = new Set(["导演", "总导演", "系列导演", "系列构成", "角色设计", "角色原案", "音乐"]);
+
+  function emptyUser() {
+    return {
+      ratings: new Map(),
+      favorites: new Set(),
+      likes: new Set(),
+      history: new Map(),
+      reminders: new Map()
+    };
+  }
+
+  function isNativeApp() {
+    const c = window.Capacitor;
+    if (!c) return false;
+    try {
+      if (typeof c.isNativePlatform === "function") return !!c.isNativePlatform();
+      if (typeof c.getPlatform === "function") return c.getPlatform() !== "web";
+    } catch (e) { /* ignore */ }
+    return !!(c.PluginHeaders || c.nativePromise);
+  }
+
+  function linkTargetAttrs() {
+    return isNativeApp() ? "" : ' target="_blank" rel="noopener"';
+  }
+
+  function getSiteRating(it) {
+    return SITE_RATINGS.get(Number(it.id)) || null;
+  }
+
+  function initSupabase() {
+    const cfg = window.APP_CONFIG || {};
+    if (!window.supabase || !cfg.SUPABASE_URL || !cfg.SUPABASE_ANON_KEY) return;
+    try {
+      sb = window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_ANON_KEY);
+    } catch (e) {
+      console.warn("Supabase 初始化失败", e);
+      sb = null;
+    }
+  }
+
+  function openAppDownload() {
+    const cfg = window.APP_CONFIG || {};
+    const url = (cfg.APP_DOWNLOAD_URL || "").trim();
+    if (!url) {
+      alert("APP 下载地址尚未配置，请在 supabase-config.js 的 APP_DOWNLOAD_URL 填入下载链接。");
+      return;
+    }
+    window.open(url, "_blank", "noopener");
+  }
+
+  async function refreshSiteRatings() {
+    if (!sb) return;
+    const { data, error } = await sb.from("anime_rating_summary").select("*");
+    if (error) {
+      console.warn("读取本站评分失败", error.message);
+      return;
+    }
+    SITE_RATINGS = new Map((data || []).map(row => [
+      Number(row.anime_id),
+      { avg: Number(row.avg_rating) || 0, count: Number(row.rating_count) || 0 }
+    ]));
+  }
+
+  function syncSortButtons() {
+    document.querySelectorAll(".sort-group button").forEach(b => {
+      b.classList.toggle("active", b.dataset.sort === state.sort);
+    });
+  }
+
+  function syncRecommendSortVisibility() {
+    if (!els.recommendSortBtn) return;
+    const show = !!AUTH.user;
+    els.recommendSortBtn.hidden = !show;
+    if (!show && state.sort === "recommend") {
+      state.sort = "date";
+      syncSortButtons();
+    }
+  }
+
+  function getDisplayName() {
+    if (AUTH.profile && AUTH.profile.display_name) return AUTH.profile.display_name;
+    if (AUTH.user) {
+      return (AUTH.user.user_metadata && AUTH.user.user_metadata.display_name)
+        || (AUTH.user.email ? AUTH.user.email.split("@")[0] : "用户");
+    }
+    return "用户";
+  }
+
+  function renderUserButton() {
+    if (!els.userToggle) return;
+    els.userToggle.textContent = AUTH.user ? `👤 ${getDisplayName()}` : "👤 登录";
+  }
+
+  function translateAuthError(message) {
+    const m = String(message || "");
+    if (m.toLowerCase().includes("duplicate") || m.includes("profiles_display_name_unique")) {
+      return "昵称已被使用";
+    }
+    const map = {
+      "Invalid login credentials": "邮箱/昵称或密码错误",
+      "Email not confirmed": "邮箱还没验证，请先查收确认邮件",
+      "User already registered": "这个邮箱已经注册过了",
+      "Password should be at least 6 characters": "密码至少 6 位",
+      "Signup requires a valid password": "请输入密码",
+      "Unable to validate email address: invalid format": "邮箱格式不正确",
+      "Database error saving new user": "注册失败（昵称可能已被使用）"
+    };
+    return map[m] || m || "操作失败";
+  }
+
+  async function signInWithNickname(identifier, password) {
+    const { data, error } = await sb.functions.invoke("login", {
+      body: { identifier, password }
+    });
+    if (error) {
+      const status = error.context && error.context.status;
+      if (status === 401) return { error: { message: "昵称或密码错误" } };
+      return {
+        error: {
+          message: "昵称登录失败：" + (error.message || "请确认已部署 login Edge Function")
+        }
+      };
+    }
+    if (!data || data.error) {
+      return { error: { message: (data && data.error) || "昵称或密码错误" } };
+    }
+    const res = await sb.auth.setSession({
+      access_token: data.access_token,
+      refresh_token: data.refresh_token
+    });
+    return { error: res.error };
+  }
+
+  async function loadProfile() {
+    if (!sb || !AUTH.user) return;
+    const { data, error } = await sb.from("profiles")
+      .select("display_name, avatar_url")
+      .eq("id", AUTH.user.id)
+      .maybeSingle();
+    if (!error && data) {
+      AUTH.profile = data;
+      return;
+    }
+    const fallback = (AUTH.user.user_metadata && AUTH.user.user_metadata.display_name)
+      || (AUTH.user.email ? AUTH.user.email.split("@")[0] : "用户");
+    const { data: inserted } = await sb.from("profiles")
+      .upsert({ id: AUTH.user.id, display_name: fallback }, { onConflict: "id" })
+      .select("display_name, avatar_url")
+      .maybeSingle();
+    AUTH.profile = inserted || { display_name: fallback, avatar_url: "" };
+  }
+
+  async function loadUserData() {
+    if (!sb || !AUTH.user) return;
+    const uid = AUTH.user.id;
+    USER = emptyUser();
+    USER_LOAD_ERROR = "";
+    const errors = [];
+    const [ratingsRes, favoritesRes, likesRes, historyRes, remindersRes] = await Promise.all([
+      sb.from("ratings").select("anime_id, rating").eq("user_id", uid),
+      sb.from("favorites").select("anime_id").eq("user_id", uid),
+      sb.from("likes").select("anime_id").eq("user_id", uid),
+      sb.from("history").select("anime_id, viewed_at").eq("user_id", uid)
+        .order("viewed_at", { ascending: false }).limit(200),
+      sb.from("reminders").select("anime_id, anime_title, remind_at, notified_at").eq("user_id", uid)
+    ]);
+    if (ratingsRes.error) errors.push("评分");
+    else (ratingsRes.data || []).forEach(row => USER.ratings.set(Number(row.anime_id), Number(row.rating)));
+    if (favoritesRes.error) errors.push("收藏");
+    else (favoritesRes.data || []).forEach(row => USER.favorites.add(Number(row.anime_id)));
+    if (likesRes.error) errors.push("喜欢");
+    else (likesRes.data || []).forEach(row => USER.likes.add(Number(row.anime_id)));
+    if (historyRes.error) errors.push("历史");
+    else (historyRes.data || []).forEach(row => USER.history.set(Number(row.anime_id), row.viewed_at));
+    if (remindersRes.error) errors.push("提醒");
+    else (remindersRes.data || []).forEach(row => USER.reminders.set(Number(row.anime_id), row));
+    if (errors.length) USER_LOAD_ERROR = `用户数据加载失败：${errors.join("、")}`;
+    computeRecommendations();
+    syncLocalReminders();
+  }
+
+  async function handleAuthChange(session) {
+    const user = session && session.user ? session.user : null;
+    if (user) {
+      AUTH.user = user;
+      await loadProfile();
+      await loadUserData();
+    } else {
+      AUTH.user = null;
+      AUTH.profile = null;
+      USER = emptyUser();
+      REC_SCORES = new Map();
+      REC_HAS_SIGNAL = false;
+      USER_LOAD_ERROR = "";
+      COMMENTS = [];
+      COMMENT_LIKES = new Set();
+      REPLY_TARGET = null;
+      AUTH_MESSAGE = "";
+      AUTH_TAB = "login";
+    }
+    if (!APP_READY) return;
+    renderUserButton();
+    syncRecommendSortVisibility();
+    if (DATA && DETAIL_ID) {
+      const it = DATA.byId.get(Number(DETAIL_ID));
+      if (it) {
+        updateDetailActions(it);
+        if (AUTH.user) recordHistory(it);
+      }
+      if (COMMENTS_FOR === Number(DETAIL_ID)) loadComments(DETAIL_ID);
+    } else if (DATA) {
+      applyFilters();
+    }
+    if (els.userDrawer && els.userDrawer.classList.contains("open")) {
+      renderUserDrawerContent();
+    }
+  }
+
+  async function initAuth() {
+    if (!sb) return;
+    try {
+      const { data } = await sb.auth.getSession();
+      await handleAuthChange(data.session);
+    } catch (e) {
+      console.warn("读取登录状态失败", e);
+    }
+    sb.auth.onAuthStateChange((event, session) => {
+      if (event === "INITIAL_SESSION" || event === "TOKEN_REFRESHED") return;
+      setTimeout(() => { handleAuthChange(session); }, 0);
+    });
+  }
+
+  function openUserDrawer() {
+    renderUserDrawerContent();
+    els.userMask.classList.add("open");
+    els.userDrawer.classList.add("open");
+    els.userDrawer.scrollTop = 0;
+  }
+
+  function closeUserDrawer() {
+    els.userMask.classList.remove("open");
+    els.userDrawer.classList.remove("open");
+  }
+
+  function authFormHtml() {
+    const isLogin = AUTH_TAB === "login";
+    return `<div class="auth-tabs">
+      <button type="button" class="${isLogin ? "active" : ""}" data-auth-tab="login">登录</button>
+      <button type="button" class="${!isLogin ? "active" : ""}" data-auth-tab="register">注册</button>
+    </div>
+    <form id="authForm" class="auth-form">
+      <label>${isLogin ? "邮箱 / 昵称" : "邮箱"}
+        <input id="authEmail" type="${isLogin ? "text" : "email"}"
+          autocomplete="${isLogin ? "username" : "email"}" required>
+      </label>
+      <label>密码<input id="authPassword" type="password"
+        autocomplete="${isLogin ? "current-password" : "new-password"}" minlength="6" required></label>
+      ${isLogin ? "" : `<label>昵称（唯一，显示在评论里）<input id="authDisplayName" maxlength="20" required></label>`}
+      <button type="submit" class="primary-btn">${isLogin ? "登录" : "注册"}</button>
+      <p class="auth-message">${esc(AUTH_MESSAGE)}</p>
+    </form>`;
+  }
+
+  function formatShortTime(iso) {
+    if (!iso) return "";
+    const d = new Date(iso);
+    if (isNaN(d.getTime())) return "";
+    return d.toLocaleString("zh-CN", {
+      month: "2-digit", day: "2-digit", hour: "2-digit", minute: "2-digit"
+    });
+  }
+
+  function userItemHtml(it, meta) {
+    const cover = it.cover_url
+      ? `<img src="${esc(it.cover_url)}" alt="" loading="lazy" onerror="this.style.display='none'">`
+      : "";
+    return `<a class="user-item" href="NewBangumi.html?id=${encodeURIComponent(it.id)}"${linkTargetAttrs()}>
+      <span class="user-item-cover">${cover}</span>
+      <span class="user-item-main">
+        <b>${esc(it._d.display)}</b>
+        <span>${esc(meta || "")}</span>
+      </span>
+    </a>`;
+  }
+
+  function recommendedItems(limit) {
+    if (!DATA) return [];
+    const interacted = id => USER.favorites.has(id) || USER.likes.has(id)
+      || USER.ratings.has(id) || USER.history.has(id);
+    return DATA.items
+      .filter(it => !interacted(Number(it.id)))
+      .slice()
+      .sort((a, b) => {
+        const sa = REC_SCORES.get(Number(a.id)) || 0;
+        const sb2 = REC_SCORES.get(Number(b.id)) || 0;
+        return (sb2 - sa)
+          || ((b.bangumi_wish || 0) - (a.bangumi_wish || 0))
+          || compareDate(a, b);
+      })
+      .slice(0, limit);
+  }
+
+  function renderUserTabContent(tab) {
+    if (!DATA) return "";
+    if (tab === "recommend") {
+      const recs = recommendedItems(6);
+      const tip = REC_HAS_SIGNAL
+        ? "根据你的收藏、喜欢、评分和浏览历史生成。"
+        : "还没有足够的个人数据，先按 Bangumi「想看」人数推荐。";
+      if (!recs.length) return `<p class="synopsis muted">暂无推荐。</p>`;
+      return `<p class="auth-message">${esc(tip)}</p>`
+        + recs.map(it => userItemHtml(it, (it.genres || []).slice(0, 3).join(" / "))).join("");
+    }
+    if (tab === "favorites") {
+      const list = DATA.items.filter(it => USER.favorites.has(Number(it.id)));
+      return list.length
+        ? list.map(it => userItemHtml(it, it.source_type || "")).join("")
+        : `<p class="synopsis muted">还没有收藏。</p>`;
+    }
+    if (tab === "ratings") {
+      const list = DATA.items.filter(it => USER.ratings.has(Number(it.id)));
+      return list.length
+        ? list.map(it => {
+            const r = Number(USER.ratings.get(Number(it.id))) || 0;
+            return userItemHtml(it, `我的评分：${"★".repeat(r)}${"☆".repeat(Math.max(0, 5 - r))}`);
+          }).join("")
+        : `<p class="synopsis muted">还没有评分。</p>`;
+    }
+    if (tab === "likes") {
+      const list = DATA.items.filter(it => USER.likes.has(Number(it.id)));
+      return list.length
+        ? list.map(it => userItemHtml(it, it.source_type || "")).join("")
+        : `<p class="synopsis muted">还没有喜欢的番剧。</p>`;
+    }
+    if (tab === "history") {
+      const rows = [...USER.history.entries()]
+        .map(([id, ts]) => ({ it: DATA.byId.get(Number(id)), ts }))
+        .filter(x => x.it)
+        .sort((a, b) => new Date(b.ts) - new Date(a.ts));
+      return rows.length
+        ? rows.map(x => userItemHtml(x.it, `浏览于 ${formatShortTime(x.ts)}`)).join("")
+        : `<p class="synopsis muted">还没有浏览记录。</p>`;
+    }
+    if (tab === "reminders") {
+      const rows = [...USER.reminders.entries()]
+        .map(([id, r]) => ({ it: DATA.byId.get(Number(id)), r }))
+        .filter(x => x.it);
+      return rows.length
+        ? rows.map(x => userItemHtml(x.it, `提醒：${formatShortTime(x.r.remind_at)}`)).join("")
+        : `<p class="synopsis muted">还没有设置开播提醒。</p>`;
+    }
+    return "";
+  }
+
+  function renderUserDrawerContent() {
+    if (!els.userDrawerContent) return;
+    if (!sb) {
+      els.userDrawerContent.innerHTML = `<p class="synopsis muted">未配置 Supabase（缺少 supabase-config.js 或 SDK 加载失败），用户系统不可用。</p>`;
+      return;
+    }
+    if (!AUTH.user) {
+      els.userDrawerContent.innerHTML = authFormHtml();
+      return;
+    }
+    const tabs = [
+      ["recommend", "推荐"],
+      ["favorites", "收藏"],
+      ["ratings", "评分"],
+      ["likes", "喜欢"],
+      ["history", "历史"]
+    ];
+    if (isNativeApp()) tabs.push(["reminders", "开播提醒"]);
+    if (!tabs.some(t => t[0] === USER_DRAWER_TAB)) USER_DRAWER_TAB = "recommend";
+    const name = getDisplayName();
+    const avatarUrl = (AUTH.profile && AUTH.profile.avatar_url) || "";
+    const avatarHtml = avatarUrl
+      ? `<img src="${esc(avatarUrl)}" alt="" onerror="this.style.display='none'">`
+      : esc(name.slice(0, 1).toUpperCase());
+
+    els.userDrawerContent.innerHTML = `
+      <div class="user-profile-card">
+        <div class="user-avatar">${avatarHtml}</div>
+        <div class="user-profile-main">
+          <b>${esc(name)}</b>
+          <span>${esc(AUTH.user.email || "")}</span>
+        </div>
+        <div class="user-profile-actions">
+          <button type="button" class="mini-btn" data-user-action="avatar">换头像</button>
+          <button type="button" class="mini-btn" data-user-action="rename">改名</button>
+          <button type="button" class="mini-btn" data-user-action="logout">退出</button>
+        </div>
+      </div>
+      <input type="file" id="avatarFile" accept="image/*" hidden>
+      ${USER_LOAD_ERROR ? `<p class="auth-message">${esc(USER_LOAD_ERROR)}</p>` : ""}
+      <div class="user-stats">收藏 ${USER.favorites.size} · 喜欢 ${USER.likes.size} · 评分 ${USER.ratings.size} · 历史 ${USER.history.size}</div>
+      <div class="user-tabs">
+        ${tabs.map(([k, label]) => `<button type="button" class="user-tab ${USER_DRAWER_TAB === k ? "active" : ""}" data-user-tab="${k}">${label}</button>`).join("")}
+      </div>
+      <div class="user-tab-content">${renderUserTabContent(USER_DRAWER_TAB)}</div>`;
+  }
+
+  function setAuthMessage(text) {
+    AUTH_MESSAGE = text;
+    const el = document.querySelector("#authForm .auth-message");
+    if (el) el.textContent = text;
+  }
+
+  async function onUserDrawerSubmit(e) {
+    if (!e.target || e.target.id !== "authForm") return;
+    e.preventDefault();
+    if (!sb) return;
+    const emailEl = document.getElementById("authEmail");
+    const passwordEl = document.getElementById("authPassword");
+    const nameEl = document.getElementById("authDisplayName");
+    const identifier = (emailEl && emailEl.value || "").trim();
+    const password = passwordEl ? passwordEl.value : "";
+    const displayName = nameEl ? nameEl.value.trim() : "";
+    const submitBtn = e.target.querySelector('button[type="submit"]');
+    const fail = (msg) => {
+      setAuthMessage(msg);
+      if (submitBtn) submitBtn.disabled = false;
+    };
+    if (submitBtn) submitBtn.disabled = true;
+    setAuthMessage("请稍候…");
+
+    try {
+      if (AUTH_TAB === "login") {
+        const result = identifier.includes("@")
+          ? await sb.auth.signInWithPassword({ email: identifier, password })
+          : await signInWithNickname(identifier, password);
+        if (result.error) fail(translateAuthError(result.error.message));
+      } else {
+        if (!displayName) { fail("请输入昵称"); return; }
+        if (displayName.includes("@")) { fail("昵称不能包含 @"); return; }
+
+        const { data: existing, error: checkError } = await sb.from("profiles")
+          .select("id")
+          .ilike("display_name", displayName)
+          .limit(1);
+        if (checkError) { fail("检查昵称失败：" + checkError.message); return; }
+        if (existing && existing.length) { fail("昵称已被使用，请换一个"); return; }
+
+        const { data, error } = await sb.auth.signUp({
+          email: identifier,
+          password,
+          options: { data: { display_name: displayName || identifier.split("@")[0] } }
+        });
+        if (error) { fail(translateAuthError(error.message)); return; }
+        if (!data.session) {
+          AUTH_TAB = "login";
+          AUTH_MESSAGE = "注册成功，请到邮箱点击确认链接后再登录。";
+          renderUserDrawerContent();
+        }
+      }
+    } catch (err) {
+      fail("请求失败：" + (err && err.message ? err.message : err));
+    }
+  }
+
+  async function logoutUser() {
+    if (!sb) return;
+    const ln = await getLocalNotifications();
+    if (ln) {
+      const notifications = [...USER.reminders.keys()].map(id => ({ id: localNotificationId(id) }));
+      if (notifications.length) {
+        try { await ln.cancel({ notifications }); } catch (e) { /* ignore */ }
+      }
+    }
+    await sb.auth.signOut();
+  }
+
+  async function onUserDrawerClick(e) {
+    const authTab = e.target.closest("[data-auth-tab]");
+    if (authTab) {
+      AUTH_TAB = authTab.dataset.authTab;
+      AUTH_MESSAGE = "";
+      renderUserDrawerContent();
+      return;
+    }
+    const userTab = e.target.closest("[data-user-tab]");
+    if (userTab) {
+      USER_DRAWER_TAB = userTab.dataset.userTab;
+      renderUserDrawerContent();
+      return;
+    }
+    const action = e.target.closest("[data-user-action]");
+    if (!action) return;
+    const actionName = action.dataset.userAction;
+
+    if (actionName === "logout") {
+      await logoutUser();
+    } else if (actionName === "avatar") {
+      const input = document.getElementById("avatarFile");
+      if (input) input.click();
+    } else if (actionName === "rename") {
+      if (!sb || !AUTH.user) return;
+      const next = window.prompt("新的昵称（最多 20 字）", getDisplayName());
+      if (!next) return;
+      const name = next.trim().slice(0, 20);
+      if (!name) return;
+      if (name.includes("@")) { alert("昵称不能包含 @"); return; }
+      const { error } = await sb.from("profiles")
+        .update({ display_name: name })
+        .eq("id", AUTH.user.id);
+      if (error) {
+        const dup = error.code === "23505" || /duplicate/i.test(error.message || "");
+        alert("修改失败：" + (dup ? "昵称已被使用" : error.message));
+        return;
+      }
+      AUTH.profile = { ...(AUTH.profile || {}), display_name: name };
+      renderUserButton();
+      renderUserDrawerContent();
+    }
+  }
+
+  async function onUserDrawerChange(e) {
+    if (!e.target || e.target.id !== "avatarFile") return;
+    if (!sb || !AUTH.user) return;
+    const file = e.target.files && e.target.files[0];
+    e.target.value = "";
+    if (!file) return;
+    if (!file.type.startsWith("image/")) { alert("请选择图片文件"); return; }
+    if (file.size > 3 * 1024 * 1024) { alert("头像图片不能超过 3MB"); return; }
+
+    const rawExt = (file.name.split(".").pop() || "jpg").toLowerCase();
+    const ext = rawExt.replace(/[^a-z0-9]/g, "").slice(0, 5) || "jpg";
+    const path = `${AUTH.user.id}/avatar-${Date.now()}.${ext}`;
+
+    const { error: uploadError } = await sb.storage.from("avatars").upload(path, file, {
+      cacheControl: "3600",
+      contentType: file.type,
+      upsert: false
+    });
+    if (uploadError) { alert("上传失败：" + uploadError.message); return; }
+
+    const { data: pub } = sb.storage.from("avatars").getPublicUrl(path);
+    const url = pub && pub.publicUrl ? pub.publicUrl : "";
+    const { error: updateError } = await sb.from("profiles")
+      .update({ avatar_url: url })
+      .eq("id", AUTH.user.id);
+    if (updateError) { alert("保存头像失败：" + updateError.message); return; }
+
+    AUTH.profile = { ...(AUTH.profile || {}), avatar_url: url };
+    renderUserDrawerContent();
+    if (DETAIL_ID) loadComments(DETAIL_ID);
+  }
+
+  function computeRecommendations() {
+    REC_SCORES = new Map();
+    REC_HAS_SIGNAL = false;
+    if (!DATA) return;
+    const prefGenres = new Map();
+    const prefStudios = new Map();
+    const prefStaff = new Map();
+    const add = (map, key, w) => {
+      if (!key) return;
+      map.set(key, (map.get(key) || 0) + w);
+    };
+    for (const it of DATA.items) {
+      const id = Number(it.id);
+      let w = 0;
+      if (USER.favorites.has(id)) w += 3;
+      if (USER.likes.has(id)) w += 2;
+      if (USER.ratings.has(id)) w += (Number(USER.ratings.get(id)) - 3) * 1.5;
+      if (USER.history.has(id)) w += 0.5;
+      if (USER.reminders.has(id)) w += 1;
+      if (!w) continue;
+      REC_HAS_SIGNAL = true;
+      for (const g of it.genres || []) add(prefGenres, g, w);
+      for (const s of splitStudios(it.studio)) add(prefStudios, s, w * 0.8);
+      for (const st of it.staff || []) {
+        if (!PREF_ROLES.has(st.role)) continue;
+        for (const n of st.names || []) add(prefStaff, n, w * 0.6);
+      }
+    }
+    for (const it of DATA.items) {
+      const id = Number(it.id);
+      let total = 0;
+      let count = 0;
+      for (const g of it.genres || []) { total += prefGenres.get(g) || 0; count++; }
+      for (const s of splitStudios(it.studio)) { total += prefStudios.get(s) || 0; count++; }
+      for (const st of it.staff || []) {
+        if (!PREF_ROLES.has(st.role)) continue;
+        for (const n of st.names || []) { total += prefStaff.get(n) || 0; count++; }
+      }
+      let score = count ? total / Math.sqrt(count) : 0;
+      if (USER.favorites.has(id) || USER.likes.has(id) || USER.ratings.has(id)) score -= 1000;
+      else if (USER.history.has(id)) score -= 500;
+      REC_SCORES.set(id, score);
+    }
+  }
+
+  function requireLogin() {
+    if (AUTH.user) return true;
+    openUserDrawer();
+    return false;
+  }
+
+  function refreshUserDrawerIfOpen() {
+    if (els.userDrawer && els.userDrawer.classList.contains("open")) {
+      renderUserDrawerContent();
+    }
+  }
+
+  async function toggleFavorite(it) {
+    if (!requireLogin()) return;
+    const id = Number(it.id);
+    const has = USER.favorites.has(id);
+    const query = has
+      ? sb.from("favorites").delete().eq("user_id", AUTH.user.id).eq("anime_id", id)
+      : sb.from("favorites").insert({ user_id: AUTH.user.id, anime_id: id });
+    const { error } = await query;
+    if (error) { alert("收藏操作失败：" + error.message); return; }
+    if (has) USER.favorites.delete(id); else USER.favorites.add(id);
+    computeRecommendations();
+    updateDetailActions(it);
+    refreshUserDrawerIfOpen();
+  }
+
+  async function toggleLike(it) {
+    if (!requireLogin()) return;
+    const id = Number(it.id);
+    const has = USER.likes.has(id);
+    const query = has
+      ? sb.from("likes").delete().eq("user_id", AUTH.user.id).eq("anime_id", id)
+      : sb.from("likes").insert({ user_id: AUTH.user.id, anime_id: id });
+    const { error } = await query;
+    if (error) { alert("喜欢操作失败：" + error.message); return; }
+    if (has) USER.likes.delete(id); else USER.likes.add(id);
+    computeRecommendations();
+    updateDetailActions(it);
+    refreshUserDrawerIfOpen();
+  }
+
+  async function setRating(it, value) {
+    if (!requireLogin()) return;
+    const id = Number(it.id);
+    const { error } = await sb.from("ratings").upsert(
+      { user_id: AUTH.user.id, anime_id: id, rating: value, updated_at: new Date().toISOString() },
+      { onConflict: "user_id,anime_id" }
+    );
+    if (error) { alert("评分失败：" + error.message); return; }
+    USER.ratings.set(id, value);
+    await refreshSiteRatings();
+    computeRecommendations();
+    updateDetailActions(it);
+    updateDetailInfo(it);
+    refreshUserDrawerIfOpen();
+  }
+
+  async function clearRating(it) {
+    if (!requireLogin()) return;
+    const id = Number(it.id);
+    const { error } = await sb.from("ratings").delete()
+      .eq("user_id", AUTH.user.id).eq("anime_id", id);
+    if (error) { alert("清除评分失败：" + error.message); return; }
+    USER.ratings.delete(id);
+    await refreshSiteRatings();
+    computeRecommendations();
+    updateDetailActions(it);
+    updateDetailInfo(it);
+    refreshUserDrawerIfOpen();
+  }
+
+  function recordHistory(it) {
+    if (!sb || !AUTH.user || !it) return;
+    const id = Number(it.id);
+    const now = new Date().toISOString();
+    USER.history.set(id, now);
+    sb.from("history").upsert(
+      { user_id: AUTH.user.id, anime_id: id, viewed_at: now },
+      { onConflict: "user_id,anime_id" }
+    ).then(({ error }) => {
+      if (error) console.warn("记录浏览历史失败", error.message);
+    });
+    computeRecommendations();
+    refreshUserDrawerIfOpen();
+  }
+
+  /* ---------- App 本地通知（仅 Capacitor App） ---------- */
+
+  function localNotificationId(animeId) {
+    return 100000 + (Math.abs(Number(animeId)) % 1900000000);
+  }
+
+  async function getLocalNotifications() {
+    if (!isNativeApp()) return null;
+    if (_localNotificationsPromise) return _localNotificationsPromise;
+    _localNotificationsPromise = (async () => {
+      const cap = window.Capacitor;
+      if (cap && cap.Plugins && cap.Plugins.LocalNotifications) {
+        return cap.Plugins.LocalNotifications;
+      }
+      if (cap && typeof cap.nativePromise === "function") {
+        const call = (method, opts) => cap.nativePromise("LocalNotifications", method, opts || {});
+        return {
+          checkPermissions: () => call("checkPermissions"),
+          requestPermissions: () => call("requestPermissions"),
+          schedule: (opts) => call("schedule", opts),
+          cancel: (opts) => call("cancel", opts)
+        };
+      }
+      try {
+        const mod = await import("https://esm.sh/@capacitor/local-notifications@7");
+        return mod.LocalNotifications || null;
+      } catch (e) {
+        console.warn("LocalNotifications 加载失败", e);
+        return null;
+      }
+    })();
+    return _localNotificationsPromise;
+  }
+
+  async function ensureNotificationPermission(ln) {
+    try {
+      let perm = await ln.checkPermissions();
+      if (!perm || perm.display !== "granted") perm = await ln.requestPermissions();
+      return !!perm && perm.display === "granted";
+    } catch (e) {
+      console.warn("检查通知权限失败", e);
+      return false;
+    }
+  }
+
+  function reminderTimeFor(it) {
+    if (!it.start_date || it.start_precision !== "day") return null;
+    const d = new Date(`${it.start_date}T09:00:00+09:00`);
+    if (isNaN(d.getTime()) || d.getTime() <= Date.now()) return null;
+    return d;
+  }
+
+  async function scheduleLocalReminder(it, at) {
+    const ln = await getLocalNotifications();
+    if (!ln) return { ok: false, reason: "本地通知插件不可用" };
+    const granted = await ensureNotificationPermission(ln);
+    if (!granted) return { ok: false, reason: "未获得通知权限" };
+    const id = localNotificationId(it.id);
+    try { await ln.cancel({ notifications: [{ id }] }); } catch (e) { /* ignore */ }
+    await ln.schedule({
+      notifications: [{
+        id,
+        title: `《${it.title_cn || it._d.display}》开播提醒`,
+        body: `${it.start_date || ""} 开播，记得来看`,
+        schedule: { at, allowWhileIdle: true },
+        extra: { animeId: Number(it.id) }
+      }]
+    });
+    return { ok: true };
+  }
+
+  async function cancelLocalReminder(animeId) {
+    const ln = await getLocalNotifications();
+    if (!ln) return;
+    try { await ln.cancel({ notifications: [{ id: localNotificationId(animeId) }] }); } catch (e) { /* ignore */ }
+  }
+
+  async function syncLocalReminders() {
+    if (!isNativeApp() || !AUTH.user || !DATA) return;
+    if (!USER.reminders.size) return;
+    const ln = await getLocalNotifications();
+    if (!ln) return;
+    let perm;
+    try { perm = await ln.checkPermissions(); } catch (e) { return; }
+    if (!perm || perm.display !== "granted") return;
+    for (const [id, r] of USER.reminders) {
+      const it = DATA.byId.get(Number(id));
+      if (!it) continue;
+      const at = new Date(r.remind_at);
+      if (isNaN(at.getTime()) || at.getTime() <= Date.now()) continue;
+      try { await scheduleLocalReminder(it, at); } catch (e) { console.warn(e); }
+    }
+  }
+
+  async function toggleReminder(it) {
+    if (!isNativeApp() || !requireLogin()) return;
+    const id = Number(it.id);
+    if (USER.reminders.has(id)) {
+      const { error } = await sb.from("reminders").delete()
+        .eq("user_id", AUTH.user.id).eq("anime_id", id);
+      if (error) { alert("取消提醒失败：" + error.message); return; }
+      USER.reminders.delete(id);
+      await cancelLocalReminder(id);
+    } else {
+      const at = reminderTimeFor(it);
+      if (!at) return;
+      const title = it.title_cn || it._d.display || "";
+      const { error } = await sb.from("reminders").upsert({
+        user_id: AUTH.user.id,
+        anime_id: id,
+        anime_title: title,
+        remind_at: at.toISOString(),
+        notified_at: null
+      }, { onConflict: "user_id,anime_id" });
+      if (error) { alert("设置提醒失败：" + error.message); return; }
+      USER.reminders.set(id, {
+        anime_id: id, anime_title: title,
+        remind_at: at.toISOString(), notified_at: null
+      });
+      const res = await scheduleLocalReminder(it, at);
+      if (!res.ok) alert("提醒已保存，但本地通知未开启：" + res.reason + "。请到系统设置里允许通知。");
+    }
+    updateDetailActions(it);
+    refreshUserDrawerIfOpen();
+  }
+
+  async function initNotificationTap() {
+    if (!isNativeApp()) return;
+    const ln = await getLocalNotifications();
+    if (!ln || typeof ln.addListener !== "function") return;
+    try {
+      ln.addListener("localNotificationActionPerformed", (event) => {
+        const id = event && event.notification && event.notification.extra
+          && event.notification.extra.animeId;
+        if (id) location.href = `NewBangumi.html?id=${encodeURIComponent(id)}`;
+      });
+    } catch (e) { console.warn(e); }
+  }
+
+  /* ---------- 详情页 ---------- */
+
+  function getDetailIdFromUrl() {
+    const raw = new URLSearchParams(location.search).get("id");
+    if (!raw) return null;
+    const id = Number(raw);
+    return Number.isFinite(id) ? id : null;
+  }
+
+  function detailInfoTableHtml(it) {
+    const rows = [
+      ["开播", esc(formatDate(it))],
+      ["形式", esc(FORMAT_CN[it.format] || it.format || "未知")],
+      ["原作", esc(it.source_type || "—")],
+      ["集数", it.episodes ? `${esc(it.episodes)} 话` : "未定"],
+      ["制作", esc(it.studio || "未知")],
+      ["官网", linkOrSlash(it.official_site, "动画官网")]
+    ];
+    return `<dl class="info-table">${rows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
+  }
+
+  function updateDetailInfo(it) {
+    const el = document.getElementById("detailInfo");
+    if (el) el.innerHTML = detailInfoTableHtml(it);
+  }
+
+  function detailActionsHtml(it) {
+    const id = Number(it.id);
+    const favorite = !!AUTH.user && USER.favorites.has(id);
+    const liked = !!AUTH.user && USER.likes.has(id);
+    const rating = AUTH.user ? (USER.ratings.get(id) || 0) : 0;
+    const parts = [];
+
+    parts.push(`<button type="button" class="action-btn ${favorite ? "active" : ""}" data-detail-action="favorite">${favorite ? "★ 已收藏" : "☆ 收藏"}</button>`);
+    parts.push(`<button type="button" class="action-btn ${liked ? "active" : ""}" data-detail-action="like">${liked ? "❤️ 已喜欢" : "🤍 喜欢"}</button>`);
+
+    const stars = [1, 2, 3, 4, 5].map(n =>
+      `<button type="button" class="rating-star ${rating >= n ? "on" : ""}" data-rating="${n}" aria-label="${n} 星">★</button>`
+    ).join("");
+    const site = getSiteRating(it);
+    const sitePct = site
+      ? Math.max(0, Math.min(100, (Number(site.avg) / 5) * 100))
+      : 0;
+    const siteTitle = site
+      ? `本站评分 ${Number(site.avg).toFixed(1)} / 5（${site.count} 人）`
+      : "暂无本站评分";
+    parts.push(`<span class="rating-box">本站评分
+      <span class="site-stars" title="${esc(siteTitle)}" aria-label="${esc(siteTitle)}">★★★★★<span class="site-stars-fill" style="width:${sitePct}%">★★★★★</span></span>
+    </span>`);
+    parts.push(`<span class="rating-box">我的评分
+      <span class="rating-stars">${stars}</span>
+      ${rating ? `<button type="button" class="comment-action" data-detail-action="clear-rating">清除</button>` : ""}
+    </span>`);
+
+    if (!AUTH.user) {
+      parts.push(`<span class="action-note">点击任意操作会自动弹出登录</span>`);
+    }
+
+    if (isNativeApp()) {
+      const remindAt = reminderTimeFor(it);
+      if (!remindAt) {
+        parts.push(`<span class="action-note">开播日期未定或已开播，暂不能设置提醒</span>`);
+      } else {
+        const has = !!AUTH.user && USER.reminders.has(id);
+        parts.push(`<button type="button" class="action-btn ${has ? "active" : ""}" data-detail-action="reminder">${has ? "⏰ 已设提醒" : "⏰ 开播提醒"}</button>`);
+      }
+    } else {
+      parts.push(`<button type="button" class="action-btn" data-detail-action="download-app">下载APP使用开播提醒</button>`);
+    }
+    return parts.join("");
+  }
+
+  function updateDetailActions(it) {
+    const el = document.getElementById("detailActions");
+    if (el) el.innerHTML = detailActionsHtml(it);
+  }
+
+  function renderDetailPage(id) {
+    const it = DATA.byId.get(Number(id));
+    if (!it) return;
+    const d = it._d;
+    const alts = [];
+    for (const t of [it.title_cn, it.title, it.title_romaji, it.title_english]) {
+      if (t && t !== d.display && !alts.includes(t)) alts.push(t);
+    }
+    const cover = it.cover_url
+      ? `<img src="${esc(it.cover_url)}" alt="" onerror="this.style.display='none'">`
+      : "";
+    els.detailPage.innerHTML = `
+      <a class="detail-back" href="NewBangumi.html">← 返回列表</a>
+      <div class="detail-top">
+        <div class="detail-cover-wrap">${cover}</div>
+        <div class="detail-head">
+          <h1>${esc(d.display)}</h1>
+          ${alts.length ? `<div class="detail-title-alt">${esc(alts.join(" · "))}</div>` : ""}
+          <div class="detail-sub">${esc([
+            formatDate(it),
+            FORMAT_CN[it.format] || it.format || "",
+            it.studio || "",
+            it.source_type || ""
+          ].filter(Boolean).join(" · "))}</div>
+          <div class="detail-actions" id="detailActions">${detailActionsHtml(it)}</div>
+        </div>
+      </div>
+      <div class="detail-body">
+        ${drawerHtml(it)}
+        <section class="detail-comments">
+          <div class="section-title">评论</div>
+          <div id="commentArea"><p class="synopsis muted">加载评论中…</p></div>
+        </section>
+      </div>`;
+  }
+
+  function enterDetailPage(id) {
+    const it = DATA.byId.get(Number(id));
+    if (!it) return;
+    document.body.classList.add("detail-mode");
+    if (els.layout) els.layout.hidden = true;
+    if (els.detailPage) els.detailPage.hidden = false;
+    DETAIL_ID = Number(id);
+    renderDetailPage(DETAIL_ID);
+    document.title = `${it._d.display} - 新番导视`;
+    recordHistory(it);
+    loadComments(DETAIL_ID);
+  }
+
+  /* ---------- 评论 ---------- */
+
+  function commentItemHtml(c, isReply) {
+    const cid = Number(c.id);
+    const liked = COMMENT_LIKES.has(cid);
+    const displayName = c.display_name || "用户";
+    const avatar = c.avatar_url
+      ? `<img src="${esc(c.avatar_url)}" alt="" onerror="this.style.display='none'">`
+      : esc(displayName.slice(0, 1).toUpperCase());
+    const replyTo = c.reply_to_name
+      ? `<span class="action-note">回复 @${esc(c.reply_to_name)}</span> `
+      : "";
+    return `<div class="comment-item ${isReply ? "reply" : ""}" data-comment-id="${cid}">
+      <div class="comment-row">
+        <div class="comment-avatar">${avatar}</div>
+        <div class="comment-main">
+          <div class="comment-head">
+            <b>${esc(displayName)}</b>
+            <span>${esc(formatShortTime(c.created_at))}</span>
+          </div>
+          <div class="comment-content">${replyTo}${esc(c.content)}</div>
+          <div class="comment-actions">
+            <button type="button" class="comment-action ${liked ? "active" : ""}" data-comment-like="${cid}">👍 ${Number(c.like_count) || 0}</button>
+            <button type="button" class="comment-action" data-comment-reply="${cid}" data-reply-name="${esc(displayName)}" data-root-id="${esc(c.parent_id || c.id)}">回复</button>
+          </div>
+        </div>
+      </div>
+    </div>`;
+  }
+
+  function rootCommentHtml(c, replies) {
+    const replyHtml = (replies || []).map(r => commentItemHtml(r, true)).join("");
+    return `<div class="comment-block">
+      ${commentItemHtml(c, false)}
+      ${replyHtml ? `<div class="comment-replies">${replyHtml}</div>` : ""}
+    </div>`;
+  }
+
+  function commentFormHtml() {
+    const banner = REPLY_TARGET
+      ? `<div class="reply-banner">回复 @${esc(REPLY_TARGET.name)} <button type="button" data-comment-reply-cancel>取消</button></div>`
+      : "";
+    const readonly = AUTH.user ? "" : ' readonly data-login-required="1"';
+    const placeholder = AUTH.user ? "说点什么…" : "登录后发表评论（点击这里登录）";
+    const submitLabel = AUTH.user ? "发表" : "登录后发表";
+    return `<form class="comment-form" id="commentForm">
+      ${banner}
+      <textarea id="commentInput" maxlength="1000" placeholder="${placeholder}"${readonly}></textarea>
+      <div class="comment-form-row">
+        <span>最多 1000 字</span>
+        <button type="submit" class="primary-btn">${submitLabel}</button>
+      </div>
+    </form>`;
+  }
+
+  function renderComments() {
+    const area = document.getElementById("commentArea");
+    if (!area || COMMENTS_FOR !== Number(DETAIL_ID)) return;
+    const draft = document.getElementById("commentInput")
+      ? document.getElementById("commentInput").value
+      : "";
+    const roots = COMMENTS.filter(c => !c.parent_id);
+    const repliesByRoot = new Map();
+    for (const c of COMMENTS) {
+      if (!c.parent_id) continue;
+      const key = Number(c.parent_id);
+      if (!repliesByRoot.has(key)) repliesByRoot.set(key, []);
+      repliesByRoot.get(key).push(c);
+    }
+    const hot = roots.filter(c => Number(c.like_count) > 0)
+      .sort((a, b) => (Number(b.like_count) - Number(a.like_count))
+        || (new Date(a.created_at) - new Date(b.created_at)))
+      .slice(0, 3);
+    let html = "";
+    if (hot.length) {
+      html += `<div class="hot-comments">
+        <div class="hot-title">🔥 热评</div>
+        ${hot.map(c => `<div class="hot-comment">
+          <p>${esc(c.content)}</p>
+          <span>👍 ${Number(c.like_count) || 0} · ${esc(c.display_name || "用户")}</span>
+        </div>`).join("")}
+      </div>`;
+    }
+    html += commentFormHtml();
+    if (!roots.length) {
+      html += `<p class="synopsis muted">还没有评论，来写第一条吧。</p>`;
+    } else {
+      roots.sort((a, b) => new Date(b.created_at) - new Date(a.created_at));
+      html += `<div class="comment-list">${roots.map(c => rootCommentHtml(c, repliesByRoot.get(Number(c.id)) || [])).join("")}</div>`;
+    }
+    area.innerHTML = html;
+    const input = document.getElementById("commentInput");
+    if (input && draft) input.value = draft;
+  }
+
+  async function loadComments(itemId) {
+    COMMENTS_FOR = Number(itemId);
+    const area = document.getElementById("commentArea");
+    if (!sb) {
+      if (area) area.innerHTML = `<p class="synopsis muted">评论功能需要配置 Supabase（supabase-config.js）。</p>`;
+      return;
+    }
+    const { data, error } = await sb.from("comment_feed")
+      .select("*")
+      .eq("anime_id", Number(itemId))
+      .order("created_at", { ascending: true });
+    if (error) {
+      if (area) area.innerHTML = `<p class="synopsis muted">加载评论失败：${esc(error.message)}</p>`;
+      COMMENTS = [];
+      COMMENT_LIKES = new Set();
+      return;
+    }
+    COMMENTS = data || [];
+    if (AUTH.user && COMMENTS.length) {
+      const ids = COMMENTS.map(c => c.id);
+      const { data: likes } = await sb.from("comment_likes")
+        .select("comment_id")
+        .in("comment_id", ids);
+      COMMENT_LIKES = new Set((likes || []).map(row => Number(row.comment_id)));
+    } else {
+      COMMENT_LIKES = new Set();
+    }
+    if (COMMENTS_FOR === Number(DETAIL_ID)) renderComments();
+  }
+
+  async function submitComment() {
+    if (!sb) return;
+    if (!AUTH.user) { openUserDrawer(); return; }
+    const input = document.getElementById("commentInput");
+    const content = (input && input.value || "").trim();
+    if (!content) return;
+    if (content.length > 1000) { alert("评论最多 1000 字"); return; }
+    const row = {
+      anime_id: Number(DETAIL_ID),
+      user_id: AUTH.user.id,
+      content,
+      parent_id: REPLY_TARGET ? Number(REPLY_TARGET.rootId) : null,
+      reply_to_name: REPLY_TARGET ? REPLY_TARGET.name : null
+    };
+    const { error } = await sb.from("comments").insert(row);
+    if (error) { alert("发表失败：" + error.message); return; }
+    REPLY_TARGET = null;
+    if (input) input.value = "";
+    await loadComments(DETAIL_ID);
+  }
+
+  async function toggleCommentLike(commentId) {
+    if (!sb) return;
+    if (!AUTH.user) { openUserDrawer(); return; }
+    const cid = Number(commentId);
+    const has = COMMENT_LIKES.has(cid);
+    const query = has
+      ? sb.from("comment_likes").delete().eq("user_id", AUTH.user.id).eq("comment_id", cid)
+      : sb.from("comment_likes").insert({ comment_id: cid, user_id: AUTH.user.id });
+    const { error } = await query;
+    if (error) { alert("操作失败：" + error.message); return; }
+    await loadComments(DETAIL_ID);
+  }
+
+  async function onDetailClick(e) {
+    const loginInput = e.target.closest("#commentInput[data-login-required]");
+    if (loginInput) {
+      e.preventDefault();
+      openUserDrawer();
+      return;
+    }
+    const it = DETAIL_ID ? DATA.byId.get(Number(DETAIL_ID)) : null;
+    const action = e.target.closest("[data-detail-action]");
+    if (action) {
+      const name = action.dataset.detailAction;
+      if (name === "login") { openUserDrawer(); return; }
+      if (name === "download-app") { openAppDownload(); return; }
+      if (!it) return;
+      if (!requireLogin()) return;
+      if (name === "favorite") { await toggleFavorite(it); return; }
+      if (name === "like") { await toggleLike(it); return; }
+      if (name === "clear-rating") { await clearRating(it); return; }
+      if (name === "reminder") { await toggleReminder(it); return; }
+    }
+    const ratingBtn = e.target.closest("[data-rating]");
+    if (ratingBtn) {
+      if (!it) return;
+      if (!requireLogin()) return;
+      await setRating(it, Number(ratingBtn.dataset.rating));
+      return;
+    }
+    const likeBtn = e.target.closest("[data-comment-like]");
+    if (likeBtn) { await toggleCommentLike(likeBtn.dataset.commentLike); return; }
+    const replyBtn = e.target.closest("[data-comment-reply]");
+    if (replyBtn) {
+      if (!requireLogin()) return;
+      REPLY_TARGET = {
+        rootId: Number(replyBtn.dataset.rootId),
+        name: replyBtn.dataset.replyName || "用户"
+      };
+      renderComments();
+      const input = document.getElementById("commentInput");
+      if (input) input.focus();
+      return;
+    }
+    const cancelReply = e.target.closest("[data-comment-reply-cancel]");
+    if (cancelReply) {
+      REPLY_TARGET = null;
+      renderComments();
+    }
+  }
+
+  function onDetailSubmit(e) {
+    if (e.target && e.target.id === "commentForm") {
+      e.preventDefault();
+      submitComment();
+    }
+  }
 
   function esc(value) {
     return String(value ?? "").replace(/[&<>"']/g, ch => ({
@@ -1054,19 +2522,30 @@
     for (let i = 0; i < ka.length; i++) {
       if (ka[i] !== kb[i]) return ka[i] - kb[i];
     }
-    return (b.popularity || 0) - (a.popularity || 0);
+    return (b.bangumi_wish || 0) - (a.bangumi_wish || 0)
+      || (b.popularity || 0) - (a.popularity || 0);
   }
 
   function sortItems(list) {
-    if (state.sort === "popularity") {
-      list.sort((a, b) => (b.popularity || 0) - (a.popularity || 0) || compareDate(a, b));
+    if (state.sort === "wish") {
+      list.sort((a, b) =>
+        (b.bangumi_wish || 0) - (a.bangumi_wish || 0) || compareDate(a, b));
     } else if (state.sort === "score") {
       list.sort((a, b) => {
-        const sa = a.average_score, sb = b.average_score;
-        if (sa == null && sb == null) return compareDate(a, b);
-        if (sa == null) return 1;
-        if (sb == null) return -1;
-        return sb - sa || compareDate(a, b);
+        const ra = getSiteRating(a);
+        const rb = getSiteRating(b);
+        if (!ra && !rb) return compareDate(a, b);
+        if (!ra) return 1;
+        if (!rb) return -1;
+        return (rb.avg - ra.avg) || (rb.count - ra.count) || compareDate(a, b);
+      });
+    } else if (state.sort === "recommend") {
+      list.sort((a, b) => {
+        const sa = REC_SCORES.get(Number(a.id)) || 0;
+        const sb2 = REC_SCORES.get(Number(b.id)) || 0;
+        return (sb2 - sa)
+          || ((b.bangumi_wish || 0) - (a.bangumi_wish || 0))
+          || compareDate(a, b);
       });
     } else {
       list.sort(compareDate);
@@ -1087,9 +2566,11 @@
     const cover = it.cover_url
       ? `<img src="${esc(it.cover_url)}" alt="" loading="lazy" onerror="this.style.display='none'">`
       : "";
+    const site = getSiteRating(it);
+    const siteHtml = site ? `<span>★ ${esc(site.avg.toFixed(1))}</span>` : "";
 
     return `
-      <article class="card" data-id="${esc(it.id)}">
+      <a class="card" href="NewBangumi.html?id=${encodeURIComponent(it.id)}"${linkTargetAttrs()} data-id="${esc(it.id)}">
         <div class="card-cover">
           <div class="cover-placeholder"></div>
           ${cover}
@@ -1105,9 +2586,10 @@
           </div>
           <div class="card-footer">
             <span>📺 ${esc(eps)}</span>
+            ${siteHtml}
           </div>
         </div>
-      </article>`;
+      </a>`;
   }
 
   function renderCards(list) {
@@ -1242,19 +2724,7 @@
         </details>`;
     }
 
-    const score = it.average_score != null ? `${(it.average_score / 10).toFixed(1)} / 10` : "暂无";
-    const infoRows = [
-      ["开播", esc(formatDate(it))],
-      ["形式", esc(FORMAT_CN[it.format] || it.format || "未知")],
-      ["原作", esc(it.source_type || "—")],
-      ["集数", it.episodes ? `${esc(it.episodes)} 话` : "未定"],
-      ["制作", esc(it.studio || "未知")],
-      ["官网", linkOrSlash(it.official_site, "动画官网")],
-      ["热度", it.popularity != null ? esc(it.popularity) : "—"],
-      ["评分", esc(score)]
-    ];
-    const infoHtml = `<dl class="info-table">${infoRows.map(([k, v]) => `<dt>${k}</dt><dd>${v}</dd>`).join("")}</dl>`;
-
+    const infoHtml = detailInfoTableHtml(it);
     const isChinese = String(it.country || "").trim().toUpperCase() === "CN";
     const officialPvs = asPvList(it.pv_official);
     const rawPvs = asPvList(it.pv_bilibili);
@@ -1294,27 +2764,35 @@
     }
 
     return `
-      <section>
-        <div class="section-title">简介</div>
-        ${summaryBlock}
-      </section>
-      <section>
-        <div class="section-title">制作信息</div>
-        ${infoHtml}
-      </section>
-      <section>
-        <div class="section-title">动画PV</div>
-        ${pvHtml}
-      </section>
-      <section>
-        <div class="section-title">制作阵容</div>
-        ${staffHtml}
-      </section>
-      <section>
-        <div class="section-title">主要声优</div>
-        ${castHtml}
-      </section>
-      ${tagsSection}`;
+      <div class="detail-columns">
+        <div class="detail-col-left">
+          <section>
+            <div class="section-title">简介</div>
+            ${summaryBlock}
+          </section>
+          ${tagsSection}
+        </div>
+        <div class="detail-col-mid">
+          <section>
+            <div class="section-title">制作信息</div>
+            <div id="detailInfo">${infoHtml}</div>
+          </section>
+          <section>
+            <div class="section-title">制作阵容</div>
+            ${staffHtml}
+          </section>
+        </div>
+        <div class="detail-col-right">
+          <section>
+            <div class="section-title">主要声优</div>
+            ${castHtml}
+          </section>
+          <section>
+            <div class="section-title">动画PV</div>
+            ${pvHtml}
+          </section>
+        </div>
+      </div>`;
   }
 
     function openDrawer(id) {
@@ -1380,26 +2858,24 @@
     els.resultInfo = document.getElementById("resultInfo");
     els.search = document.getElementById("searchInput");
     els.resetBtn = document.getElementById("resetBtn");
-    els.mask = document.getElementById("mask");
-    els.drawer = document.getElementById("drawer");
-    els.drawerHero = document.getElementById("drawerHero");
-    els.drawerTitle = document.getElementById("drawerTitle");
-    els.drawerContent = document.getElementById("drawerContent");
-    els.drawerClose = document.getElementById("drawerClose");
     els.themeToggle = document.getElementById("themeToggle");
     els.filters = document.getElementById("filters");
     els.filterToggle = document.getElementById("filterToggle");
     els.filterClose = document.getElementById("filterClose");
     els.filterMask = document.getElementById("filterMask");
     els.filterOk = document.getElementById("filterOk");
+    els.userToggle = document.getElementById("userToggle");
+    els.userMask = document.getElementById("userMask");
+    els.userDrawer = document.getElementById("userDrawer");
+    els.userDrawerClose = document.getElementById("userDrawerClose");
+    els.userDrawerContent = document.getElementById("userDrawerContent");
+    els.detailPage = document.getElementById("detailPage");
+    els.layout = document.querySelector(".layout");
+    els.recommendSortBtn = document.getElementById("recommendSortBtn");
+    els.appDownloadBtn = document.getElementById("appDownloadBtn");
   }
 
   function bindEvents() {
-    els.cards.addEventListener("click", e => {
-      const card = e.target.closest(".card");
-      if (card) openDrawer(Number(card.dataset.id));
-    });
-
     els.search.addEventListener("input", () => {
       state.search = els.search.value;
       applyFilters();
@@ -1409,6 +2885,13 @@
       const next = document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light";
       applyTheme(next);
     });
+
+    els.userToggle.addEventListener("click", openUserDrawer);
+    els.userMask.addEventListener("click", closeUserDrawer);
+    els.userDrawerClose.addEventListener("click", closeUserDrawer);
+    els.userDrawerContent.addEventListener("click", onUserDrawerClick);
+    els.userDrawerContent.addEventListener("submit", onUserDrawerSubmit);
+    els.userDrawerContent.addEventListener("change", onUserDrawerChange);
 
     els.filterToggle.addEventListener("click", openFilters);
     els.filterClose.addEventListener("click", closeFilters);
@@ -1438,23 +2921,17 @@
       applyFilters();
     });
 
-    els.mask.addEventListener("click", () => closeDrawer());
-    els.drawerClose.addEventListener("click", () => closeDrawer());
+    els.detailPage.addEventListener("click", onDetailClick);
+    els.detailPage.addEventListener("submit", onDetailSubmit);
+
     document.addEventListener("keydown", e => {
       if (e.key === "Escape") {
-        closeDrawer();
+        closeUserDrawer();
         closeFilters();
       }
     });
 
-    window.addEventListener("popstate", () => {
-      if (els.drawer.classList.contains("open")) closeDrawer(true);
-    });
-    window.addEventListener("hashchange", () => {
-      if (els.drawer.classList.contains("open") && location.hash !== "#anime-drawer") {
-        closeDrawer(true);
-      }
-    });
+    els.appDownloadBtn.addEventListener("click", openAppDownload);
   }
 
   /* ---------- 数据加载 ---------- */
@@ -1484,13 +2961,31 @@
     applyTheme(document.documentElement.getAttribute("data-theme") || "dark");
 
     DATA = data;
-    DATA.byId = new Map(DATA.items.map(it => [it.id, it]));
+    DATA.byId = new Map(DATA.items.map(it => [Number(it.id), it]));
     DATA.items.forEach(prepareItem);
 
+    initSupabase();
     renderHeader();
     buildFilterUI();
     bindEvents();
-    applyFilters();
+
+    await refreshSiteRatings();
+
+    const detailId = getDetailIdFromUrl();
+    const validDetailId = detailId != null && DATA.byId.has(Number(detailId))
+      ? Number(detailId)
+      : null;
+    DETAIL_ID = validDetailId;
+
+    await initAuth();
+    APP_READY = true;
+    renderUserButton();
+    if (els.appDownloadBtn) els.appDownloadBtn.hidden = isNativeApp();
+    syncRecommendSortVisibility();
+    initNotificationTap();
+
+    if (validDetailId != null) enterDetailPage(validDetailId);
+    else applyFilters();
   })();
 </script>
 </body>
