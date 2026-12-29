@@ -11,10 +11,20 @@
       t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
     }
     document.documentElement.setAttribute("data-theme", t);
+    try {
+      if (new URLSearchParams(location.search).get("id")) {
+        document.documentElement.classList.add("detail-loading");
+      }
+    } catch (e) {}
   })();
 </script>
 <title>新番导视</title>
 <style>
+
+  html.detail-loading .layout {
+    display: none !important;
+  }
+
   :root {
     --bg: #0f1117;
     --panel: #171a23;
@@ -2952,6 +2962,7 @@
 
   (async function init() {
     cacheEls();
+
     const data = await loadData();
     if (!data || !Array.isArray(data.items)) {
       document.getElementById("loadError").hidden = false;
@@ -2984,8 +2995,19 @@
     syncRecommendSortVisibility();
     initNotificationTap();
 
-    if (validDetailId != null) enterDetailPage(validDetailId);
-    else applyFilters();
+    if (validDetailId != null) {
+      enterDetailPage(validDetailId);
+      document.documentElement.classList.remove("detail-loading");
+    } else {
+      document.documentElement.classList.remove("detail-loading");
+      document.body.classList.remove("detail-mode");
+      if (els.detailPage) {
+        els.detailPage.hidden = true;
+        els.detailPage.innerHTML = "";
+      }
+      if (els.layout) els.layout.hidden = false;
+      applyFilters();
+    }
   })();
 </script>
 </body>
