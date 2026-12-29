@@ -2888,8 +2888,25 @@
 
 
   function openFilters() {
+    syncTopbarHeight();
     els.filters.classList.add("open");
     els.filterMask.classList.add("open");
+
+    // 临时调试，测完删掉
+    setTimeout(() => {
+      const b = document.querySelector(".topbar");
+      const m = document.getElementById("filterMask");
+      const cs = getComputedStyle(m);
+      alert([
+        "bar h = " + (b ? b.getBoundingClientRect().height : "null"),
+        "var = " + getComputedStyle(document.documentElement).getPropertyValue("--topbar-h"),
+        "mask pos = " + cs.position,
+        "mask top = " + cs.top,
+        "mask inset = " + cs.inset,
+        "mask z = " + cs.zIndex,
+        "mask rect.top = " + m.getBoundingClientRect().top
+      ].join("\n"));
+    }, 300);
   }
 
   function closeFilters() {
