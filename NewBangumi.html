@@ -452,9 +452,9 @@
 
   .drawer {
     position: fixed;
-    top: 0;
+    top: env(safe-area-inset-top, 0px);
     right: 0;
-    height: 100vh;
+    height: calc(100vh - env(safe-area-inset-top, 0px));
     width: min(560px, 100vw);
     background: var(--panel);
     border-left: 1px solid var(--border);
@@ -602,7 +602,7 @@
     .layout { grid-template-columns: 1fr; padding: 16px; }
     .filters {
       position: fixed;
-      top: 0;
+      top: env(safe-area-inset-top, 0px);
       left: 0;
       bottom: 0;
       width: min(320px, 82vw);
