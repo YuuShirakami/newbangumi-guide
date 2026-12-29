@@ -11,19 +11,10 @@
       t = (window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches) ? "light" : "dark";
     }
     document.documentElement.setAttribute("data-theme", t);
-    try {
-      if (new URLSearchParams(location.search).get("id")) {
-        document.documentElement.classList.add("detail-loading");
-      }
-    } catch (e) {}
   })();
 </script>
 <title>新番导视</title>
 <style>
-
-  html.detail-loading .layout {
-    display: none !important;
-  }
 
   :root {
     --bg: #0f1117;
@@ -796,8 +787,57 @@
   }
   .primary-btn:disabled { opacity: 0.5; cursor: default; }
 
-  .detail-page { max-width: 1100px; margin: 0 auto; padding: 24px 28px 80px; }
-  .detail-back { display: inline-block; margin-bottom: 14px; font-size: 13px; }
+  .detail-page {
+    position: fixed;
+    top: var(--topbar-h, 61px);
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 30;
+    width: 100%;
+    background: var(--bg);
+    overflow-y: auto;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateX(100%);
+    transition: transform 0.22s ease;
+  }
+  .detail-page.open {
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateX(0);
+  }
+  .detail-page-inner {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 24px 32px 80px;
+  }
+  .detail-drawer-bar {
+    position: sticky;
+    top: 0;
+    z-index: 5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 24px;
+    background: var(--topbar-bg);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .detail-close-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--border);
+    background: var(--panel);
+    color: var(--text);
+    font-size: 18px;
+    cursor: pointer;
+  }
+  body.detail-open { overflow: hidden; }
   .detail-top { display: flex; gap: 24px; align-items: flex-start; }
   .detail-cover-wrap {
     flex: 0 0 220px; aspect-ratio: 3 / 4; border-radius: 14px; overflow: hidden;
@@ -851,7 +891,6 @@
   .comment-form-row { display: flex; align-items: center; justify-content: space-between; color: var(--muted); font-size: 12px; }
   .reply-banner { color: var(--cyan); font-size: 12px; }
   .reply-banner button { border: none; background: transparent; color: var(--muted); cursor: pointer; text-decoration: underline; }
-  .comment-login-tip { padding: 8px 0 16px; }
   .hot-comments {
     display: flex; flex-direction: column; gap: 8px; padding: 12px 14px;
     background: var(--card); border: 1px solid var(--border); border-radius: 12px;
@@ -946,7 +985,7 @@
   }
 
   @media (max-width: 700px) {
-    .detail-page { padding: 16px 14px 60px; }
+    .detail-page-inner { padding: 16px 14px 60px; }
     .detail-top { flex-direction: column; }
     .detail-cover-wrap { flex: none; width: 150px; }
     .detail-head h1 { font-size: 22px; }
@@ -1051,7 +1090,7 @@
 </div>
 
 <div class="filter-mask" id="filterMask"></div>
-<section class="detail-page" id="detailPage" hidden></section>
+<section class="detail-page" id="detailPage"></section>
 
 <div class="drawer-mask" id="userMask"></div>
 <aside class="drawer" id="userDrawer">
@@ -1149,7 +1188,6 @@
     sort: "date",
     view: "grid"
   };
-  let drawerHistory = false;
 
   let DATA = null;
   const els = {};
@@ -1194,10 +1232,6 @@
       if (typeof c.getPlatform === "function") return c.getPlatform() !== "web";
     } catch (e) { /* ignore */ }
     return !!(c.PluginHeaders || c.nativePromise);
-  }
-
-  function linkTargetAttrs() {
-    return isNativeApp() ? "" : ' target="_blank" rel="noopener"';
   }
 
   function getSiteRating(it) {
@@ -1451,7 +1485,7 @@
     const cover = it.cover_url
       ? `<img src="${esc(it.cover_url)}" alt="" loading="lazy" onerror="this.style.display='none'">`
       : "";
-    return `<a class="user-item" href="NewBangumi.html?id=${encodeURIComponent(it.id)}"${linkTargetAttrs()}>
+    return `<a class="user-item" href="NewBangumi.html?id=${encodeURIComponent(it.id)}" data-open-detail="${esc(it.id)}">
       <span class="user-item-cover">${cover}</span>
       <span class="user-item-main">
         <b>${esc(it._d.display)}</b>
@@ -1647,6 +1681,13 @@
   }
 
   async function onUserDrawerClick(e) {
+    const openDetail = e.target.closest("[data-open-detail]");
+    if (openDetail) {
+      e.preventDefault();
+      closeUserDrawer();
+      enterDetailPage(Number(openDetail.dataset.openDetail));
+      return;
+    }
     const authTab = e.target.closest("[data-auth-tab]");
     if (authTab) {
       AUTH_TAB = authTab.dataset.authTab;
@@ -1993,15 +2034,24 @@
     } catch (e) { console.warn(e); }
   }
 
-  /* ---------- 详情页 ---------- */
-
-  function getDetailIdFromUrl() {
-    const raw = new URLSearchParams(location.search).get("id");
-    if (!raw) return null;
-    const id = Number(raw);
-    return Number.isFinite(id) ? id : null;
+  function syncTopbarHeight() {
+    const bar = document.querySelector(".topbar");
+    if (!bar) return;
+    document.documentElement.style.setProperty("--topbar-h", `${bar.offsetHeight}px`);
   }
 
+  function observeTopbarHeight() {
+    const bar = document.querySelector(".topbar");
+    if (!bar) return;
+    syncTopbarHeight();
+    if (window.ResizeObserver) {
+      new ResizeObserver(syncTopbarHeight).observe(bar);
+    } else {
+      window.addEventListener("resize", syncTopbarHeight);
+    }
+  }
+
+  /* ---------- 详情页 ---------- */
   function detailInfoTableHtml(it) {
     const rows = [
       ["开播", esc(formatDate(it))],
@@ -2082,41 +2132,55 @@
       ? `<img src="${esc(it.cover_url)}" alt="" onerror="this.style.display='none'">`
       : "";
     els.detailPage.innerHTML = `
-      <a class="detail-back" href="NewBangumi.html">← 返回列表</a>
-      <div class="detail-top">
-        <div class="detail-cover-wrap">${cover}</div>
-        <div class="detail-head">
-          <h1>${esc(d.display)}</h1>
-          ${alts.length ? `<div class="detail-title-alt">${esc(alts.join(" · "))}</div>` : ""}
-          <div class="detail-sub">${esc([
-            formatDate(it),
-            FORMAT_CN[it.format] || it.format || "",
-            it.studio || "",
-            it.source_type || ""
-          ].filter(Boolean).join(" · "))}</div>
-          <div class="detail-actions" id="detailActions">${detailActionsHtml(it)}</div>
-        </div>
+      <div class="detail-drawer-bar">
+        <span>番剧详情</span>
+        <button type="button" class="detail-close-btn" data-detail-action="close-detail" aria-label="关闭">×</button>
       </div>
-      <div class="detail-body">
-        ${drawerHtml(it)}
-        <section class="detail-comments">
-          <div class="section-title">评论</div>
-          <div id="commentArea"><p class="synopsis muted">加载评论中…</p></div>
-        </section>
+      <div class="detail-page-inner">
+        <div class="detail-top">
+          <div class="detail-cover-wrap">${cover}</div>
+          <div class="detail-head">
+            <h1>${esc(d.display)}</h1>
+            ${alts.length ? `<div class="detail-title-alt">${esc(alts.join(" · "))}</div>` : ""}
+            <div class="detail-sub">${esc([
+              formatDate(it),
+              FORMAT_CN[it.format] || it.format || "",
+              it.studio || "",
+              it.source_type || ""
+            ].filter(Boolean).join(" · "))}</div>
+            <div class="detail-actions" id="detailActions">${detailActionsHtml(it)}</div>
+          </div>
+        </div>
+        <div class="detail-body">
+          ${drawerHtml(it)}
+          <section class="detail-comments">
+            <div class="section-title">评论</div>
+            <div id="commentArea"></div>
+          </section>
+        </div>
       </div>`;
   }
 
   function enterDetailPage(id) {
     const it = DATA.byId.get(Number(id));
     if (!it) return;
-    document.body.classList.add("detail-mode");
-    if (els.layout) els.layout.hidden = true;
-    if (els.detailPage) els.detailPage.hidden = false;
     DETAIL_ID = Number(id);
     renderDetailPage(DETAIL_ID);
+    els.detailPage.classList.add("open");
+    document.body.classList.add("detail-open");
+    els.detailPage.scrollTop = 0;
     document.title = `${it._d.display} - 新番导视`;
     recordHistory(it);
     loadComments(DETAIL_ID);
+  }
+
+  function closeDetailPage() {
+    els.detailPage.classList.remove("open");
+    document.body.classList.remove("detail-open");
+    DETAIL_ID = null;
+    if (DATA) {
+      document.title = `${DATA.year} 年${DATA.season_cn || DATA.season || ""}新番导视`;
+    }
   }
 
   /* ---------- 评论 ---------- */
@@ -2291,6 +2355,7 @@
       const name = action.dataset.detailAction;
       if (name === "login") { openUserDrawer(); return; }
       if (name === "download-app") { openAppDownload(); return; }
+      if (name === "close-detail") { closeDetailPage(); return; }
       if (!it) return;
       if (!requireLogin()) return;
       if (name === "favorite") { await toggleFavorite(it); return; }
@@ -2580,7 +2645,7 @@
     const siteHtml = site ? `<span>★ ${esc(site.avg.toFixed(1))}</span>` : "";
 
     return `
-      <a class="card" href="NewBangumi.html?id=${encodeURIComponent(it.id)}"${linkTargetAttrs()} data-id="${esc(it.id)}">
+      <article class="card" data-id="${esc(it.id)}">
         <div class="card-cover">
           <div class="cover-placeholder"></div>
           ${cover}
@@ -2599,7 +2664,7 @@
             ${siteHtml}
           </div>
         </div>
-      </a>`;
+      </article>`;
   }
 
   function renderCards(list) {
@@ -2805,51 +2870,6 @@
       </div>`;
   }
 
-    function openDrawer(id) {
-    const it = DATA.byId.get(id);
-    if (!it) return;
-
-    if (!els.drawer.classList.contains("open")) {
-      try {
-        history.pushState({ animeDrawer: true }, "");
-        drawerHistory = true;
-      } catch (e) {
-        try {
-          location.hash = "anime-drawer";
-          drawerHistory = true;
-        } catch (e2) {}
-      }
-    }
-
-    const d = it._d;
-    const alts = [];
-    for (const t of [it.title_cn, it.title, it.title_romaji, it.title_english]) {
-      if (t && t !== d.display && !alts.includes(t)) alts.push(t);
-    }
-
-    els.drawerHero.style.backgroundImage = it.cover_url
-      ? `var(--hero-overlay), url("${it.cover_url}")`
-      : "";
-
-    els.drawerTitle.innerHTML =
-      `${esc(d.display)}${alts.length ? `<small>${esc(alts.join(" · "))}</small>` : ""}`;
-    els.drawerContent.innerHTML = drawerHtml(it);
-
-    els.mask.classList.add("open");
-    els.drawer.classList.add("open");
-    els.drawer.scrollTop = 0;
-  }
-
-  function closeDrawer(fromHistory) {
-    els.mask.classList.remove("open");
-    els.drawer.classList.remove("open");
-    if (fromHistory === true) {
-      drawerHistory = false;
-    } else if (drawerHistory) {
-      drawerHistory = false;
-      try { history.back(); } catch (e) {}
-    }
-  }
 
   function openFilters() {
     els.filters.classList.add("open");
@@ -2935,10 +2955,20 @@
     els.detailPage.addEventListener("submit", onDetailSubmit);
 
     document.addEventListener("keydown", e => {
-      if (e.key === "Escape") {
+      if (e.key !== "Escape") return;
+      if (els.userDrawer.classList.contains("open")) {
         closeUserDrawer();
+      } else if (els.detailPage.classList.contains("open")) {
+        closeDetailPage();
+      } else {
         closeFilters();
       }
+    });
+
+    els.cards.addEventListener("click", e => {
+      const card = e.target.closest(".card");
+      if (!card) return;
+      enterDetailPage(Number(card.dataset.id));
     });
 
     els.appDownloadBtn.addEventListener("click", openAppDownload);
@@ -2979,14 +3009,9 @@
     renderHeader();
     buildFilterUI();
     bindEvents();
+    observeTopbarHeight();
 
     await refreshSiteRatings();
-
-    const detailId = getDetailIdFromUrl();
-    const validDetailId = detailId != null && DATA.byId.has(Number(detailId))
-      ? Number(detailId)
-      : null;
-    DETAIL_ID = validDetailId;
 
     await initAuth();
     APP_READY = true;
@@ -2995,19 +3020,7 @@
     syncRecommendSortVisibility();
     initNotificationTap();
 
-    if (validDetailId != null) {
-      enterDetailPage(validDetailId);
-      document.documentElement.classList.remove("detail-loading");
-    } else {
-      document.documentElement.classList.remove("detail-loading");
-      document.body.classList.remove("detail-mode");
-      if (els.detailPage) {
-        els.detailPage.hidden = true;
-        els.detailPage.innerHTML = "";
-      }
-      if (els.layout) els.layout.hidden = false;
-      applyFilters();
-    }
+    applyFilters();
   })();
 </script>
 </body>
