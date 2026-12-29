@@ -1471,7 +1471,7 @@
         const sa = REC_SCORES.get(Number(a.id)) || 0;
         const sb2 = REC_SCORES.get(Number(b.id)) || 0;
         return (sb2 - sa)
-          || ((b.bangumi_wish || 0) - (a.bangumi_wish || 0))
+          || ((b.bangumi_heat || 0) - (a.bangumi_heat || 0))
           || compareDate(a, b);
       })
       .slice(0, limit);
@@ -2532,14 +2532,14 @@
     for (let i = 0; i < ka.length; i++) {
       if (ka[i] !== kb[i]) return ka[i] - kb[i];
     }
-    return (b.bangumi_wish || 0) - (a.bangumi_wish || 0)
+    return (b.bangumi_heat || 0) - (a.bangumi_heat || 0)
       || (b.popularity || 0) - (a.popularity || 0);
   }
 
   function sortItems(list) {
     if (state.sort === "wish") {
       list.sort((a, b) =>
-        (b.bangumi_wish || 0) - (a.bangumi_wish || 0) || compareDate(a, b));
+        (b.bangumi_heat || 0) - (a.bangumi_heat || 0) || compareDate(a, b));
     } else if (state.sort === "score") {
       list.sort((a, b) => {
         const ra = getSiteRating(a);
@@ -2554,7 +2554,7 @@
         const sa = REC_SCORES.get(Number(a.id)) || 0;
         const sb2 = REC_SCORES.get(Number(b.id)) || 0;
         return (sb2 - sa)
-          || ((b.bangumi_wish || 0) - (a.bangumi_wish || 0))
+          || ((b.bangumi_heat || 0) - (a.bangumi_heat || 0))
           || compareDate(a, b);
       });
     } else {
