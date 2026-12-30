@@ -221,7 +221,6 @@
   .filter-toggle { display: none; }
   .filter-head { display: none; }
   .filter-mask { display: none; }
-  .filter-ok { display: none; }
 
   /* ---------- 主内容区 ---------- */
   .main { min-width: 0; }
@@ -670,22 +669,6 @@
       z-index: 55;
     }
     .filter-mask.open { opacity: 1; pointer-events: auto; }
-    .filter-ok {
-      display: block;
-      width: 100%;
-      margin-top: 14px;
-      padding: 10px 12px;
-      border: none;
-      border-radius: 8px;
-      background: var(--primary);
-      color: #fff;
-      font-family: inherit;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-      position: sticky;
-      bottom: env(safe-area-inset-bottom, 0px);
-    }
     .topbar {
       flex-wrap: wrap;
       gap: 10px;
@@ -1106,7 +1089,6 @@
         <div class="chip-list studio-chips" id="studioChips"></div>
       </div>
       <button type="button" class="reset-btn" id="resetBtn" disabled>重置筛选</button>
-      <button type="button" class="filter-ok" id="filterOk">确定</button>
     </div>
   </aside>
 
@@ -2940,7 +2922,6 @@
     els.filterToggle = document.getElementById("filterToggle");
     els.filterClose = document.getElementById("filterClose");
     els.filterMask = document.getElementById("filterMask");
-    els.filterOk = document.getElementById("filterOk");
     els.userToggle = document.getElementById("userToggle");
     els.userMask = document.getElementById("userMask");
     els.userDrawer = document.getElementById("userDrawer");
@@ -2973,7 +2954,6 @@
     els.filterToggle.addEventListener("click", openFilters);
     els.filterClose.addEventListener("click", closeFilters);
     els.filterMask.addEventListener("click", closeFilters);
-    els.filterOk.addEventListener("click", closeFilters);
 
     document.querySelectorAll(".sort-group button").forEach(btn => {
       btn.addEventListener("click", () => {
